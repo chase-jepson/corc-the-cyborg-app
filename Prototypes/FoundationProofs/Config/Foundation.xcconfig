@@ -1,0 +1,11 @@
+SWIFT_VERSION = 6.0
+SWIFT_STRICT_CONCURRENCY = complete
+MACOSX_DEPLOYMENT_TARGET = 14.0
+CODE_SIGNING_ALLOWED = NO
+CODE_SIGNING_REQUIRED = NO
+ENABLE_USER_SCRIPT_SANDBOXING = YES
+CURRENT_PROJECT_VERSION = 1
+MARKETING_VERSION = 0.0.1
+
+// Optional machine-local settings. Local.xcconfig is ignored and must never contain retained evidence.
+#include? "Local.xcconfig"

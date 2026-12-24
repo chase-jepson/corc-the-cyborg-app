@@ -1,0 +1,75 @@
+{
+  "artifactHashes" : {
+    "markdown-mutation-records" : "2d79822b66067d9e06e8cf6d3f6fe5734cbc5bfb1c23d1af152a75f46f7baa67"
+  },
+  "result" : {
+    "assertions" : [
+      {
+        "evidenceSHA256" : "cbcfadabfbecf98397a77213fdbaa31da791fdcf00f8ba94dca5bb2369aad520",
+        "name" : "scrambled-reading-order-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "02548a8a6d9d92fdebab50676641398ce002e3929ff848c73ac69c403c1be94b",
+        "name" : "missing-accessibility-value-action-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "e4a2c1db3cca99e689b97566a384e7f7897d4e6f743519fb19e4ce0c2f47f74e",
+        "name" : "preview-only-substitution-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "810f941001d2fc1dffeed5eea1cf090e55b1b271255243b8ee3091733266ae8d",
+        "name" : "full-rewrite-false-pass-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "753b3ecb0cb05195cf929953000075f9f931609a86f4d8f08851367e8caf9ec7",
+        "name" : "utf16-as-utf8-view-offset-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "2f8c438fc090d19f810e6b4b1f8d18032854be41ce7d3bdf877d32a65325259c",
+        "name" : "flavor-ignored-by-textkit-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "8a5f25509e9a36209b757f472b2bc49f716826b25537a6119bb6512ffdda3b6f",
+        "name" : "synthetic-image-provider-disabled-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "a2581772027a5fd12055957b37acef026bf978290ebc77751d61de01e4caf6c4",
+        "name" : "link-action-deferred-to-tail-rejected",
+        "passed" : true
+      }
+    ],
+    "constraints" : [
+
+    ],
+    "finishedAt" : "2026-08-23T22:31:08Z",
+    "negativeControl" : {
+      "evidenceSHA256" : "6a312d1f8492ee326ed5cf45ab8cf9be92cc172f9d550a731e39770e1346cc88",
+      "name" : "restored-unmutated-accessibility-suite-green",
+      "passed" : true
+    },
+    "proofID" : "markdown-rendered-editor-mutations",
+    "requirementIDs" : [
+      "UX-4",
+      "UX-5",
+      "PR-4",
+      "PR-5"
+    ],
+    "revision" : "1",
+    "sourceRevision" : "1d49635633a57c8d7e7e623e5bdbd9d668f968cf",
+    "startedAt" : "2026-08-23T22:31:08Z",
+    "toolVersions" : {
+      "macos" : "26.5.1",
+      "swift" : "Apple Swift version 6.3.3 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)",
+      "xcodebuild" : "Xcode 26.6",
+      "xcodegen" : "Version: 2.46.0"
+    },
+    "verdict" : "rejected"
+  }
+}

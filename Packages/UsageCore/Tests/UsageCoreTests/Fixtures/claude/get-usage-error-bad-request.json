@@ -1,0 +1,8 @@
+{
+  "type": "control_response",
+  "response": {
+    "subtype": "error",
+    "request_id": "u1",
+    "error": "get_usage: skip_behaviors must be a boolean"
+  }
+}

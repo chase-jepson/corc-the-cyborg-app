@@ -1,0 +1,113 @@
+// The wiring test inserts the real App dispatch and package refusal bodies into these private collaborators.
+import Foundation
+import OSLog
+
+private enum Provider { case codex, claude }
+private enum Policy: String { case waitAndResume, keepWorking, ask }
+private typealias LimitPolicy = Policy
+private enum LimitDefaults { static let policy = Policy.waitAndResume }
+private struct ResumeCapabilities { let codexWritesEnabled: Bool; let codexLimitContinue: Bool }
+private struct Settings { var codexWritesEnabled = true; var codexLimitContinue = true; var limitPolicy: Policy = .keepWorking }
+private struct LimitContinueClearance {}
+private struct AgentRef: Equatable { let id: UUID }
+private struct Account { var provider: Provider = .codex }
+private final class Monitor {}
+private final class Signals {
+  var m = Monitor()
+  func monitor(of pane: UUID) -> Monitor? { m }
+}
+private final class Launcher {
+  func subscription(of pane: UUID) -> Account? { Account() }
+}
+private final class Plan {
+  var currentSettings = Settings()
+}
+private enum AutomationWriteOutcome {
+  case recorded, notWritten(String), uncertain(String, Bool, Bool)
+}
+private struct LimitWatchPane {
+  var continueOperation: UUID?
+  var feedback = "none"
+  static func continueSwitchRefusal(provider: Provider?, capabilities: ResumeCapabilities, policy: Policy) -> String? {
+    __SWITCH_REFUSAL__
+  }
+  func notingContinueOutcome(_ outcome: AutomationWriteOutcome, for op: UUID, at: Date) -> Self {
+    let feedback: String
+    switch outcome {
+    case .recorded: feedback = "recorded"
+    case .notWritten(let reason): feedback = reason
+    case .uncertain(let reason, _, _): feedback = reason
+    }
+    return LimitWatchPane(continueOperation: nil, feedback: feedback)
+  }
+}
+@MainActor private final class Hub {
+  let signals = Signals()
+  let planner = Plan()
+  let launcher: Launcher? = Launcher()
+  var agent = AgentRef(id: UUID())
+  var writerCalls = 0
+  var duringWrite: (() -> Void)?
+  func agent(ofPane pane: UUID) -> AgentRef? { agent }
+}
+@MainActor private struct LimitContinueWrite {
+  let hub: Hub
+  func type(into pane: UUID, agent: AgentRef, clearance: LimitContinueClearance) async -> AutomationWriteOutcome {
+    hub.writerCalls += 1
+    hub.duringWrite?()
+    return .recorded
+  }
+}
+@MainActor private final class Service {
+  let hub = Hub()
+  static let log = Logger(subsystem: "corc.synthetic", category: "queued-test")
+  var recordingEpoch = UUID()
+  var observer: UUID? = UUID()
+  var watches: [UUID: LimitWatchPane] = [:]
+  var job: Task<Void, Never>?
+  var updates = 0
+  func update(_ pane: UUID, agent: AgentRef, events: [Int]) { updates += 1 }
+  private func typeContinue(pane: UUID, agent: AgentRef, clearance: LimitContinueClearance, operation: UUID) {
+    __DISPATCH__
+  }
+  func exercise(_ mode: String) async -> (Int, Int, String) {
+    let pane = UUID()
+    let op = UUID()
+    watches[pane] = LimitWatchPane(continueOperation: op)
+    if ["off", "off-on", "off-ask"].contains(mode) { hub.planner.currentSettings.codexWritesEnabled = false }
+    if mode == "ask-keep" { hub.planner.currentSettings.limitPolicy = .ask }
+    if mode == "continue-on" { hub.planner.currentSettings.codexLimitContinue = false }
+    if mode == "during" { hub.duringWrite = { self.watches[pane]?.continueOperation = UUID() } }
+    typeContinue(pane: pane, agent: hub.agent, clearance: LimitContinueClearance(), operation: op)
+    switch mode {
+    case "keep-ask": hub.planner.currentSettings.limitPolicy = .ask
+    case "ask-keep": hub.planner.currentSettings.limitPolicy = .keepWorking
+    case "writes-off": hub.planner.currentSettings.codexWritesEnabled = false
+    case "off-on": hub.planner.currentSettings.codexWritesEnabled = true
+    case "continue-off": hub.planner.currentSettings.codexLimitContinue = false
+    case "continue-on": hub.planner.currentSettings.codexLimitContinue = true
+    case "off-ask":
+      hub.planner.currentSettings.codexWritesEnabled = true
+      hub.planner.currentSettings.limitPolicy = .ask
+    case "clear": watches[pane]?.continueOperation = nil
+    case "operation": watches[pane]?.continueOperation = UUID()
+    case "monitor": hub.signals.m = Monitor()
+    case "agent": hub.agent = AgentRef(id: UUID())
+    case "closed": watches.removeValue(forKey: pane)
+    case "stopped": observer = nil
+    case "epoch": recordingEpoch = UUID()
+    default: break
+    }
+    await job?.value
+    return (hub.writerCalls, updates, watches[pane]?.feedback ?? "none")
+  }
+}
+@main enum Probe {
+  @MainActor static func main() async {
+    for mode in ["current", "keep-ask", "ask-keep", "writes-off", "off-on", "continue-off", "continue-on",
+                 "off-ask", "off", "during", "clear", "operation", "monitor", "agent", "closed", "stopped", "epoch"] {
+      let (writer, updates, feedback) = await Service().exercise(mode)
+      print("DISPATCH mode=\(mode) writerCalls=\(writer) followupUpdates=\(updates) feedback=\(feedback)")
+    }
+  }
+}

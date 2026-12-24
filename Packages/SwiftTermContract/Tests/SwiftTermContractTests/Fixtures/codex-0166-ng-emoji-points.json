@@ -1,0 +1,59 @@
+{
+ "note": "Codex 0.166.0 PTY output of ng-emoji-x-1794466947, the narrow-goal lane's zero-spend capture (2026-11-12), the real TUI and a local stand-in answering 429 for a goal. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/narrowgoal-0166-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "e-goal-120",
+   "offset": 17322
+  },
+  {
+   "screen": "e-goal-116",
+   "offset": 20135
+  },
+  {
+   "screen": "e-goal-114",
+   "offset": 22832
+  },
+  {
+   "screen": "e-goal-112",
+   "offset": 25521
+  },
+  {
+   "screen": "e-goal-110",
+   "offset": 28202
+  },
+  {
+   "screen": "e-goal-108",
+   "offset": 30918
+  },
+  {
+   "screen": "e-goal-106",
+   "offset": 33582
+  },
+  {
+   "screen": "e-goal-104",
+   "offset": 36238
+  },
+  {
+   "screen": "e-goal-100",
+   "offset": 38867
+  },
+  {
+   "screen": "e-goal-96",
+   "offset": 41478
+  },
+  {
+   "screen": "e-goal-92",
+   "offset": 44025
+  },
+  {
+   "screen": "e-goal-80",
+   "offset": 46505
+  },
+  {
+   "screen": "e-goal-65",
+   "offset": 48944
+  }
+ ]
+}

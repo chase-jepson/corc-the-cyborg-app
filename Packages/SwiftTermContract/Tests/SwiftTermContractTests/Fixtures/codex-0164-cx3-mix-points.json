@@ -1,0 +1,51 @@
+{
+ "note": "Codex 0.164.0 PTY output of cx3-mix-m-1793617581, 120x40 unless a screen says otherwise, lane-cx3 zero-spend capture (2026-11-02), the real TUI and a local stand-in. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/cx3-0164-overlay-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "n-mix-select",
+   "offset": 18953
+  },
+  {
+   "screen": "n-mix-select-80",
+   "offset": 23322
+  },
+  {
+   "screen": "n-mix-select-60",
+   "offset": 27612
+  },
+  {
+   "screen": "n-mix-select-40",
+   "offset": 31886
+  },
+  {
+   "screen": "n-mix-text",
+   "offset": 37378
+  },
+  {
+   "screen": "n-mix-text-typed",
+   "offset": 38863
+  },
+  {
+   "screen": "n-mix-back-to-select",
+   "offset": 40746
+  },
+  {
+   "screen": "n-form-after-tab",
+   "offset": 47163
+  },
+  {
+   "screen": "n-form-after-paste",
+   "offset": 48371
+  },
+  {
+   "screen": "n-form-pasted-after-tab",
+   "offset": 55465
+  },
+  {
+   "screen": "n-form-pasted-sent",
+   "offset": 55623
+  }
+ ]
+}

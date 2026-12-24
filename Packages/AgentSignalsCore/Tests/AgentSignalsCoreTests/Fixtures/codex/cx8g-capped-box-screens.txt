@@ -1,0 +1,891 @@
+# Codex 0.166.0's capped input box, with the rotation's real request pasted in (CX8g, item 2). STAND-IN evidence: the real codex-cli 0.166.0 TUI (`--no-daemon`, a fresh scratch CODEX_HOME, a scratch HOME)
+# against the harness's stand-in, zero real turns: one stand-in reply to give the thread its title, then a bracketed paste with no Enter. Read as a Corc pane is read: the vendored SwiftTerm, TerminalScreenRows, and PaneScreen's trim of trailing spaces.
+# Nonce 1a2b3c4d5e6f7a8b, made up. `typed-*`: the paste with the caret at its end; `typed-up*`: the caret moved up, so the box scrolled back; `typed-back-*`: and home again; `side-typed-*`: the same paste in a /side conversation.
+===== idle-58x19: 58 columns, 19 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-wrap/work/wrap-1793873147-58x19
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 4:05 AM
+12|
+13|
+14|
+15|
+16|› Ask Codex to do anything
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wr…
+19|  ? for shortcuts
+cursor: row=16 col=3 hidden=False size=58x19
+===== typed-58x19: 58 columns, 19 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 4:05 AM
+07|
+08|
+09|› files and decisions, open questions. End the handoff   ↑
+10|  with one line STATUS: working (you can carry on alone),
+11|  STATUS: waiting (you were told to wait or need the
+12|  user's OK or answer), STATUS: blocked (something
+13|  outside stops you) or STATUS: done (nothing is left).
+14|  Put the handoff between a line COMMANDOS-HANDOFF-BEGIN
+15|  1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END
+16|  1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wr…
+19|
+cursor: row=16 col=19 hidden=False size=58x19
+===== typed-up-58x19: 58 columns, 19 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 4:05 AM
+07|
+08|
+09|› files and decisions, open questions. End the handoff   ↑
+10|  with one line STATUS: working (you can carry on alone),
+11|  STATUS: waiting (you were told to wait or need the
+12|  user's OK or answer), STATUS: blocked (something
+13|  outside stops you) or STATUS: done (nothing is left).
+14|  Put the handoff between a line COMMANDOS-HANDOFF-BEGIN
+15|  1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END
+16|  1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wr…
+19|
+cursor: row=15 col=19 hidden=False size=58x19
+===== typed-up-far-58x19: 58 columns, 19 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 4:05 AM
+07|
+08|
+09|› nearly full, and a fresh session will take over your   ↑
+10|  work. Do not start new work and write no files. Reply
+11|  with one final message that holds the whole handoff:
+12|  the goal, work done, work in progress, next steps, key
+13|  files and decisions, open questions. End the handoff
+14|  with one line STATUS: working (you can carry on alone),
+15|  STATUS: waiting (you were told to wait or need the
+16|  user's OK or answer), STATUS: blocked (something       ↓
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wr…
+19|
+cursor: row=9 col=19 hidden=False size=58x19
+===== typed-back-58x19: 58 columns, 19 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 4:05 AM
+07|
+08|
+09|› files and decisions, open questions. End the handoff   ↑
+10|  with one line STATUS: working (you can carry on alone),
+11|  STATUS: waiting (you were told to wait or need the
+12|  user's OK or answer), STATUS: blocked (something
+13|  outside stops you) or STATUS: done (nothing is left).
+14|  Put the handoff between a line COMMANDOS-HANDOFF-BEGIN
+15|  1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END
+16|  1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wr…
+19|
+cursor: row=16 col=19 hidden=False size=58x19
+===== after-ctrl-u-58x19: 58 columns, 19 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-wrap/work/wrap-1793873147-58x19
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 4:05 AM
+12|
+13|
+14|
+15|
+16|› Ask Codex to do anything
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wr…
+19|  ? for shortcuts
+cursor: row=16 col=3 hidden=False size=58x19
+===== side-open-58x19: 58 columns, 19 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|› Ask a follow-up question
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wr…
+19|      Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=16 col=3 hidden=False size=58x19
+===== side-typed-58x19: 58 columns, 19 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|› files and decisions, open questions. End the handoff   ↑
+10|  with one line STATUS: working (you can carry on alone),
+11|  STATUS: waiting (you were told to wait or need the
+12|  user's OK or answer), STATUS: blocked (something
+13|  outside stops you) or STATUS: done (nothing is left).
+14|  Put the handoff between a line COMMANDOS-HANDOFF-BEGIN
+15|  1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END
+16|  1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wr…
+19|      Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=16 col=19 hidden=False size=58x19
+===== idle-58x39: 58 columns, 39 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-wrap/work/wrap-1793873147-58x39
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 4:06 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|› Ask Codex to do anything
+37|
+38|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wr…
+39|  ? for shortcuts
+cursor: row=36 col=3 hidden=False size=58x39
+===== typed-58x39: 58 columns, 39 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-wrap/work/wrap-1793873147-58x39
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 4:06 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|› CommandOS rotation 1a2b3c4d5e6f7a8b: this session is
+25|  nearly full, and a fresh session will take over your
+26|  work. Do not start new work and write no files. Reply
+27|  with one final message that holds the whole handoff:
+28|  the goal, work done, work in progress, next steps, key
+29|  files and decisions, open questions. End the handoff
+30|  with one line STATUS: working (you can carry on alone),
+31|  STATUS: waiting (you were told to wait or need the
+32|  user's OK or answer), STATUS: blocked (something
+33|  outside stops you) or STATUS: done (nothing is left).
+34|  Put the handoff between a line COMMANDOS-HANDOFF-BEGIN
+35|  1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END
+36|  1a2b3c4d5e6f7a8b
+37|
+38|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wr…
+39|
+cursor: row=36 col=19 hidden=False size=58x39
+===== typed-up-58x39: 58 columns, 39 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-wrap/work/wrap-1793873147-58x39
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 4:06 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|› CommandOS rotation 1a2b3c4d5e6f7a8b: this session is
+25|  nearly full, and a fresh session will take over your
+26|  work. Do not start new work and write no files. Reply
+27|  with one final message that holds the whole handoff:
+28|  the goal, work done, work in progress, next steps, key
+29|  files and decisions, open questions. End the handoff
+30|  with one line STATUS: working (you can carry on alone),
+31|  STATUS: waiting (you were told to wait or need the
+32|  user's OK or answer), STATUS: blocked (something
+33|  outside stops you) or STATUS: done (nothing is left).
+34|  Put the handoff between a line COMMANDOS-HANDOFF-BEGIN
+35|  1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END
+36|  1a2b3c4d5e6f7a8b
+37|
+38|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wr…
+39|
+cursor: row=35 col=19 hidden=False size=58x39
+===== typed-up-far-58x39: 58 columns, 39 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-wrap/work/wrap-1793873147-58x39
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 4:06 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|› CommandOS rotation 1a2b3c4d5e6f7a8b: this session is
+25|  nearly full, and a fresh session will take over your
+26|  work. Do not start new work and write no files. Reply
+27|  with one final message that holds the whole handoff:
+28|  the goal, work done, work in progress, next steps, key
+29|  files and decisions, open questions. End the handoff
+30|  with one line STATUS: working (you can carry on alone),
+31|  STATUS: waiting (you were told to wait or need the
+32|  user's OK or answer), STATUS: blocked (something
+33|  outside stops you) or STATUS: done (nothing is left).
+34|  Put the handoff between a line COMMANDOS-HANDOFF-BEGIN
+35|  1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END
+36|  1a2b3c4d5e6f7a8b
+37|
+38|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wr…
+39|
+cursor: row=25 col=19 hidden=False size=58x39
+===== typed-back-58x39: 58 columns, 39 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-wrap/work/wrap-1793873147-58x39
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 4:06 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|› CommandOS rotation 1a2b3c4d5e6f7a8b: this session is
+25|  nearly full, and a fresh session will take over your
+26|  work. Do not start new work and write no files. Reply
+27|  with one final message that holds the whole handoff:
+28|  the goal, work done, work in progress, next steps, key
+29|  files and decisions, open questions. End the handoff
+30|  with one line STATUS: working (you can carry on alone),
+31|  STATUS: waiting (you were told to wait or need the
+32|  user's OK or answer), STATUS: blocked (something
+33|  outside stops you) or STATUS: done (nothing is left).
+34|  Put the handoff between a line COMMANDOS-HANDOFF-BEGIN
+35|  1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END
+36|  1a2b3c4d5e6f7a8b
+37|
+38|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wr…
+39|
+cursor: row=36 col=19 hidden=False size=58x39
+===== after-ctrl-u-58x39: 58 columns, 39 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-wrap/work/wrap-1793873147-58x39
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 4:06 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|› Ask Codex to do anything
+37|
+38|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wr…
+39|  ? for shortcuts
+cursor: row=36 col=3 hidden=False size=58x39
+===== side-open-58x39: 58 columns, 39 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|› Ask a follow-up question
+37|
+38|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wr…
+39|      Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=36 col=3 hidden=False size=58x39
+===== side-typed-58x39: 58 columns, 39 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|› CommandOS rotation 1a2b3c4d5e6f7a8b: this session is
+25|  nearly full, and a fresh session will take over your
+26|  work. Do not start new work and write no files. Reply
+27|  with one final message that holds the whole handoff:
+28|  the goal, work done, work in progress, next steps, key
+29|  files and decisions, open questions. End the handoff
+30|  with one line STATUS: working (you can carry on alone),
+31|  STATUS: waiting (you were told to wait or need the
+32|  user's OK or answer), STATUS: blocked (something
+33|  outside stops you) or STATUS: done (nothing is left).
+34|  Put the handoff between a line COMMANDOS-HANDOFF-BEGIN
+35|  1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END
+36|  1a2b3c4d5e6f7a8b
+37|
+38|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wr…
+39|      Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=36 col=19 hidden=False size=58x39
+===== idle-87x31: 87 columns, 31 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-wrap/work/wrap-1793873147-87x31
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 4:06 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|› Ask Codex to do anything
+29|
+30|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wrap-1793873147-87x31 · Run sle…
+31|  ? for shortcuts
+cursor: row=28 col=3 hidden=False size=87x31
+===== typed-87x31: 87 columns, 31 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-wrap/work/wrap-1793873147-87x31
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 4:06 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|› CommandOS rotation 1a2b3c4d5e6f7a8b: this session is nearly full, and a fresh
+22|  session will take over your work. Do not start new work and write no files. Reply
+23|  with one final message that holds the whole handoff: the goal, work done, work in
+24|  progress, next steps, key files and decisions, open questions. End the handoff with
+25|  one line STATUS: working (you can carry on alone), STATUS: waiting (you were told to
+26|  wait or need the user's OK or answer), STATUS: blocked (something outside stops you)
+27|  or STATUS: done (nothing is left). Put the handoff between a line COMMANDOS-HANDOFF-
+28|  BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+29|
+30|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wrap-1793873147-87x31 · Run sle…
+31|
+cursor: row=28 col=75 hidden=False size=87x31
+===== typed-up-87x31: 87 columns, 31 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-wrap/work/wrap-1793873147-87x31
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 4:06 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|› CommandOS rotation 1a2b3c4d5e6f7a8b: this session is nearly full, and a fresh
+22|  session will take over your work. Do not start new work and write no files. Reply
+23|  with one final message that holds the whole handoff: the goal, work done, work in
+24|  progress, next steps, key files and decisions, open questions. End the handoff with
+25|  one line STATUS: working (you can carry on alone), STATUS: waiting (you were told to
+26|  wait or need the user's OK or answer), STATUS: blocked (something outside stops you)
+27|  or STATUS: done (nothing is left). Put the handoff between a line COMMANDOS-HANDOFF-
+28|  BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+29|
+30|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wrap-1793873147-87x31 · Run sle…
+31|
+cursor: row=27 col=75 hidden=False size=87x31
+===== typed-up-far-87x31: 87 columns, 31 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-wrap/work/wrap-1793873147-87x31
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 4:06 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|› CommandOS rotation 1a2b3c4d5e6f7a8b: this session is nearly full, and a fresh
+22|  session will take over your work. Do not start new work and write no files. Reply
+23|  with one final message that holds the whole handoff: the goal, work done, work in
+24|  progress, next steps, key files and decisions, open questions. End the handoff with
+25|  one line STATUS: working (you can carry on alone), STATUS: waiting (you were told to
+26|  wait or need the user's OK or answer), STATUS: blocked (something outside stops you)
+27|  or STATUS: done (nothing is left). Put the handoff between a line COMMANDOS-HANDOFF-
+28|  BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+29|
+30|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wrap-1793873147-87x31 · Run sle…
+31|
+cursor: row=21 col=3 hidden=False size=87x31
+===== typed-back-87x31: 87 columns, 31 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-wrap/work/wrap-1793873147-87x31
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 4:06 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|› CommandOS rotation 1a2b3c4d5e6f7a8b: this session is nearly full, and a fresh
+22|  session will take over your work. Do not start new work and write no files. Reply
+23|  with one final message that holds the whole handoff: the goal, work done, work in
+24|  progress, next steps, key files and decisions, open questions. End the handoff with
+25|  one line STATUS: working (you can carry on alone), STATUS: waiting (you were told to
+26|  wait or need the user's OK or answer), STATUS: blocked (something outside stops you)
+27|  or STATUS: done (nothing is left). Put the handoff between a line COMMANDOS-HANDOFF-
+28|  BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+29|
+30|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wrap-1793873147-87x31 · Run sle…
+31|
+cursor: row=28 col=75 hidden=False size=87x31
+===== after-ctrl-u-87x31: 87 columns, 31 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-wrap/work/wrap-1793873147-87x31
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 4:06 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|› Ask Codex to do anything
+29|
+30|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wrap-1793873147-87x31 · Run sle…
+31|  ? for shortcuts
+cursor: row=28 col=3 hidden=False size=87x31
+===== side-open-87x31: 87 columns, 31 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|› Ask a follow-up question
+29|
+30|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wrap-1793873147-87x31 · Run sle…
+31|  ? for shortcuts                  Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=28 col=3 hidden=False size=87x31
+===== side-typed-87x31: 87 columns, 31 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|› CommandOS rotation 1a2b3c4d5e6f7a8b: this session is nearly full, and a fresh
+22|  session will take over your work. Do not start new work and write no files. Reply
+23|  with one final message that holds the whole handoff: the goal, work done, work in
+24|  progress, next steps, key files and decisions, open questions. End the handoff with
+25|  one line STATUS: working (you can carry on alone), STATUS: waiting (you were told to
+26|  wait or need the user's OK or answer), STATUS: blocked (something outside stops you)
+27|  or STATUS: done (nothing is left). Put the handoff between a line COMMANDOS-HANDOFF-
+28|  BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+29|
+30|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap/work/wrap-1793873147-87x31 · Run sle…
+31|                                   Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=28 col=75 hidden=False size=87x31
+===== idle-40x14: 40 columns, 14 rows
+01|
+02|
+03|› S0-PROMPT first
+04|
+05|
+06|• S0-REPLY
+07|
+08|  Worked for <1s • 4:06 AM
+09|
+10|
+11|› Ask Codex to do anything
+12|
+13|  GPT-6-Luna low Fast · /private/tmp/co…
+14|  ? for shortcuts
+cursor: row=11 col=3 hidden=False size=40x14
+===== typed-40x14: 40 columns, 14 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 4:06 AM
+05|
+06|
+07|› is left). Put the handoff between a  ↑
+08|  line COMMANDOS-HANDOFF-BEGIN
+09|  1a2b3c4d5e6f7a8b and a line
+10|  COMMANDOS-HANDOFF-END
+11|  1a2b3c4d5e6f7a8b
+12|
+13|  GPT-6-Luna low Fast · /private/tmp/co…
+14|
+cursor: row=11 col=19 hidden=False size=40x14
+===== typed-up-40x14: 40 columns, 14 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 4:06 AM
+05|
+06|
+07|› is left). Put the handoff between a  ↑
+08|  line COMMANDOS-HANDOFF-BEGIN
+09|  1a2b3c4d5e6f7a8b and a line
+10|  COMMANDOS-HANDOFF-END
+11|  1a2b3c4d5e6f7a8b
+12|
+13|  GPT-6-Luna low Fast · /private/tmp/co…
+14|
+cursor: row=10 col=19 hidden=False size=40x14
+===== typed-up-far-40x14: 40 columns, 14 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 4:06 AM
+05|
+06|
+07|› decisions, open questions. End the   ↑
+08|  handoff with one line STATUS: working
+09|  (you can carry on alone), STATUS:
+10|  waiting (you were told to wait or
+11|  need the user's OK or answer),       ↓
+12|
+13|  GPT-6-Luna low Fast · /private/tmp/co…
+14|
+cursor: row=7 col=19 hidden=False size=40x14
+===== typed-back-40x14: 40 columns, 14 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 4:06 AM
+05|
+06|
+07|› is left). Put the handoff between a  ↑
+08|  line COMMANDOS-HANDOFF-BEGIN
+09|  1a2b3c4d5e6f7a8b and a line
+10|  COMMANDOS-HANDOFF-END
+11|  1a2b3c4d5e6f7a8b
+12|
+13|  GPT-6-Luna low Fast · /private/tmp/co…
+14|
+cursor: row=11 col=19 hidden=False size=40x14
+===== after-ctrl-u-40x14: 40 columns, 14 rows
+01|
+02|
+03|› S0-PROMPT first
+04|
+05|
+06|• S0-REPLY
+07|
+08|  Worked for <1s • 4:06 AM
+09|
+10|
+11|› Ask Codex to do anything
+12|
+13|  GPT-6-Luna low Fast · /private/tmp/co…
+14|  ? for shortcuts
+cursor: row=11 col=3 hidden=False size=40x14
+===== side-open-40x14: 40 columns, 14 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|› Ask a follow-up question
+12|
+13|  GPT-6-Luna low Fast · /private/tmp/co…
+14|  Side from main thread · ⌃/ to switch ·
+cursor: row=11 col=3 hidden=False size=40x14
+===== side-typed-40x14: 40 columns, 14 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› is left). Put the handoff between a  ↑
+08|  line COMMANDOS-HANDOFF-BEGIN
+09|  1a2b3c4d5e6f7a8b and a line
+10|  COMMANDOS-HANDOFF-END
+11|  1a2b3c4d5e6f7a8b
+12|
+13|  GPT-6-Luna low Fast · /private/tmp/co…
+14|  Side from main thread · ⌃/ to switch ·
+cursor: row=11 col=19 hidden=False size=40x14

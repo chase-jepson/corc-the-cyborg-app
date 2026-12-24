@@ -1,0 +1,112 @@
+{
+  "artifactHashes" : {
+    "markdown-proof-records" : "be97ab90ee5559ab6249e2c910ed4101d33a2058c77bc0ad5d522b4e10d0c72e"
+  },
+  "result" : {
+    "assertions" : [
+      {
+        "evidenceSHA256" : "65457455f33e687bc4241ce71efd0a504c9fd7ec979f76bd093dfe18bf014bd9",
+        "name" : "seven-a-round-trip-corpus",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "6a2aa2774f227800ff0b4d57bf23772fad019294a9e1ac05bca7c6acf1df4495",
+        "name" : "seven-b-minimal-semantic-edits",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "6918c256dba9150a216841a929e8b3b7caa155f9f63ceff3d6e662c3d3266f0c",
+        "name" : "seven-c-real-external-writer-reconciliation",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "fd903e880e174889fc40183e89c78478bf90440101f8fbe2f3cdda4e5356d72e",
+        "name" : "seven-d-real-appkit-textkit-view",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "92242c90d078d59c4745c63f5d476780c75b45e645682283b7123cd6b917419f",
+        "name" : "gfm-glfm-rich-core",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "27daf7300ba3a90396bd2b68c9065b5397254b5d489d71421a953debef142b5f",
+        "name" : "forge-flavor-textkit-presentation",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "96ab554217a7a97bbab7bccd9cc195c5be67d9118659fa38c2c6efd806c712ea",
+        "name" : "synthetic-image-engine-presentation",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "151f3e5fa28a9075f6f62b135b28e678b04d3a8e39fc64273dc2b0e5f1230c23",
+        "name" : "protected-spans-visible-source-editable",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "8e4ff1cb3b0c9bd85b607816661be7adcbb4dceea4787141ad164b673dc1dadf",
+        "name" : "flavor-aware-presentation",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "6c821ada8e28355d4cfe7c4a706e637383f0f7ac1660b700239ea9e24ec5d3cc",
+        "name" : "live-view-edits-through-seven-b-model",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "c397010ccb70660c61c15634018746d7dc7ed5fbfc9838877cf8d58bce916e6d",
+        "name" : "native-interactions",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "3866d01e3786b8ca04f0f667355cc757f6c6869ab45c50dd00246d310690c484",
+        "name" : "live-accessibility-hierarchy",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "379529ade71dec3dc2fa8daaebad40da1d9744b1ee58c78ec27f92fa3df53694",
+        "name" : "rich-accessibility-coverage",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "43ec5684a0819588236c474701282cce29be131c00d0bb10d8d6d8723d22ea10",
+        "name" : "accessibility-settings",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "1187db59cc07020046e6d54bc9e083087fc59a5fef21b6b18a98553cc8490c2d",
+        "name" : "large-document-sanity",
+        "passed" : true
+      }
+    ],
+    "constraints" : [
+      "actual VoiceOver speech remains a signed-app manual Task 9 spot-check; live NSAccessibility roles, values, order, and actions are automated in-process",
+      "real user font-scaling geometry remains a manual Task 9 spot-check; semantic font scaling and TextKit attributes are automated",
+      "candidate adoption is deferred to Task 9"
+    ],
+    "finishedAt" : "2026-08-23T22:31:10Z",
+    "negativeControl" : {
+      "evidenceSHA256" : "35fa5198b19b2aed5deb76a9367f6033aacc4a18c58410fd1eef4c776e7edd36",
+      "name" : "preview-and-full-rewrite-reject-arms-fail-fidelity-gate",
+      "passed" : true
+    },
+    "proofID" : "markdown",
+    "requirementIDs" : [
+      "UX-4",
+      "UX-5",
+      "PR-4",
+      "PR-5"
+    ],
+    "revision" : "1",
+    "sourceRevision" : "1d49635633a57c8d7e7e623e5bdbd9d668f968cf",
+    "startedAt" : "2026-08-23T22:31:10Z",
+    "toolVersions" : {
+      "macos" : "26.5.1",
+      "swift" : "Apple Swift version 6.3.3 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)",
+      "xcodebuild" : "Xcode 26.6",
+      "xcodegen" : "Version: 2.46.0"
+    },
+    "verdict" : "accepted-with-constraint"
+  }
+}

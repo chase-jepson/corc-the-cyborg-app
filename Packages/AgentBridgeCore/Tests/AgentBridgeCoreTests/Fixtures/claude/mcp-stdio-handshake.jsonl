@@ -1,0 +1,20 @@
+{"dir": "start", "msg": {"marker_env": "c0", "COMMANDOS_AGENT_SESSION": "1"}}
+{"dir": "<-client", "msg": {"jsonrpc": "2.0", "id": "server-discover-probe-1", "method": "server/discover", "params": {"_meta": {"io.modelcontextprotocol/protocolVersion": "2026-07-28", "io.modelcontextprotocol/clientInfo": {"name": "claude-code", "title": "Claude Code", "version": "2.1.293", "description": "Anthropic's agentic coding tool", "websiteUrl": "https://claude.com/claude-code"}, "io.modelcontextprotocol/clientCapabilities": {"roots": {"listChanged": true}, "elicitation": {"form": {}, "url": {}}}}}}}
+{"dir": "server->", "msg": {"jsonrpc": "2.0", "id": "server-discover-probe-1", "error": {"code": -32601, "message": "method not found"}}}
+{"dir": "<-client", "msg": {"method": "initialize", "params": {"protocolVersion": "2025-11-25", "capabilities": {"roots": {"listChanged": true}, "elicitation": {"form": {}, "url": {}}}, "clientInfo": {"name": "claude-code", "title": "Claude Code", "version": "2.1.293", "description": "Anthropic's agentic coding tool", "websiteUrl": "https://claude.com/claude-code"}}, "jsonrpc": "2.0", "id": 0}}
+{"dir": "server->", "msg": {"jsonrpc": "2.0", "id": 0, "result": {"protocolVersion": "2025-11-25", "capabilities": {"tools": {}}, "serverInfo": {"name": "c0probe", "version": "0.1"}}}}
+{"dir": "<-client", "msg": {"jsonrpc": "2.0", "method": "notifications/initialized"}}
+{"dir": "<-client", "msg": {"method": "tools/list", "jsonrpc": "2.0", "id": 1}}
+{"dir": "server->", "msg": {"jsonrpc": "2.0", "id": 1, "result": {"tools": [{"name": "ping", "description": "Returns pong. Probe tool.", "inputSchema": {"type": "object", "properties": {}}}]}}}
+{"dir": "<-client", "msg": {"method": "tools/call", "params": {"name": "ping", "arguments": {}, "_meta": {"claudecode/toolUseId": "toolu_FAKE0004", "progressToken": 2}}, "jsonrpc": "2.0", "id": 2}}
+{"dir": "server->", "msg": {"jsonrpc": "2.0", "id": 2, "result": {"content": [{"type": "text", "text": "pong"}], "isError": false}}}
+{"dir": "start", "msg": {"marker_env": "c0", "COMMANDOS_AGENT_SESSION": "1"}}
+{"dir": "<-client", "msg": {"jsonrpc": "2.0", "id": "server-discover-probe-1", "method": "server/discover", "params": {"_meta": {"io.modelcontextprotocol/protocolVersion": "2026-07-28", "io.modelcontextprotocol/clientInfo": {"name": "claude-code", "title": "Claude Code", "version": "2.1.293", "description": "Anthropic's agentic coding tool", "websiteUrl": "https://claude.com/claude-code"}, "io.modelcontextprotocol/clientCapabilities": {"roots": {"listChanged": true}, "elicitation": {"form": {}, "url": {}}}}}}}
+{"dir": "server->", "msg": {"jsonrpc": "2.0", "id": "server-discover-probe-1", "error": {"code": -32601, "message": "method not found"}}}
+{"dir": "<-client", "msg": {"method": "initialize", "params": {"protocolVersion": "2025-11-25", "capabilities": {"roots": {"listChanged": true}, "elicitation": {"form": {}, "url": {}}}, "clientInfo": {"name": "claude-code", "title": "Claude Code", "version": "2.1.293", "description": "Anthropic's agentic coding tool", "websiteUrl": "https://claude.com/claude-code"}}, "jsonrpc": "2.0", "id": 0}}
+{"dir": "server->", "msg": {"jsonrpc": "2.0", "id": 0, "result": {"protocolVersion": "2025-11-25", "capabilities": {"tools": {}}, "serverInfo": {"name": "c0probe", "version": "0.1"}}}}
+{"dir": "<-client", "msg": {"jsonrpc": "2.0", "method": "notifications/initialized"}}
+{"dir": "<-client", "msg": {"method": "tools/list", "jsonrpc": "2.0", "id": 1}}
+{"dir": "server->", "msg": {"jsonrpc": "2.0", "id": 1, "result": {"tools": [{"name": "ping", "description": "Returns pong. Probe tool.", "inputSchema": {"type": "object", "properties": {}}}]}}}
+{"dir": "<-client", "msg": {"method": "tools/call", "params": {"name": "ping", "arguments": {}, "_meta": {"claudecode/toolUseId": "toolu_FAKE0008", "progressToken": 2}}, "jsonrpc": "2.0", "id": 2}}
+{"dir": "server->", "msg": {"jsonrpc": "2.0", "id": 2, "result": {"content": [{"type": "text", "text": "pong"}], "isError": false}}}

@@ -1,0 +1,1514 @@
+# Codex 0.161.0 screens: the main conversation and a sub-agent's (CT-122). Zero-spend capture, lane-cx9,
+# 2026-10-10: the real codex-cli 0.161.0 TUI (`--no-daemon`, the default multi-agent tools) in a scratch
+# HOME and CODEX_HOME, talking to a local mock model server that returned one `collaboration.spawn_agent`
+# call; no sign-in, no model spend. pyte 0.8.2 renders of the PTY output; every row of the screen as
+# `NN|text` (1-based row, trailing spaces trimmed); `cursor:` is 1-based. Redacted: the scratch work
+# folder and the thread ids carry same-length placeholders; Codex's own shortened forms of the folder
+# carry the placeholder shortened at the same column. The `v1-` screens: the same capture with
+# `-m gpt-5.5` (multi-agent V1; its spawn_agent loaded through tool_search), lane-cx9 fix round. The
+# `titled-` screens: the mock also answers Codex's hidden thread-title turn (fix round 2).
+
+===== main-one-conversation-idle: main conversation, no sub-agent yet, idle input
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9work
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna default · /private/tmp/commandos-probe/cx9work
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== main-one-conversation-working: main conversation, no sub-agent yet, a turn runs
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9work
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|› spawn one sub-agent
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|• Working (1s • esc to interrupt)
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna default · /private/tmp/commandos-probe/cx9work
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== main-labeled-idle: main conversation after the spawn, its sub-agent still runs
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9work
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|› spawn one sub-agent
+15|
+16|
+17|• Started `/root/cx9_sub`
+18|
+19|• MAINDONE
+20|
+21|  Worked for 10s • 9:25 AM
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna default · /private/tmp/commandos-probe/cx9work · Main [default]
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== main-slash-popup: main conversation, /subagents typed: the slash-command popup
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9work
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|› spawn one sub-agent
+15|
+16|
+17|• Started `/root/cx9_sub`
+18|
+19|• MAINDONE
+20|
+21|  Worked for 10s • 9:25 AM
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|› /subagents  switch between this session's subagents
+36|
+37|› /subagents
+38|
+39|  GPT-6-Luna default · /private/tmp/commandos-probe/cx9work · Main [default]
+40|
+cursor: row=37 col=13 hidden=False size=120x40
+
+===== picker-open: the /subagents picker over the main conversation
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9work
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|› spawn one sub-agent
+15|
+16|
+17|• Started `/root/cx9_sub`
+18|
+19|• MAINDONE
+20|
+21|  Worked for 10s • 9:25 AM
+22|
+23|/subagents
+24|Sub-agents running
+25|
+26|  • `/root/cx9_sub`
+27|    No recent activity yet.
+28|
+29|
+30|
+31|
+32|
+33|  Subagents
+34|  Select an agent to watch. ⌥← previous, ⌥→ next.
+35|
+36|
+37|› 1. • Main [default] (current)  00000000-0000-4000-8000-00000000c901
+38|  2. • /root/cx9_sub             00000000-0000-4000-8000-00000000c902
+39|
+40|  enter select · esc back
+cursor: row=27 col=28 hidden=True size=120x40
+
+===== picker-subagent-row: the /subagents picker with the sub-agent row selected
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9work
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|› spawn one sub-agent
+15|
+16|
+17|• Started `/root/cx9_sub`
+18|
+19|• MAINDONE
+20|
+21|  Worked for 10s • 9:25 AM
+22|
+23|/subagents
+24|Sub-agents running
+25|
+26|  • `/root/cx9_sub`
+27|    No recent activity yet.
+28|
+29|
+30|
+31|
+32|
+33|  Subagents
+34|  Select an agent to watch. ⌥← previous, ⌥→ next.
+35|
+36|
+37|  1. • Main [default] (current)  00000000-0000-4000-8000-00000000c901
+38|› 2. • /root/cx9_sub             00000000-0000-4000-8000-00000000c902
+39|
+40|  enter select · esc back
+cursor: row=38 col=121 hidden=True size=120x40
+
+===== subagent-working: the sub-agent's conversation while its turn runs
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9work
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|• Working (5s • esc to interrupt)
+35|
+36|
+37|› Viewing sub-agent — direct input is disabled
+38|
+39|  GPT-6-Luna medium · /private/tmp/commandos-probe/cx9work · `/root/cx9_sub`
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== subagent-idle: the sub-agent's conversation, idle input
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9work
+04|
+05|• SUBDONE
+06|
+07|  Worked for 1m 15s • 9:26 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Viewing sub-agent — direct input is disabled
+38|
+39|  GPT-6-Luna medium · /private/tmp/commandos-probe/cx9work · `/root/cx9_sub`
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== subagent-draft: the sub-agent's conversation, one letter typed
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9work
+04|
+05|• SUBDONE
+06|
+07|  Worked for 1m 15s • 9:26 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› x
+38|
+39|  GPT-6-Luna medium · /private/tmp/commandos-probe/cx9work · `/root/cx9_sub`
+40|
+cursor: row=37 col=4 hidden=False size=120x40
+
+===== subagent-shortcuts: the sub-agent's conversation, ? shortcut overlay
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9work
+04|
+05|• SUBDONE
+06|
+07|  Worked for 1m 15s • 9:26 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|  Keyboard shortcuts
+24|
+25|  Compose                       Session                   Transcript (open first)
+26|  /        Commands             tab   Send message        ⌃t            Open transcript
+27|  @        Mention files        ⇧tab  Change mode         f3            Find text
+28|  !        Shell command        ⌥,    Less reasoning      pgup / pgdn   Scroll
+29|  ⌃j       New line             ⌥.    More reasoning      ⌃space        Start selection
+30|  ⌃v       Paste image          f8    Voice               ⌃home / ⌃end  Top / latest
+31|  ⌃g       External editor      f4    Inspect activity    ⇧⌥, / ⇧⌥.     Top / latest
+32|  ⌃r       Search history       ⌃c    Quit
+33|  esc esc  Edit last message
+34|
+35|  /keymap customize
+36|
+37|› Viewing sub-agent — direct input is disabled
+38|
+39|  GPT-6-Luna medium · /private/tmp/commandos-probe/cx9work · `/root/cx9_sub`
+40|  ? / esc close
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== subagent-esc-hint: the sub-agent's conversation, one Esc (esc hint)
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9work
+04|
+05|• SUBDONE
+06|
+07|  Worked for 1m 15s • 9:26 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Viewing sub-agent — direct input is disabled
+38|
+39|  GPT-6-Luna medium · /private/tmp/commandos-probe/cx9work · `/root/cx9_sub`
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== main-after-previous-agent-key: back on the main conversation after Alt+Left
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9work
+04|
+05|
+06|› spawn one sub-agent
+07|
+08|
+09|• Started `/root/cx9_sub`
+10|
+11|• MAINDONE
+12|
+13|  Worked for 10s • 9:25 AM
+14|
+15|• Completed `/root/cx9_sub`
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna default · /private/tmp/commandos-probe/cx9work · Main [default]
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== picker-from-main: the /subagents picker opened from the main conversation
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9work
+04|
+05|
+06|› spawn one sub-agent
+07|
+08|
+09|• Started `/root/cx9_sub`
+10|
+11|• MAINDONE
+12|
+13|  Worked for 10s • 9:25 AM
+14|
+15|• Completed `/root/cx9_sub`
+16|
+17|/subagents
+18|Sub-agents running
+19|
+20|  • No sub-agents running.
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|  Subagents
+34|  Select an agent to watch. ⌥← previous, ⌥→ next.
+35|
+36|
+37|› 1. • Main [default] (current)  00000000-0000-4000-8000-00000000c901
+38|  2. • /root/cx9_sub             00000000-0000-4000-8000-00000000c902
+39|
+40|  enter select · esc back
+cursor: row=20 col=27 hidden=True size=120x40
+
+===== main-shortcuts: the main conversation, ? shortcut overlay
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9work
+04|
+05|
+06|› spawn one sub-agent
+07|
+08|
+09|• Started `/root/cx9_sub`
+10|
+11|• MAINDONE
+12|
+13|  Worked for 10s • 9:25 AM
+14|
+15|• Completed `/root/cx9_sub`
+16|
+17|/subagents
+18|Sub-agents running
+19|
+20|  • No sub-agents running.
+21|
+22|
+23|  Keyboard shortcuts
+24|
+25|  Compose                       Session                   Transcript (open first)
+26|  /        Commands             tab   Send message        ⌃t            Open transcript
+27|  @        Mention files        ⇧tab  Change mode         f3            Find text
+28|  !        Shell command        ⌥,    Less reasoning      pgup / pgdn   Scroll
+29|  ⌃j       New line             ⌥.    More reasoning      ⌃space        Start selection
+30|  ⌃v       Paste image          f8    Voice               ⌃home / ⌃end  Top / latest
+31|  ⌃g       External editor      f4    Inspect activity    ⇧⌥, / ⇧⌥.     Top / latest
+32|  ⌃r       Search history       ⌃c    Quit
+33|  esc esc  Edit last message
+34|
+35|  /keymap customize
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna default · /private/tmp/commandos-probe/cx9work · Main [default]
+40|  ? / esc close
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== main-esc-hint: the main conversation, one Esc (esc hint)
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9work
+04|
+05|
+06|› spawn one sub-agent
+07|
+08|
+09|• Started `/root/cx9_sub`
+10|
+11|• MAINDONE
+12|
+13|  Worked for 10s • 9:25 AM
+14|
+15|• Completed `/root/cx9_sub`
+16|
+17|/subagents
+18|Sub-agents running
+19|
+20|  • No sub-agents running.
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna default · /private/tmp/commandos-probe/cx9work · Main [default]
+40|  esc again to edit previous message
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== main-draft: the main conversation, one letter typed
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9work
+04|
+05|
+06|› spawn one sub-agent
+07|
+08|
+09|• Started `/root/cx9_sub`
+10|
+11|• MAINDONE
+12|
+13|  Worked for 10s • 9:25 AM
+14|
+15|• Completed `/root/cx9_sub`
+16|
+17|/subagents
+18|Sub-agents running
+19|
+20|  • No sub-agents running.
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› x
+38|
+39|  GPT-6-Luna default · /private/tmp/commandos-probe/cx9work · Main [default]
+40|
+cursor: row=37 col=4 hidden=False size=120x40
+
+===== subagent-80-columns: the sub-agent's conversation at 80x40
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9work
+04|
+05|• SUBDONE
+06|
+07|  Worked for 2s • 9:30 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Viewing sub-agent — direct input is disabled
+38|
+39|  GPT-6-Luna medium · /private/tmp/commandos-probe/cx9work · `/root/cx9_sub`
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=80x40
+
+===== subagent-60-columns: the sub-agent's conversation at 60x40
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9work
+04|
+05|• SUBDONE
+06|
+07|  Worked for 2s • 9:30 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Viewing sub-agent — direct input is disabled
+38|
+39|  GPT-6-Luna medium · /private/tmp/commandos-probe/cx9work …
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=60x40
+
+===== subagent-40-columns: the sub-agent's conversation at 40x40
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/…/cx9work
+04|
+05|• SUBDONE
+06|
+07|  Worked for 2s • 9:30 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Viewing sub-agent — direct input is d
+38|
+39|  GPT-6-Luna medium · /private/tmp/comm…
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=40x40
+
+===== main-80-columns: the main conversation at 80x40
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9work
+04|
+05|
+06|› spawn one sub-agent
+07|
+08|
+09|• Started `/root/cx9_sub`
+10|
+11|• MAINDONE
+12|
+13|  Worked for 2s • 9:30 AM
+14|
+15|• Completed `/root/cx9_sub`
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna default · /private/tmp/commandos-probe/cx9work · Main [default]
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=80x40
+
+===== main-60-columns: the main conversation at 60x40
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9work
+04|
+05|
+06|› spawn one sub-agent
+07|
+08|
+09|• Started `/root/cx9_sub`
+10|
+11|• MAINDONE
+12|
+13|  Worked for 2s • 9:30 AM
+14|
+15|• Completed `/root/cx9_sub`
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna default · /private/tmp/commandos-probe/cx9work…
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=60x40
+
+===== main-40-columns: the main conversation at 40x40
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/…/cx9work
+04|
+05|
+06|› spawn one sub-agent
+07|
+08|
+09|• Started `/root/cx9_sub`
+10|
+11|• MAINDONE
+12|
+13|  Worked for 2s • 9:30 AM
+14|
+15|• Completed `/root/cx9_sub`
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna default · /private/tmp/com…
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=40x40
+
+===== v1-main-one-conversation-idle: multi-agent V1 (gpt-5.5): main conversation, no sub-agent yet
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9-v1work
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-5.5 default · /private/tmp/commandos-probe/cx9-v1work
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== v1-main-labeled-idle: multi-agent V1: main conversation after the spawn
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9-v1work
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|› spawn one sub-agent
+15|
+16|
+17|• Spawned 00000000-0000-4000-8000-00000000c906 (gpt-5.5 medium)
+18|  └ CX9-SUBAGENT-TASK: reply with the single word SUBDONE
+19|
+20|• MAINDONE
+21|
+22|  Worked for <1s • 11:10 AM
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-5.5 default · /private/tmp/commandos-probe/cx9-v1work · Main [default]
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== v1-picker-open: multi-agent V1: the /subagents picker
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9-v1work
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|› spawn one sub-agent
+15|
+16|
+17|• Spawned 00000000-0000-4000-8000-00000000c906 (gpt-5.5 medium)
+18|  └ CX9-SUBAGENT-TASK: reply with the single word SUBDONE
+19|
+20|• MAINDONE
+21|
+22|  Worked for <1s • 11:10 AM
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|  Subagents
+34|  Select an agent to watch. ⌥← previous, ⌥→ next.
+35|
+36|
+37|› 1. • Main [default] (current)  00000000-0000-4000-8000-00000000c905
+38|  2. • Peirce                    00000000-0000-4000-8000-00000000c906
+39|
+40|  enter select · esc back
+cursor: row=38 col=14 hidden=True size=120x40
+
+===== v1-subagent-idle: multi-agent V1: the sub-agent's conversation, idle: a bare nickname, and the input box takes text
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9-v1work
+04|
+05|
+06|› CX9-SUBAGENT-TASK: reply with the single word SUBDONE
+07|
+08|
+09|• SUBDONE
+10|
+11|  Worked for <1s • 11:10 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-5.5 medium · /private/tmp/commandos-probe/cx9-v1work · Peirce
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== v1-subagent-draft: multi-agent V1: the sub-agent's conversation, one letter typed
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9-v1work
+04|
+05|
+06|› CX9-SUBAGENT-TASK: reply with the single word SUBDONE
+07|
+08|
+09|• SUBDONE
+10|
+11|  Worked for <1s • 11:10 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› x
+38|
+39|  GPT-5.5 medium · /private/tmp/commandos-probe/cx9-v1work · Peirce
+40|
+cursor: row=37 col=4 hidden=False size=120x40
+
+===== v1-main-after-previous-agent-key: multi-agent V1: back on main after Alt+Left
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9-v1work
+04|
+05|
+06|› spawn one sub-agent
+07|
+08|
+09|• Spawned Peirce (gpt-5.5 medium)
+10|  └ CX9-SUBAGENT-TASK: reply with the single word SUBDONE
+11|
+12|• MAINDONE
+13|
+14|  Worked for <1s • 11:10 AM
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-5.5 default · /private/tmp/commandos-probe/cx9-v1work · Main [default]
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== titled-main-one-conversation: titled (mock answers the title turn): one conversation, the thread's name last
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9-t2work
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|› say hello
+15|
+16|
+17|• OK
+18|
+19|  Worked for <1s • 12:04 PM
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna default · /private/tmp/commandos-probe/cx9-t2work · Fix the login bug
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== titled-main-labeled: titled: main after a V2 spawn, its name then its label
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9-t2work
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|› say hello
+15|
+16|
+17|• OK
+18|
+19|  Worked for <1s • 12:04 PM
+20|
+21|
+22|› spawn one sub-agent
+23|
+24|
+25|• Started `/root/cx9_sub`
+26|
+27|• MAINDONE
+28|
+29|  Worked for <1s • 12:04 PM
+30|
+31|• Completed `/root/cx9_sub`
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna default · /private/tmp/commandos-probe/cx9-t2work · Fix the login bug · Main [default]
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== titled-subagent-v2: titled session: the V2 sub-agent's conversation
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9-t2work
+04|
+05|• SUBDONE
+06|
+07|  Worked for <1s • 12:04 PM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Viewing sub-agent — direct input is disabled
+38|
+39|  GPT-6-Luna medium · /private/tmp/commandos-probe/cx9-t2work · `/root/cx9_sub`
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== titled-main-25-line-paste: titled: main with a 25-line inline paste (874 chars) in the input box, before the Enter
+01|› spawn one sub-agent
+02|
+03|
+04|• Started `/root/cx9_sub`
+05|
+06|• MAINDONE
+07|
+08|  Worked for <1s • 12:04 PM
+09|
+10|• Completed `/root/cx9_sub`
+11|
+12|
+13|› line 01 of a CommandOS body pasted
+14|  line 02 of a CommandOS body pasted
+15|  line 03 of a CommandOS body pasted
+16|  line 04 of a CommandOS body pasted
+17|  line 05 of a CommandOS body pasted
+18|  line 06 of a CommandOS body pasted
+19|  line 07 of a CommandOS body pasted
+20|  line 08 of a CommandOS body pasted
+21|  line 09 of a CommandOS body pasted
+22|  line 10 of a CommandOS body pasted
+23|  line 11 of a CommandOS body pasted
+24|  line 12 of a CommandOS body pasted
+25|  line 13 of a CommandOS body pasted
+26|  line 14 of a CommandOS body pasted
+27|  line 15 of a CommandOS body pasted
+28|  line 16 of a CommandOS body pasted
+29|  line 17 of a CommandOS body pasted
+30|  line 18 of a CommandOS body pasted
+31|  line 19 of a CommandOS body pasted
+32|  line 20 of a CommandOS body pasted
+33|  line 21 of a CommandOS body pasted
+34|  line 22 of a CommandOS body pasted
+35|  line 23 of a CommandOS body pasted
+36|  line 24 of a CommandOS body pasted
+37|  line 25 of a CommandOS body pasted
+38|
+39|  GPT-6-Luna default · /private/tmp/commandos-probe/cx9-t2work · Fix the login bug · Main [default]
+40|
+cursor: row=37 col=37 hidden=False size=120x40
+
+===== titled-main-25-line-paste-40-columns: the same paste at 40x40
+01|› spawn one sub-agent
+02|
+03|
+04|• Started `/root/cx9_sub`
+05|
+06|• MAINDONE
+07|
+08|  Worked for <1s • 12:04 PM
+09|
+10|• Completed `/root/cx9_sub`
+11|
+12|
+13|› line 01 of a CommandOS body pasted
+14|  line 02 of a CommandOS body pasted
+15|  line 03 of a CommandOS body pasted
+16|  line 04 of a CommandOS body pasted
+17|  line 05 of a CommandOS body pasted
+18|  line 06 of a CommandOS body pasted
+19|  line 07 of a CommandOS body pasted
+20|  line 08 of a CommandOS body pasted
+21|  line 09 of a CommandOS body pasted
+22|  line 10 of a CommandOS body pasted
+23|  line 11 of a CommandOS body pasted
+24|  line 12 of a CommandOS body pasted
+25|  line 13 of a CommandOS body pasted
+26|  line 14 of a CommandOS body pasted
+27|  line 15 of a CommandOS body pasted
+28|  line 16 of a CommandOS body pasted
+29|  line 17 of a CommandOS body pasted
+30|  line 18 of a CommandOS body pasted
+31|  line 19 of a CommandOS body pasted
+32|  line 20 of a CommandOS body pasted
+33|  line 21 of a CommandOS body pasted
+34|  line 22 of a CommandOS body pasted
+35|  line 23 of a CommandOS body pasted
+36|  line 24 of a CommandOS body pasted
+37|  line 25 of a CommandOS body pasted
+38|
+39|  GPT-6-Luna default · /private/tmp/com…
+40|
+cursor: row=37 col=37 hidden=False size=40x40
+
+===== titled-v1-main-labeled: titled, multi-agent V1: main after the spawn
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9-t1work
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|› spawn one sub-agent
+15|
+16|
+17|• Spawned 00000000-0000-4000-8000-00000000c907 (gpt-5.5 medium)
+18|  └ CX9-SUBAGENT-TASK: reply with the single word SUBDONE
+19|
+20|• MAINDONE
+21|
+22|  Worked for <1s • 12:06 PM
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-5.5 default · /private/tmp/commandos-probe/cx9-t1work · Fix the login bug · Main [default]
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== titled-v1-subagent: titled, multi-agent V1: the sub-agent's conversation
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx9-t1work
+04|
+05|
+06|› CX9-SUBAGENT-TASK: reply with the single word SUBDONE
+07|
+08|
+09|• SUBDONE
+10|
+11|  Worked for <1s • 12:06 PM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-5.5 medium · /private/tmp/commandos-probe/cx9-t1work · Locke
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40

@@ -1,0 +1,23 @@
+{
+  "$comment": "SYNTHETIC TEMPLATE (Foundation Task 5, ruling O-5 + A1-1). Committed for hashing; the real seeded copy substitutes the <...> placeholders with scratch paths outside the repo. No credential or real home path appears. The seeded hook event roster (Stop, SessionStart) is the A1-1 minimum; any further event is added ONLY if the execution-date A1-3 probe records it documented. FENCE SEMANTICS (LIVE-PROBED 2026-08-22, executor-spare8 — supersedes both the spare6 claim's mis-application AND commit 2e975b4): permission precedence is deny > ask > allow (deny wins). The sender + recipient run in dontAsk mode with an ALLOW-LIST ONLY: dontAsk auto-denies every tool not explicitly allowed (plus built-in read-only Bash). For FILE tools, ONLY Edit(path) rules gate writes — an Edit(path) rule covers Write/Edit/MultiEdit INCLUDING creating a new file; Write(path) rules are IGNORED by file permission checks (the CLI itself warns to use Edit instead), so NO Write(...) rule is listed. CRITICAL PATH SYNTAX (docs.claude.com/en/permissions): a SINGLE leading slash anchors RELATIVE TO THE SETTINGS SOURCE (project root), NOT the filesystem root — a single-slash Edit(/abs/path/**) never matches an absolute path so every file write is DENIED (this single-slash anchor was the real and only bug behind the blocked live Claude cells; 2e975b4's 'add Write / Edit-does-not-cover-Write' theory was wrong). A DOUBLE leading slash is filesystem-absolute. The seeded rules use Edit(/<PLACEHOLDER>/**) where the placeholder expands to an absolute path, yielding a double-slash //abs form — the correct filesystem-absolute anchor. Live-probed: the sender writes its outbox origination (O-1) and the recipient creates <messageID>.received then <messageID>.ack.json (O-7) unattended, while an out-of-fence write is DENIED (the path fence holds). SendMessage + ListAgents are allowlisted and crossSessionInbound is accept so the same-home Claude self-pair (O-1) sends + receives unattended with no prompt (docs.claude.com/en/cross-session-messaging). O-5-analogous permission-config amendment, non-credential; writes are fenced to the scratch drop dirs only.",
+  "permissions": {
+    "defaultMode": "dontAsk",
+    "allow": [
+      "Edit(/<COMMANDOS_ACK_DROP>/**)",
+      "Edit(/<COMMANDOS_OUTBOX>/**)",
+      "Read(/<COMMANDOS_INBOX>/**)",
+      "Bash(sleep:*)",
+      "SendMessage",
+      "ListAgents"
+    ]
+  },
+  "crossSessionInbound": "accept",
+  "hooks": {
+    "Stop": [
+      { "hooks": [ { "type": "command", "command": "<COMMANDOS_HOOK_SCRIPT>" } ] }
+    ],
+    "SessionStart": [
+      { "hooks": [ { "type": "command", "command": "<COMMANDOS_HOOK_SCRIPT>" } ] }
+    ]
+  }
+}

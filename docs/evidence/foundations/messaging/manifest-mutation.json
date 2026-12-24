@@ -1,0 +1,161 @@
+{
+  "allProven": true,
+  "discipline": "each mutation reverts one guard, its NAMED test goes RED, the source is restored byte-identical (sha256 == baseline). Zero provider usage \u2014 all tests run against fake transports.",
+  "harness": "mutate5c.py (executor-spare4); mutate_codex_fix.py (executor-spare6, 5c-codex-1..5 idle fix); mutate_busy.py (executor-spare6, 5c-codex-busy-1..2)",
+  "mutationCount": 19,
+  "mutations": [
+    {
+      "file": "Messaging/DeliveryHarness/RecipientAdapter.swift",
+      "fileBaselineSHA256": "8106d3928b4122a634f8eb07bb90d8a60079ceb6d683e8666c4265ea40713a08",
+      "mutation": "5c-1 premature-delivery",
+      "namedTest": "MessagingProofTests/RecipientAdapterTests/testAdapterReportsAcceptedNoAckWhenTransportAcceptsButNeverAcks",
+      "restoredByteIdentical": true,
+      "status": "RED"
+    },
+    {
+      "file": "Messaging/DeliveryHarness/RecipientAdapter.swift",
+      "fileBaselineSHA256": "8106d3928b4122a634f8eb07bb90d8a60079ceb6d683e8666c4265ea40713a08",
+      "mutation": "5c-2 nonce-validation-dropped",
+      "namedTest": "MessagingProofTests/RecipientAdapterTests/testAdapterRejectsAckWithWrongNonce",
+      "restoredByteIdentical": true,
+      "status": "RED"
+    },
+    {
+      "file": "Messaging/DeliveryHarness/RecipientAdapter.swift",
+      "fileBaselineSHA256": "8106d3928b4122a634f8eb07bb90d8a60079ceb6d683e8666c4265ea40713a08",
+      "mutation": "5c-3 document-fallback-claims-live",
+      "namedTest": "MessagingProofTests/RecipientAdapterTests/testDocumentFallbackAdapterNeverReportsLiveDelivery",
+      "restoredByteIdentical": true,
+      "status": "RED"
+    },
+    {
+      "file": "Messaging/DeliveryHarness/CodexAppServerAdapter.swift",
+      "fileBaselineSHA256": "92a4a7587ff691cd55f534ba046792f52a29fe8c56a1d7f99d278dc7d38a99dc",
+      "mutation": "5c-codex stale-turn-typed-retry-dropped",
+      "namedTest": "MessagingProofTests/CodexAppServerAdapterTests/testCodexStaleExpectedTurnIdProducesTypedRetryNeverWrongTurnAppend",
+      "restoredByteIdentical": true,
+      "status": "RED"
+    },
+    {
+      "file": "Messaging/DeliveryHarness/SafeBoundaryDetector.swift",
+      "fileBaselineSHA256": "e85781f81ca15ab13e51d318ab2279a43b4afbdcec9386ebe344925b8f3bbfc4",
+      "mutation": "5c-10 ladder-order-ignores-staleness-T",
+      "namedTest": "MessagingProofTests/SafeBoundaryLadderTests/testStaleHookSignalDowngradesToPtyFallback",
+      "restoredByteIdentical": true,
+      "status": "RED"
+    },
+    {
+      "file": "Messaging/DeliveryHarness/ClaudePromptBoundaryAdapter.swift",
+      "fileBaselineSHA256": "fa0c586d7a54a191772867ef8a0afb773111dfc2e2e7be5f60ab18166b0c5dda",
+      "mutation": "5c-4 busy-safe-boundary-check-dropped",
+      "namedTest": "MessagingProofTests/ClaudePromptBoundaryAdapterTests/testBusyDeliveryHoldsWhenNotAtIdleBoundary",
+      "restoredByteIdentical": true,
+      "status": "RED"
+    },
+    {
+      "file": "Messaging/Fixtures/hooks/commandos-boundary-hook.sh",
+      "fileBaselineSHA256": "2f8bc97ab0df7e80ca32bf6cbc1d8980784b9e52cd581c2054312fbfa5cde9ad",
+      "mutation": "5c-11 hook-script-decision-neutrality-broken",
+      "namedTest": "MessagingProofTests/HookScriptTests/testHookScriptIsDecisionNeutralFailOpen",
+      "restoredByteIdentical": true,
+      "status": "RED"
+    },
+    {
+      "file": "Messaging/DeliveryHarness/MessagingPreflight.swift",
+      "fileBaselineSHA256": "bdcca345d8d29fdbffc99f9ca6805c943d986cccaa02b5fd51af5721fb661e98",
+      "mutation": "5c-6 turn-ledger-cap-check-dropped",
+      "namedTest": "MessagingProofTests/MessagingPreflightTests/testTurnLedgerAbortsWhenChargeExceedsCap",
+      "restoredByteIdentical": true,
+      "status": "RED"
+    },
+    {
+      "file": "Messaging/DeliveryHarness/MessagingPreflight.swift",
+      "fileBaselineSHA256": "bdcca345d8d29fdbffc99f9ca6805c943d986cccaa02b5fd51af5721fb661e98",
+      "mutation": "5c-7 pre-run-print-suppressed",
+      "namedTest": "MessagingProofTests/MessagingPreflightTests/testPreRunPrintGatekeeperAuthorizesOnlyWithCompletePrint",
+      "restoredByteIdentical": true,
+      "status": "RED"
+    },
+    {
+      "file": "Messaging/DeliveryHarness/LiveMatrix.swift",
+      "fileBaselineSHA256": "67b3b8f3a3b9443570cce85a21641955970ca635940c8a40cad5b8fe5503c09b",
+      "mutation": "5c-5 outage-isolation-dropped",
+      "namedTest": "MessagingProofTests/LiveMatrixTests/testOutageIsolationOneDeadEndpointDoesNotStallOthers",
+      "restoredByteIdentical": true,
+      "status": "RED"
+    },
+    {
+      "file": "Messaging/DeliveryHarness/LiveMatrix.swift",
+      "fileBaselineSHA256": "67b3b8f3a3b9443570cce85a21641955970ca635940c8a40cad5b8fe5503c09b",
+      "mutation": "5c-8 cross-home-discovery-without-validated-peer",
+      "namedTest": "MessagingProofTests/LiveMatrixTests/testCrossHomeDiscoveryNegativeControlRejectsUnvalidatedPeer",
+      "restoredByteIdentical": true,
+      "status": "RED"
+    },
+    {
+      "file": "Messaging/DeliveryHarness/LiveMatrix.swift",
+      "fileBaselineSHA256": "67b3b8f3a3b9443570cce85a21641955970ca635940c8a40cad5b8fe5503c09b",
+      "mutation": "5c-9 retained-evidence-resume-respends",
+      "namedTest": "MessagingProofTests/LiveMatrixTests/testResumeRetainsPriorPassedCellsWithoutRespend",
+      "restoredByteIdentical": true,
+      "status": "RED"
+    },
+    {
+      "file": "Messaging/DeliveryHarness/LiveTransports.swift",
+      "fileBaselineSHA256": "7368225edae66fad37bec55a99d061eb8af0d3b216e839c75ccdb5759ebaf940",
+      "mutation": "5c-codex-1 approval-responder-returns-nil",
+      "namedTest": "MessagingProofTests/CodexApprovalAndTurnInputTests/testApprovalResponderApprovesV2CommandAndFileApprovals",
+      "restoredByteIdentical": true,
+      "status": "RED"
+    },
+    {
+      "file": "Messaging/DeliveryHarness/LiveTransports.swift",
+      "fileBaselineSHA256": "7368225edae66fad37bec55a99d061eb8af0d3b216e839c75ccdb5759ebaf940",
+      "mutation": "5c-codex-2 approve-decision-flipped-to-denial",
+      "namedTest": "MessagingProofTests/CodexApprovalAndTurnInputTests/testApprovalResponderDecisionIsApproveNeverDeny",
+      "restoredByteIdentical": true,
+      "status": "RED"
+    },
+    {
+      "file": "Messaging/DeliveryHarness/LiveTransports.swift",
+      "fileBaselineSHA256": "7368225edae66fad37bec55a99d061eb8af0d3b216e839c75ccdb5759ebaf940",
+      "mutation": "5c-codex-3 request-id-not-echoed",
+      "namedTest": "MessagingProofTests/CodexApprovalAndTurnInputTests/testApprovalResponderEchoesRequestIdIncludingStringId",
+      "restoredByteIdentical": true,
+      "status": "RED"
+    },
+    {
+      "file": "Messaging/DeliveryHarness/LiveAckDrop.swift",
+      "fileBaselineSHA256": "95097cb16bed4f070c0f0cd68eaca61d89d509fcff8a716e02e7ae4d0bac67f0",
+      "mutation": "5c-codex-4 codex-turn-input-reverts-to-bare-block",
+      "namedTest": "MessagingProofTests/CodexApprovalAndTurnInputTests/testCodexTurnInputBeginsWithBlockAndDrivesAgentsMdAck",
+      "restoredByteIdentical": true,
+      "status": "RED"
+    },
+    {
+      "file": "Messaging/DeliveryHarness/LiveTransports.swift",
+      "fileBaselineSHA256": "7368225edae66fad37bec55a99d061eb8af0d3b216e839c75ccdb5759ebaf940",
+      "mutation": "5c-codex-5 classifier-ignores-approval-server-request",
+      "namedTest": "MessagingProofTests/CodexApprovalAndTurnInputTests/testClassifyApprovalRequestYieldsReply",
+      "restoredByteIdentical": true,
+      "status": "RED"
+    },
+    {
+      "file": "Messaging/DeliveryHarness/CodexAppServerAdapter.swift",
+      "fileBaselineSHA256": "9b45d8d082469e5d17463fe8e31acaa3c01d09b384de8469e7fae96d73e4a3ff",
+      "mutation": "5c-codex-busy-1 busy-done-marker-check-dropped",
+      "namedTest": "MessagingProofTests/CodexAppServerAdapterTests/testCodexBusyDeliveryWithoutDoneMarkerIsRetryableFailureNeverAcknowledged",
+      "restoredByteIdentical": true,
+      "status": "RED"
+    },
+    {
+      "file": "Messaging/DeliveryHarness/LiveAckDrop.swift",
+      "fileBaselineSHA256": "f66d3262114dfcb6b1c969444e113d1c011cbe4dc31b5247352a1b03665f5887",
+      "mutation": "5c-codex-busy-2 busy-task-builder-drops-done-marker",
+      "namedTest": "MessagingProofTests/CodexBusyTaskTests/testCodexBusyTaskHasMultiStepStructureDoneMarkerAndAckOnSteer",
+      "restoredByteIdentical": true,
+      "status": "RED"
+    }
+  ],
+  "proof": "foundation-task-5-messaging-5c-offline"
+}

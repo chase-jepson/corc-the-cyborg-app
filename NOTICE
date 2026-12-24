@@ -1,0 +1,33 @@
+Corc the Cyborg
+Copyright (c) 2026 Chase Jepson
+
+The code in this repository is under the MIT License (LICENSE), except the parts named below.
+
+1. Corc artwork: not under the MIT License
+
+The Corc character, its artwork and its animations are not under the MIT License,
+and this repository gives no license to reuse them. Chase Jepson made them with
+AI help. They are not hand-drawn: the first image was generated with ChatGPT, and
+the vector art and animations were built from it with AI tools.
+
+Copyright law in many countries protects only what a person created, so parts of
+this artwork may have no copyright. Chase Jepson reserves all rights that exist in
+it, and claims none beyond those.
+
+Corc is the character of Chase Jepson's app, Corc the Cyborg. Please do not use
+Corc, its name or its look as the face of another project or product.
+
+This covers:
+
+- Packages/CorcAvatarCore/Sources/CorcAvatarHost/Runtime/corc-vector.svg
+- Packages/CorcAvatarCore/Sources/CorcAvatarHost/Runtime/corc-animations.js
+- Packages/CorcAvatarCore/Sources/CorcAvatarHost/Host/corc-neutral.png
+- Packages/CorcAvatarCore/Tests/CorcAvatarHostTests/Fixtures/neutral-400.png
+- App/Resources/Assets.xcassets (the app icon and the menu bar images)
+
+You may build and run this repository with these files for your own use. To share a changed
+version of the app, replace them with your own artwork.
+
+2. Third-party material
+
+THIRD-PARTY-NOTICES.md lists it, with its licenses.

@@ -1,0 +1,55 @@
+{
+ "note": "Codex 0.166.0 PTY output of ng-pursuing-x-1794476616, the narrow-goal lane's zero-spend capture (2026-11-12), the real TUI and a local stand-in answering 429 for a goal. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/narrowgoal-0166-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "q-goal-set-120",
+   "offset": 17541
+  },
+  {
+   "screen": "q-goal-120",
+   "offset": 19303
+  },
+  {
+   "screen": "q-goal-100",
+   "offset": 22153
+  },
+  {
+   "screen": "q-goal-95",
+   "offset": 24939
+  },
+  {
+   "screen": "q-goal-92",
+   "offset": 27707
+  },
+  {
+   "screen": "q-goal-90",
+   "offset": 30490
+  },
+  {
+   "screen": "q-goal-89",
+   "offset": 33247
+  },
+  {
+   "screen": "q-goal-88",
+   "offset": 36000
+  },
+  {
+   "screen": "q-goal-87",
+   "offset": 38792
+  },
+  {
+   "screen": "q-goal-86",
+   "offset": 41517
+  },
+  {
+   "screen": "q-goal-80",
+   "offset": 44261
+  },
+  {
+   "screen": "q-goal-65",
+   "offset": 46964
+  }
+ ]
+}

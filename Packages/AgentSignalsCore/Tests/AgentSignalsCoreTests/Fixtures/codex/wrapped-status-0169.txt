@@ -1,0 +1,212 @@
+# Codex 0.169.0, captured at fixed PTY sizes and replayed through SwiftTerm.
+# The captured frames are settled alternate-screen views. Rows use PaneScreen trimming.
+===== actual-side-draft-50: 50 columns
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|› sample draft
+26|
+27|  GPT-6-Sol default Fast · /private/tmp/corc89w-
+28|  eQL7om/work · Initial sample title · Agent
+cursor: row=25 col=15 hidden=False size=50x28
+===== main-95: 95 columns
+01|
+02|  >_ OpenAI Codex (v0.169.0)
+03|     /private/tmp/corc89w-Vn1h75/work
+04|
+05|
+06|› Offline fixture seed 87A1B2C3. Reply exactly READY.
+07|
+08|
+09|• READY
+10|
+11|  Worked for <1s • 3:33 PM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|› Ask Codex to do anything
+26|
+27|  GPT-6-Sol default Fast · /private/tmp/corc89w-Vn1h75/work · Initial sample title
+28|  ← for agents · ? for shortcuts
+cursor: row=25 col=3 hidden=False size=95x28
+===== matched-main-draft-50: 50 columns
+01|
+02|  >_ OpenAI Codex (v0.169.0)
+03|     /private/tmp/corc89w-pKhNbD/work
+04|
+05|
+06|› Offline fixture seed 87A1B2C3. Reply exactly
+07|  READY.
+08|
+09|
+10|• READY
+11|
+12|  Worked for <1s • 3:34 PM
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|› sample draft
+26|
+27|  GPT-6-Sol default Fast · /private/tmp/corc89w-
+28|  pKhNbD/work · Initial sample title
+cursor: row=25 col=15 hidden=False size=50x28
+===== matched-main-draft-65: 65 columns
+01|
+02|  >_ OpenAI Codex (v0.169.0)
+03|     /private/tmp/corc89w-nplsH2/work
+04|
+05|
+06|› Offline fixture seed 87A1B2C3. Reply exactly READY.
+07|
+08|
+09|• READY
+10|
+11|  Worked for <1s • 3:34 PM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|› sample draft
+26|
+27|  GPT-6-Sol default Fast · /private/tmp/corc89w-nplsH2/work ·
+28|  Initial sample title
+cursor: row=25 col=15 hidden=False size=65x28
+===== matched-side-draft-50: 50 columns
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|› sample draft
+26|
+27|  GPT-6-Sol default Fast · /private/tmp/corc89w-
+28|  pKhNbD/work · Initial sample title · Agent
+cursor: row=25 col=15 hidden=False size=50x28
+===== matched-side-draft-65: 65 columns
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|› sample draft
+25|
+26|  GPT-6-Sol default Fast · /private/tmp/corc89w-nplsH2/work ·
+27|  Initial sample title · Agent
+28|  Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=24 col=15 hidden=False size=65x28
+===== side-draft-95: 95 columns
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|› sample draft
+26|
+27|  GPT-6-Sol default Fast · /private/tmp/corc89w-Vn1h75/work · Initial sample title · Agent
+28|  Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=25 col=15 hidden=False size=95x28

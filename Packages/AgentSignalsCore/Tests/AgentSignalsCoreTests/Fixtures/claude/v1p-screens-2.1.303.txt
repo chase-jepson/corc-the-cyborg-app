@@ -1,0 +1,1980 @@
+===== Z6-120-r1 (120x40) start t=4.665: cursor row=37 col=3, top rule row=36, marker=-
+01|  v1p line 120: a long lead reply so the flow scrolls.
+02|  v1p line 121: a long lead reply so the flow scrolls.
+03|  v1p line 122: a long lead reply so the flow scrolls.
+04|  v1p line 123: a long lead reply so the flow scrolls.
+05|  v1p line 124: a long lead reply so the flow scrolls.
+06|  v1p line 125: a long lead reply so the flow scrolls.
+07|  v1p line 126: a long lead reply so the flow scrolls.
+08|  v1p line 127: a long lead reply so the flow scrolls.
+09|  v1p line 128: a long lead reply so the flow scrolls.
+10|  v1p line 129: a long lead reply so the flow scrolls.
+11|  v1p line 130: a long lead reply so the flow scrolls.
+12|  v1p line 131: a long lead reply so the flow scrolls.
+13|  v1p line 132: a long lead reply so the flow scrolls.
+14|  v1p line 133: a long lead reply so the flow scrolls.
+15|  v1p line 134: a long lead reply so the flow scrolls.
+16|  v1p line 135: a long lead reply so the flow scrolls.
+17|  v1p line 136: a long lead reply so the flow scrolls.
+18|  v1p line 137: a long lead reply so the flow scrolls.
+19|  v1p line 138: a long lead reply so the flow scrolls.
+20|  v1p line 139: a long lead reply so the flow scrolls.
+21|  v1p line 140: a long lead reply so the flow scrolls.
+22|  v1p line 141: a long lead reply so the flow scrolls.
+23|  v1p line 142: a long lead reply so the flow scrolls.
+24|  v1p line 143: a long lead reply so the flow scrolls.
+25|  v1p line 144: a long lead reply so the flow scrolls.
+26|  v1p line 145: a long lead reply so the flow scrolls.
+27|  v1p line 146: a long lead reply so the flow scrolls.
+28|  v1p line 147: a long lead reply so the flow scrolls.
+29|  v1p line 148: a long lead reply so the flow scrolls.
+30|  v1p line 149: a long lead reply so the flow scrolls.
+31|  v1p line 150: a long lead reply so the flow scrolls.
+32|  v1p-end-1
+33|
+34|✻ Worked for 2s · done <clock>
+35|                                                                                                    ◐ medium · /effort
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ accept edits on (shift+tab to cycle) · ← for agents
+===== Z6-120-r1 (120x40) z6-up1 t=6.245: cursor row=37 col=3, top rule row=36, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 120: a long lead reply so the flow scrolls.
+03|  v1p line 121: a long lead reply so the flow scrolls.
+04|  v1p line 122: a long lead reply so the flow scrolls.
+05|  v1p line 123: a long lead reply so the flow scrolls.
+06|  v1p line 124: a long lead reply so the flow scrolls.
+07|  v1p line 125: a long lead reply so the flow scrolls.
+08|  v1p line 126: a long lead reply so the flow scrolls.
+09|  v1p line 127: a long lead reply so the flow scrolls.
+10|  v1p line 128: a long lead reply so the flow scrolls.
+11|  v1p line 129: a long lead reply so the flow scrolls.
+12|  v1p line 130: a long lead reply so the flow scrolls.
+13|  v1p line 131: a long lead reply so the flow scrolls.
+14|  v1p line 132: a long lead reply so the flow scrolls.
+15|  v1p line 133: a long lead reply so the flow scrolls.
+16|  v1p line 134: a long lead reply so the flow scrolls.
+17|  v1p line 135: a long lead reply so the flow scrolls.
+18|  v1p line 136: a long lead reply so the flow scrolls.
+19|  v1p line 137: a long lead reply so the flow scrolls.
+20|  v1p line 138: a long lead reply so the flow scrolls.
+21|  v1p line 139: a long lead reply so the flow scrolls.
+22|  v1p line 140: a long lead reply so the flow scrolls.
+23|  v1p line 141: a long lead reply so the flow scrolls.
+24|  v1p line 142: a long lead reply so the flow scrolls.
+25|  v1p line 143: a long lead reply so the flow scrolls.
+26|  v1p line 144: a long lead reply so the flow scrolls.
+27|  v1p line 145: a long lead reply so the flow scrolls.
+28|  v1p line 146: a long lead reply so the flow scrolls.
+29|  v1p line 147: a long lead reply so the flow scrolls.
+30|  v1p line 148: a long lead reply so the flow scrolls.
+31|  v1p line 149: a long lead reply so the flow scrolls.
+32|  v1p line 150: a long lead reply so the flow scrolls.
+33|  v1p-end-1
+34|                                                Jump to bottom (click) ↓
+35|                                                                                                    ◐ medium · /effort
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ accept edits on (shift+tab to cycle) · ← for agents
+===== Z6-120-r1 (120x40) z6-up1-down1 t=7.826: cursor row=37 col=3, top rule row=36, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 120: a long lead reply so the flow scrolls.
+03|  v1p line 121: a long lead reply so the flow scrolls.
+04|  v1p line 122: a long lead reply so the flow scrolls.
+05|  v1p line 123: a long lead reply so the flow scrolls.
+06|  v1p line 124: a long lead reply so the flow scrolls.
+07|  v1p line 125: a long lead reply so the flow scrolls.
+08|  v1p line 126: a long lead reply so the flow scrolls.
+09|  v1p line 127: a long lead reply so the flow scrolls.
+10|  v1p line 128: a long lead reply so the flow scrolls.
+11|  v1p line 129: a long lead reply so the flow scrolls.
+12|  v1p line 130: a long lead reply so the flow scrolls.
+13|  v1p line 131: a long lead reply so the flow scrolls.
+14|  v1p line 132: a long lead reply so the flow scrolls.
+15|  v1p line 133: a long lead reply so the flow scrolls.
+16|  v1p line 134: a long lead reply so the flow scrolls.
+17|  v1p line 135: a long lead reply so the flow scrolls.
+18|  v1p line 136: a long lead reply so the flow scrolls.
+19|  v1p line 137: a long lead reply so the flow scrolls.
+20|  v1p line 138: a long lead reply so the flow scrolls.
+21|  v1p line 139: a long lead reply so the flow scrolls.
+22|  v1p line 140: a long lead reply so the flow scrolls.
+23|  v1p line 141: a long lead reply so the flow scrolls.
+24|  v1p line 142: a long lead reply so the flow scrolls.
+25|  v1p line 143: a long lead reply so the flow scrolls.
+26|  v1p line 144: a long lead reply so the flow scrolls.
+27|  v1p line 145: a long lead reply so the flow scrolls.
+28|  v1p line 146: a long lead reply so the flow scrolls.
+29|  v1p line 147: a long lead reply so the flow scrolls.
+30|  v1p line 148: a long lead reply so the flow scrolls.
+31|  v1p line 149: a long lead reply so the flow scrolls.
+32|  v1p line 150: a long lead reply so the flow scrolls.
+33|  v1p-end-1
+34|                                                Jump to bottom (click) ↓
+35|                                                                                                    ◐ medium · /effort
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ accept edits on (shift+tab to cycle) · ← for agents
+===== Z6-120-r1 (120x40) z6-burst-up20 t=22.517: cursor row=37 col=3, top rule row=36, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 060: a long lead reply so the flow scrolls.
+03|  v1p line 061: a long lead reply so the flow scrolls.
+04|  v1p line 062: a long lead reply so the flow scrolls.
+05|  v1p line 063: a long lead reply so the flow scrolls.
+06|  v1p line 064: a long lead reply so the flow scrolls.
+07|  v1p line 065: a long lead reply so the flow scrolls.
+08|  v1p line 066: a long lead reply so the flow scrolls.
+09|  v1p line 067: a long lead reply so the flow scrolls.
+10|  v1p line 068: a long lead reply so the flow scrolls.
+11|  v1p line 069: a long lead reply so the flow scrolls.
+12|  v1p line 070: a long lead reply so the flow scrolls.
+13|  v1p line 071: a long lead reply so the flow scrolls.
+14|  v1p line 072: a long lead reply so the flow scrolls.
+15|  v1p line 073: a long lead reply so the flow scrolls.
+16|  v1p line 074: a long lead reply so the flow scrolls.
+17|  v1p line 075: a long lead reply so the flow scrolls.
+18|  v1p line 076: a long lead reply so the flow scrolls.
+19|  v1p line 077: a long lead reply so the flow scrolls.
+20|  v1p line 078: a long lead reply so the flow scrolls.
+21|  v1p line 079: a long lead reply so the flow scrolls.
+22|  v1p line 080: a long lead reply so the flow scrolls.
+23|  v1p line 081: a long lead reply so the flow scrolls.
+24|  v1p line 082: a long lead reply so the flow scrolls.
+25|  v1p line 083: a long lead reply so the flow scrolls.
+26|  v1p line 084: a long lead reply so the flow scrolls.
+27|  v1p line 085: a long lead reply so the flow scrolls.
+28|  v1p line 086: a long lead reply so the flow scrolls.
+29|  v1p line 087: a long lead reply so the flow scrolls.
+30|  v1p line 088: a long lead reply so the flow scrolls.
+31|  v1p line 089: a long lead reply so the flow scrolls.
+32|  v1p line 090: a long lead reply so the flow scrolls.
+33|  v1p line 091: a long lead reply so the flow scrolls.
+34|  v1p line 092: a long lead reply so the flow s Jump to bottom (click) ↓
+35|
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z6-80-r1 (80x24) start t=4.553: cursor row=21 col=3, top rule row=20, marker=-
+01|  v1p line 136: a long lead reply so the flow scrolls.
+02|  v1p line 137: a long lead reply so the flow scrolls.
+03|  v1p line 138: a long lead reply so the flow scrolls.
+04|  v1p line 139: a long lead reply so the flow scrolls.
+05|  v1p line 140: a long lead reply so the flow scrolls.
+06|  v1p line 141: a long lead reply so the flow scrolls.
+07|  v1p line 142: a long lead reply so the flow scrolls.
+08|  v1p line 143: a long lead reply so the flow scrolls.
+09|  v1p line 144: a long lead reply so the flow scrolls.
+10|  v1p line 145: a long lead reply so the flow scrolls.
+11|  v1p line 146: a long lead reply so the flow scrolls.
+12|  v1p line 147: a long lead reply so the flow scrolls.
+13|  v1p line 148: a long lead reply so the flow scrolls.
+14|  v1p line 149: a long lead reply so the flow scrolls.
+15|  v1p line 150: a long lead reply so the flow scrolls.
+16|  v1p-end-1
+17|
+18|✻ Worked for 2s · done <clock>
+19|                                                            ◐ medium · /effort
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ accept edits on (shift+tab to cycle) · ← for agents
+===== Z6-80-r1 (80x24) z6-up1 t=6.124: cursor row=21 col=3, top rule row=20, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 136: a long lead reply so the flow scrolls.
+03|  v1p line 137: a long lead reply so the flow scrolls.
+04|  v1p line 138: a long lead reply so the flow scrolls.
+05|  v1p line 139: a long lead reply so the flow scrolls.
+06|  v1p line 140: a long lead reply so the flow scrolls.
+07|  v1p line 141: a long lead reply so the flow scrolls.
+08|  v1p line 142: a long lead reply so the flow scrolls.
+09|  v1p line 143: a long lead reply so the flow scrolls.
+10|  v1p line 144: a long lead reply so the flow scrolls.
+11|  v1p line 145: a long lead reply so the flow scrolls.
+12|  v1p line 146: a long lead reply so the flow scrolls.
+13|  v1p line 147: a long lead reply so the flow scrolls.
+14|  v1p line 148: a long lead reply so the flow scrolls.
+15|  v1p line 149: a long lead reply so the flow scrolls.
+16|  v1p line 150: a long lead reply so the flow scrolls.
+17|  v1p-end-1
+18|                            Jump to bottom (click) ↓
+19|                                                            ◐ medium · /effort
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ accept edits on (shift+tab to cycle) · ← for agents
+===== Z6-80-r1 (80x24) z6-up1-down1 t=7.702: cursor row=21 col=3, top rule row=20, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 136: a long lead reply so the flow scrolls.
+03|  v1p line 137: a long lead reply so the flow scrolls.
+04|  v1p line 138: a long lead reply so the flow scrolls.
+05|  v1p line 139: a long lead reply so the flow scrolls.
+06|  v1p line 140: a long lead reply so the flow scrolls.
+07|  v1p line 141: a long lead reply so the flow scrolls.
+08|  v1p line 142: a long lead reply so the flow scrolls.
+09|  v1p line 143: a long lead reply so the flow scrolls.
+10|  v1p line 144: a long lead reply so the flow scrolls.
+11|  v1p line 145: a long lead reply so the flow scrolls.
+12|  v1p line 146: a long lead reply so the flow scrolls.
+13|  v1p line 147: a long lead reply so the flow scrolls.
+14|  v1p line 148: a long lead reply so the flow scrolls.
+15|  v1p line 149: a long lead reply so the flow scrolls.
+16|  v1p line 150: a long lead reply so the flow scrolls.
+17|  v1p-end-1
+18|                            Jump to bottom (click) ↓
+19|                                                            ◐ medium · /effort
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ accept edits on (shift+tab to cycle) · ← for agents
+===== Z6-80-r1 (80x24) z6-burst-up20 t=22.443: cursor row=21 col=3, top rule row=20, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 076: a long lead reply so the flow scrolls.
+03|  v1p line 077: a long lead reply so the flow scrolls.
+04|  v1p line 078: a long lead reply so the flow scrolls.
+05|  v1p line 079: a long lead reply so the flow scrolls.
+06|  v1p line 080: a long lead reply so the flow scrolls.
+07|  v1p line 081: a long lead reply so the flow scrolls.
+08|  v1p line 082: a long lead reply so the flow scrolls.
+09|  v1p line 083: a long lead reply so the flow scrolls.
+10|  v1p line 084: a long lead reply so the flow scrolls.
+11|  v1p line 085: a long lead reply so the flow scrolls.
+12|  v1p line 086: a long lead reply so the flow scrolls.
+13|  v1p line 087: a long lead reply so the flow scrolls.
+14|  v1p line 088: a long lead reply so the flow scrolls.
+15|  v1p line 089: a long lead reply so the flow scrolls.
+16|  v1p line 090: a long lead reply so the flow scrolls.
+17|  v1p line 091: a long lead reply so the flow scrolls.
+18|  v1p line 092: a long lead Jump to bottom (click) ↓ .
+19|
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z1-120-r1 (120x40) z1-click-box-scrolled t=12.764: cursor row=37 col=3, top rule row=36, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 115: a long lead reply so the flow scrolls.
+03|  v1p line 116: a long lead reply so the flow scrolls.
+04|  v1p line 117: a long lead reply so the flow scrolls.
+05|  v1p line 118: a long lead reply so the flow scrolls.
+06|  v1p line 119: a long lead reply so the flow scrolls.
+07|  v1p line 120: a long lead reply so the flow scrolls.
+08|  v1p line 121: a long lead reply so the flow scrolls.
+09|  v1p line 122: a long lead reply so the flow scrolls.
+10|  v1p line 123: a long lead reply so the flow scrolls.
+11|  v1p line 124: a long lead reply so the flow scrolls.
+12|  v1p line 125: a long lead reply so the flow scrolls.
+13|  v1p line 126: a long lead reply so the flow scrolls.
+14|  v1p line 127: a long lead reply so the flow scrolls.
+15|  v1p line 128: a long lead reply so the flow scrolls.
+16|  v1p line 129: a long lead reply so the flow scrolls.
+17|  v1p line 130: a long lead reply so the flow scrolls.
+18|  v1p line 131: a long lead reply so the flow scrolls.
+19|  v1p line 132: a long lead reply so the flow scrolls.
+20|  v1p line 133: a long lead reply so the flow scrolls.
+21|  v1p line 134: a long lead reply so the flow scrolls.
+22|  v1p line 135: a long lead reply so the flow scrolls.
+23|  v1p line 136: a long lead reply so the flow scrolls.
+24|  v1p line 137: a long lead reply so the flow scrolls.
+25|  v1p line 138: a long lead reply so the flow scrolls.
+26|  v1p line 139: a long lead reply so the flow scrolls.
+27|  v1p line 140: a long lead reply so the flow scrolls.
+28|  v1p line 141: a long lead reply so the flow scrolls.
+29|  v1p line 142: a long lead reply so the flow scrolls.
+30|  v1p line 143: a long lead reply so the flow scrolls.
+31|  v1p line 144: a long lead reply so the flow scrolls.
+32|  v1p line 145: a long lead reply so the flow scrolls.
+33|  v1p line 146: a long lead reply so the flow scrolls.
+34|  v1p line 147: a long lead reply so the flow s Jump to bottom (click) ↓
+35|
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z1-120-r1 (120x40) z1-click-marker t=21.66: cursor row=37 col=3, top rule row=36, marker=-
+01|  v1p line 120: a long lead reply so the flow scrolls.
+02|  v1p line 121: a long lead reply so the flow scrolls.
+03|  v1p line 122: a long lead reply so the flow scrolls.
+04|  v1p line 123: a long lead reply so the flow scrolls.
+05|  v1p line 124: a long lead reply so the flow scrolls.
+06|  v1p line 125: a long lead reply so the flow scrolls.
+07|  v1p line 126: a long lead reply so the flow scrolls.
+08|  v1p line 127: a long lead reply so the flow scrolls.
+09|  v1p line 128: a long lead reply so the flow scrolls.
+10|  v1p line 129: a long lead reply so the flow scrolls.
+11|  v1p line 130: a long lead reply so the flow scrolls.
+12|  v1p line 131: a long lead reply so the flow scrolls.
+13|  v1p line 132: a long lead reply so the flow scrolls.
+14|  v1p line 133: a long lead reply so the flow scrolls.
+15|  v1p line 134: a long lead reply so the flow scrolls.
+16|  v1p line 135: a long lead reply so the flow scrolls.
+17|  v1p line 136: a long lead reply so the flow scrolls.
+18|  v1p line 137: a long lead reply so the flow scrolls.
+19|  v1p line 138: a long lead reply so the flow scrolls.
+20|  v1p line 139: a long lead reply so the flow scrolls.
+21|  v1p line 140: a long lead reply so the flow scrolls.
+22|  v1p line 141: a long lead reply so the flow scrolls.
+23|  v1p line 142: a long lead reply so the flow scrolls.
+24|  v1p line 143: a long lead reply so the flow scrolls.
+25|  v1p line 144: a long lead reply so the flow scrolls.
+26|  v1p line 145: a long lead reply so the flow scrolls.
+27|  v1p line 146: a long lead reply so the flow scrolls.
+28|  v1p line 147: a long lead reply so the flow scrolls.
+29|  v1p line 148: a long lead reply so the flow scrolls.
+30|  v1p line 149: a long lead reply so the flow scrolls.
+31|  v1p line 150: a long lead reply so the flow scrolls.
+32|  v1p-end-1
+33|
+34|✻ Sautéed for 2s · done <clock>
+35|                                                          copied 190 chars to clipboard · disable auto-copy in /config
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z1-80-r1 (80x24) z1-click-box-scrolled t=12.75: cursor row=21 col=3, top rule row=20, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 131: a long lead reply so the flow scrolls.
+03|  v1p line 132: a long lead reply so the flow scrolls.
+04|  v1p line 133: a long lead reply so the flow scrolls.
+05|  v1p line 134: a long lead reply so the flow scrolls.
+06|  v1p line 135: a long lead reply so the flow scrolls.
+07|  v1p line 136: a long lead reply so the flow scrolls.
+08|  v1p line 137: a long lead reply so the flow scrolls.
+09|  v1p line 138: a long lead reply so the flow scrolls.
+10|  v1p line 139: a long lead reply so the flow scrolls.
+11|  v1p line 140: a long lead reply so the flow scrolls.
+12|  v1p line 141: a long lead reply so the flow scrolls.
+13|  v1p line 142: a long lead reply so the flow scrolls.
+14|  v1p line 143: a long lead reply so the flow scrolls.
+15|  v1p line 144: a long lead reply so the flow scrolls.
+16|  v1p line 145: a long lead reply so the flow scrolls.
+17|  v1p line 146: a long lead reply so the flow scrolls.
+18|  v1p line 147: a long lead Jump to bottom (click) ↓ .
+19|
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z1-80-r1 (80x24) z1-click-marker t=21.632: cursor row=21 col=3, top rule row=20, marker=-
+01|  v1p line 136: a long lead reply so the flow scrolls.
+02|  v1p line 137: a long lead reply so the flow scrolls.
+03|  v1p line 138: a long lead reply so the flow scrolls.
+04|  v1p line 139: a long lead reply so the flow scrolls.
+05|  v1p line 140: a long lead reply so the flow scrolls.
+06|  v1p line 141: a long lead reply so the flow scrolls.
+07|  v1p line 142: a long lead reply so the flow scrolls.
+08|  v1p line 143: a long lead reply so the flow scrolls.
+09|  v1p line 144: a long lead reply so the flow scrolls.
+10|  v1p line 145: a long lead reply so the flow scrolls.
+11|  v1p line 146: a long lead reply so the flow scrolls.
+12|  v1p line 147: a long lead reply so the flow scrolls.
+13|  v1p line 148: a long lead reply so the flow scrolls.
+14|  v1p line 149: a long lead reply so the flow scrolls.
+15|  v1p line 150: a long lead reply so the flow scrolls.
+16|  v1p-end-1
+17|
+18|✻ Churned for 2s · done <clock>
+19|                  copied 190 chars to clipboard · disable auto-copy in /config
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z3-120-r1 (120x40) z3-type-scrolled t=7.894: cursor row=37 col=6, top rule row=36, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 115: a long lead reply so the flow scrolls.
+03|  v1p line 116: a long lead reply so the flow scrolls.
+04|  v1p line 117: a long lead reply so the flow scrolls.
+05|  v1p line 118: a long lead reply so the flow scrolls.
+06|  v1p line 119: a long lead reply so the flow scrolls.
+07|  v1p line 120: a long lead reply so the flow scrolls.
+08|  v1p line 121: a long lead reply so the flow scrolls.
+09|  v1p line 122: a long lead reply so the flow scrolls.
+10|  v1p line 123: a long lead reply so the flow scrolls.
+11|  v1p line 124: a long lead reply so the flow scrolls.
+12|  v1p line 125: a long lead reply so the flow scrolls.
+13|  v1p line 126: a long lead reply so the flow scrolls.
+14|  v1p line 127: a long lead reply so the flow scrolls.
+15|  v1p line 128: a long lead reply so the flow scrolls.
+16|  v1p line 129: a long lead reply so the flow scrolls.
+17|  v1p line 130: a long lead reply so the flow scrolls.
+18|  v1p line 131: a long lead reply so the flow scrolls.
+19|  v1p line 132: a long lead reply so the flow scrolls.
+20|  v1p line 133: a long lead reply so the flow scrolls.
+21|  v1p line 134: a long lead reply so the flow scrolls.
+22|  v1p line 135: a long lead reply so the flow scrolls.
+23|  v1p line 136: a long lead reply so the flow scrolls.
+24|  v1p line 137: a long lead reply so the flow scrolls.
+25|  v1p line 138: a long lead reply so the flow scrolls.
+26|  v1p line 139: a long lead reply so the flow scrolls.
+27|  v1p line 140: a long lead reply so the flow scrolls.
+28|  v1p line 141: a long lead reply so the flow scrolls.
+29|  v1p line 142: a long lead reply so the flow scrolls.
+30|  v1p line 143: a long lead reply so the flow scrolls.
+31|  v1p line 144: a long lead reply so the flow scrolls.
+32|  v1p line 145: a long lead reply so the flow scrolls.
+33|  v1p line 146: a long lead reply so the flow scrolls.
+34|  v1p line 147: a long lead reply so the flow s Jump to bottom (click) ↓
+35|                                                                                                    ◐ medium · /effort
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯ abc
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z3-120-r1 (120x40) z3-paste-scrolled t=11.151: cursor row=37 col=18, top rule row=36, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 109: a long lead reply so the flow scrolls.
+03|  v1p line 110: a long lead reply so the flow scrolls.
+04|  v1p line 111: a long lead reply so the flow scrolls.
+05|  v1p line 112: a long lead reply so the flow scrolls.
+06|  v1p line 113: a long lead reply so the flow scrolls.
+07|  v1p line 114: a long lead reply so the flow scrolls.
+08|  v1p line 115: a long lead reply so the flow scrolls.
+09|  v1p line 116: a long lead reply so the flow scrolls.
+10|  v1p line 117: a long lead reply so the flow scrolls.
+11|  v1p line 118: a long lead reply so the flow scrolls.
+12|  v1p line 119: a long lead reply so the flow scrolls.
+13|  v1p line 120: a long lead reply so the flow scrolls.
+14|  v1p line 121: a long lead reply so the flow scrolls.
+15|  v1p line 122: a long lead reply so the flow scrolls.
+16|  v1p line 123: a long lead reply so the flow scrolls.
+17|  v1p line 124: a long lead reply so the flow scrolls.
+18|  v1p line 125: a long lead reply so the flow scrolls.
+19|  v1p line 126: a long lead reply so the flow scrolls.
+20|  v1p line 127: a long lead reply so the flow scrolls.
+21|  v1p line 128: a long lead reply so the flow scrolls.
+22|  v1p line 129: a long lead reply so the flow scrolls.
+23|  v1p line 130: a long lead reply so the flow scrolls.
+24|  v1p line 131: a long lead reply so the flow scrolls.
+25|  v1p line 132: a long lead reply so the flow scrolls.
+26|  v1p line 133: a long lead reply so the flow scrolls.
+27|  v1p line 134: a long lead reply so the flow scrolls.
+28|  v1p line 135: a long lead reply so the flow scrolls.
+29|  v1p line 136: a long lead reply so the flow scrolls.
+30|  v1p line 137: a long lead reply so the flow scrolls.
+31|  v1p line 138: a long lead reply so the flow scrolls.
+32|  v1p line 139: a long lead reply so the flow scrolls.
+33|  v1p line 140: a long lead reply so the flow scrolls.
+34|  v1p line 141: a long lead reply so the flow s Jump to bottom (click) ↓
+35|
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯ abcpasted words
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z3-120-r1 (120x40) z3-enter-scrolled t=13.813: cursor row=37 col=3, top rule row=36, marker=-
+01|  v1p line 128: a long lead reply so the flow scrolls.
+02|  v1p line 129: a long lead reply so the flow scrolls.
+03|  v1p line 130: a long lead reply so the flow scrolls.
+04|  v1p line 131: a long lead reply so the flow scrolls.
+05|  v1p line 132: a long lead reply so the flow scrolls.
+06|  v1p line 133: a long lead reply so the flow scrolls.
+07|  v1p line 134: a long lead reply so the flow scrolls.
+08|  v1p line 135: a long lead reply so the flow scrolls.
+09|  v1p line 136: a long lead reply so the flow scrolls.
+10|  v1p line 137: a long lead reply so the flow scrolls.
+11|  v1p line 138: a long lead reply so the flow scrolls.
+12|  v1p line 139: a long lead reply so the flow scrolls.
+13|  v1p line 140: a long lead reply so the flow scrolls.
+14|  v1p line 141: a long lead reply so the flow scrolls.
+15|  v1p line 142: a long lead reply so the flow scrolls.
+16|  v1p line 143: a long lead reply so the flow scrolls.
+17|  v1p line 144: a long lead reply so the flow scrolls.
+18|  v1p line 145: a long lead reply so the flow scrolls.
+19|  v1p line 146: a long lead reply so the flow scrolls.
+20|  v1p line 147: a long lead reply so the flow scrolls.
+21|  v1p line 148: a long lead reply so the flow scrolls.
+22|  v1p line 149: a long lead reply so the flow scrolls.
+23|  v1p line 150: a long lead reply so the flow scrolls.
+24|  v1p-end-1
+25|
+26|✻ Sautéed for 2s · done <clock>
+27|
+28|❯ abcpasted words
+29|  ⎿  2 skills available
+30|
+31|⏺
+32|
+33|✻ Whatchamacalliting…
+34|  ⎿  Tip: Start with small features or bug fixes, tell Claude to propose a plan, and verify its suggested edits
+35|
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z3-80-r1 (80x24) z3-type-scrolled t=7.885: cursor row=21 col=6, top rule row=20, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 131: a long lead reply so the flow scrolls.
+03|  v1p line 132: a long lead reply so the flow scrolls.
+04|  v1p line 133: a long lead reply so the flow scrolls.
+05|  v1p line 134: a long lead reply so the flow scrolls.
+06|  v1p line 135: a long lead reply so the flow scrolls.
+07|  v1p line 136: a long lead reply so the flow scrolls.
+08|  v1p line 137: a long lead reply so the flow scrolls.
+09|  v1p line 138: a long lead reply so the flow scrolls.
+10|  v1p line 139: a long lead reply so the flow scrolls.
+11|  v1p line 140: a long lead reply so the flow scrolls.
+12|  v1p line 141: a long lead reply so the flow scrolls.
+13|  v1p line 142: a long lead reply so the flow scrolls.
+14|  v1p line 143: a long lead reply so the flow scrolls.
+15|  v1p line 144: a long lead reply so the flow scrolls.
+16|  v1p line 145: a long lead reply so the flow scrolls.
+17|  v1p line 146: a long lead reply so the flow scrolls.
+18|  v1p line 147: a long lead Jump to bottom (click) ↓ .
+19|                                                            ◐ medium · /effort
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯ abc
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z3-80-r1 (80x24) z3-paste-scrolled t=11.148: cursor row=21 col=18, top rule row=20, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 125: a long lead reply so the flow scrolls.
+03|  v1p line 126: a long lead reply so the flow scrolls.
+04|  v1p line 127: a long lead reply so the flow scrolls.
+05|  v1p line 128: a long lead reply so the flow scrolls.
+06|  v1p line 129: a long lead reply so the flow scrolls.
+07|  v1p line 130: a long lead reply so the flow scrolls.
+08|  v1p line 131: a long lead reply so the flow scrolls.
+09|  v1p line 132: a long lead reply so the flow scrolls.
+10|  v1p line 133: a long lead reply so the flow scrolls.
+11|  v1p line 134: a long lead reply so the flow scrolls.
+12|  v1p line 135: a long lead reply so the flow scrolls.
+13|  v1p line 136: a long lead reply so the flow scrolls.
+14|  v1p line 137: a long lead reply so the flow scrolls.
+15|  v1p line 138: a long lead reply so the flow scrolls.
+16|  v1p line 139: a long lead reply so the flow scrolls.
+17|  v1p line 140: a long lead reply so the flow scrolls.
+18|  v1p line 141: a long lead Jump to bottom (click) ↓ .
+19|
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯ abcpasted words
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z3-80-r1 (80x24) z3-enter-scrolled t=13.811: cursor row=21 col=3, top rule row=20, marker=-
+01|  v1p line 145: a long lead reply so the flow scrolls.
+02|  v1p line 146: a long lead reply so the flow scrolls.
+03|  v1p line 147: a long lead reply so the flow scrolls.
+04|  v1p line 148: a long lead reply so the flow scrolls.
+05|  v1p line 149: a long lead reply so the flow scrolls.
+06|  v1p line 150: a long lead reply so the flow scrolls.
+07|  v1p-end-1
+08|
+09|✻ Churned for 2s · done <clock>
+10|
+11|❯ abcpasted words
+12|  ⎿  2 skills available
+13|
+14|⏺
+15|
+16|✻ Orchestrating…
+17|  ⎿  Tip: Start with small features or bug fixes, tell Claude to propose a plan,
+18|     and verify its suggested edits
+19|
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z2e-120-r1 (120x40) z2-shift-tab-scrolled-empty t=24.785: cursor row=37 col=3, top rule row=36, marker=1 new message (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 117: a long lead reply so the flow scrolls.
+03|  v1p line 118: a long lead reply so the flow scrolls.
+04|  v1p line 119: a long lead reply so the flow scrolls.
+05|  v1p line 120: a long lead reply so the flow scrolls.
+06|  v1p line 121: a long lead reply so the flow scrolls.
+07|  v1p line 122: a long lead reply so the flow scrolls.
+08|  v1p line 123: a long lead reply so the flow scrolls.
+09|  v1p line 124: a long lead reply so the flow scrolls.
+10|  v1p line 125: a long lead reply so the flow scrolls.
+11|  v1p line 126: a long lead reply so the flow scrolls.
+12|  v1p line 127: a long lead reply so the flow scrolls.
+13|  v1p line 128: a long lead reply so the flow scrolls.
+14|  v1p line 129: a long lead reply so the flow scrolls.
+15|  v1p line 130: a long lead reply so the flow scrolls.
+16|  v1p line 131: a long lead reply so the flow scrolls.
+17|  v1p line 132: a long lead reply so the flow scrolls.
+18|  v1p line 133: a long lead reply so the flow scrolls.
+19|  v1p line 134: a long lead reply so the flow scrolls.
+20|  v1p line 135: a long lead reply so the flow scrolls.
+21|  v1p line 136: a long lead reply so the flow scrolls.
+22|  v1p line 137: a long lead reply so the flow scrolls.
+23|  v1p line 138: a long lead reply so the flow scrolls.
+24|  v1p line 139: a long lead reply so the flow scrolls.
+25|  v1p line 140: a long lead reply so the flow scrolls.
+26|  v1p line 141: a long lead reply so the flow scrolls.
+27|  v1p line 142: a long lead reply so the flow scrolls.
+28|  v1p line 143: a long lead reply so the flow scrolls.
+29|  v1p line 144: a long lead reply so the flow scrolls.
+30|  v1p line 145: a long lead reply so the flow scrolls.
+31|  v1p line 146: a long lead reply so the flow scrolls.
+32|  v1p line 147: a long lead reply so the flow scrolls.
+33|  v1p line 148: a long lead reply so the flow scrolls.
+34|                                                 1 new message (click) ↓
+35|
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ auto mode on (shift+tab to cycle)
+===== Z2e-120-r1 (120x40) z2-up-bottom-empty t=29.311: cursor row=37 col=73, top rule row=36, marker=-
+01|  v1p line 126: a long lead reply so the flow scrolls.
+02|  v1p line 127: a long lead reply so the flow scrolls.
+03|  v1p line 128: a long lead reply so the flow scrolls.
+04|  v1p line 129: a long lead reply so the flow scrolls.
+05|  v1p line 130: a long lead reply so the flow scrolls.
+06|  v1p line 131: a long lead reply so the flow scrolls.
+07|  v1p line 132: a long lead reply so the flow scrolls.
+08|  v1p line 133: a long lead reply so the flow scrolls.
+09|  v1p line 134: a long lead reply so the flow scrolls.
+10|  v1p line 135: a long lead reply so the flow scrolls.
+11|  v1p line 136: a long lead reply so the flow scrolls.
+12|  v1p line 137: a long lead reply so the flow scrolls.
+13|  v1p line 138: a long lead reply so the flow scrolls.
+14|  v1p line 139: a long lead reply so the flow scrolls.
+15|  v1p line 140: a long lead reply so the flow scrolls.
+16|  v1p line 141: a long lead reply so the flow scrolls.
+17|  v1p line 142: a long lead reply so the flow scrolls.
+18|  v1p line 143: a long lead reply so the flow scrolls.
+19|  v1p line 144: a long lead reply so the flow scrolls.
+20|  v1p line 145: a long lead reply so the flow scrolls.
+21|  v1p line 146: a long lead reply so the flow scrolls.
+22|  v1p line 147: a long lead reply so the flow scrolls.
+23|  v1p line 148: a long lead reply so the flow scrolls.
+24|  v1p line 149: a long lead reply so the flow scrolls.
+25|  v1p line 150: a long lead reply so the flow scrolls.
+26|  v1p-end-1
+27|
+28|✻ Cogitated for 2s · done <clock>
+29|
+30|⏺ Auto mode lets Claude handle permission prompts automatically — Claude checks each tool call for risky actions
+31|  and prompt injection before executing. Actions Claude identifies as safe are executed, while actions Claude
+32|  identifies as risky are blocked and Claude may try a different approach. Ideal for long-running tasks.
+33|  Sessions are slightly more expensive. Claude can make mistakes that allow harmful commands to run, it's
+34|  recommended to only use in isolated environments. Shift+Tab to change mode.
+35|
+36|─── History 1/1 ────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ auto mode on (shift+tab to cycle)
+===== Z2e-120-r1 (120x40) z2-pgup-bottom-empty t=50.867: cursor row=37 col=3, top rule row=36, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 111: a long lead reply so the flow scrolls.
+03|  v1p line 112: a long lead reply so the flow scrolls.
+04|  v1p line 113: a long lead reply so the flow scrolls.
+05|  v1p line 114: a long lead reply so the flow scrolls.
+06|  v1p line 115: a long lead reply so the flow scrolls.
+07|  v1p line 116: a long lead reply so the flow scrolls.
+08|  v1p line 117: a long lead reply so the flow scrolls.
+09|  v1p line 118: a long lead reply so the flow scrolls.
+10|  v1p line 119: a long lead reply so the flow scrolls.
+11|  v1p line 120: a long lead reply so the flow scrolls.
+12|  v1p line 121: a long lead reply so the flow scrolls.
+13|  v1p line 122: a long lead reply so the flow scrolls.
+14|  v1p line 123: a long lead reply so the flow scrolls.
+15|  v1p line 124: a long lead reply so the flow scrolls.
+16|  v1p line 125: a long lead reply so the flow scrolls.
+17|  v1p line 126: a long lead reply so the flow scrolls.
+18|  v1p line 127: a long lead reply so the flow scrolls.
+19|  v1p line 128: a long lead reply so the flow scrolls.
+20|  v1p line 129: a long lead reply so the flow scrolls.
+21|  v1p line 130: a long lead reply so the flow scrolls.
+22|  v1p line 131: a long lead reply so the flow scrolls.
+23|  v1p line 132: a long lead reply so the flow scrolls.
+24|  v1p line 133: a long lead reply so the flow scrolls.
+25|  v1p line 134: a long lead reply so the flow scrolls.
+26|  v1p line 135: a long lead reply so the flow scrolls.
+27|  v1p line 136: a long lead reply so the flow scrolls.
+28|  v1p line 137: a long lead reply so the flow scrolls.
+29|  v1p line 138: a long lead reply so the flow scrolls.
+30|  v1p line 139: a long lead reply so the flow scrolls.
+31|  v1p line 140: a long lead reply so the flow scrolls.
+32|  v1p line 141: a long lead reply so the flow scrolls.
+33|  v1p line 142: a long lead reply so the flow scrolls.
+34|  v1p line 143: a long lead reply so the flow s Jump to bottom (click) ↓
+35|
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ auto mode on (shift+tab to cycle)
+===== Z2e-120-r1 (120x40) z2-pgdn-scrolled-empty t=67.912: cursor row=37 col=3, top rule row=36, marker=-
+01|  v1p line 126: a long lead reply so the flow scrolls.
+02|  v1p line 127: a long lead reply so the flow scrolls.
+03|  v1p line 128: a long lead reply so the flow scrolls.
+04|  v1p line 129: a long lead reply so the flow scrolls.
+05|  v1p line 130: a long lead reply so the flow scrolls.
+06|  v1p line 131: a long lead reply so the flow scrolls.
+07|  v1p line 132: a long lead reply so the flow scrolls.
+08|  v1p line 133: a long lead reply so the flow scrolls.
+09|  v1p line 134: a long lead reply so the flow scrolls.
+10|  v1p line 135: a long lead reply so the flow scrolls.
+11|  v1p line 136: a long lead reply so the flow scrolls.
+12|  v1p line 137: a long lead reply so the flow scrolls.
+13|  v1p line 138: a long lead reply so the flow scrolls.
+14|  v1p line 139: a long lead reply so the flow scrolls.
+15|  v1p line 140: a long lead reply so the flow scrolls.
+16|  v1p line 141: a long lead reply so the flow scrolls.
+17|  v1p line 142: a long lead reply so the flow scrolls.
+18|  v1p line 143: a long lead reply so the flow scrolls.
+19|  v1p line 144: a long lead reply so the flow scrolls.
+20|  v1p line 145: a long lead reply so the flow scrolls.
+21|  v1p line 146: a long lead reply so the flow scrolls.
+22|  v1p line 147: a long lead reply so the flow scrolls.
+23|  v1p line 148: a long lead reply so the flow scrolls.
+24|  v1p line 149: a long lead reply so the flow scrolls.
+25|  v1p line 150: a long lead reply so the flow scrolls.
+26|  v1p-end-1
+27|
+28|✻ Cogitated for 2s · done <clock>
+29|
+30|⏺ Auto mode lets Claude handle permission prompts automatically — Claude checks each tool call for risky actions
+31|  and prompt injection before executing. Actions Claude identifies as safe are executed, while actions Claude
+32|  identifies as risky are blocked and Claude may try a different approach. Ideal for long-running tasks.
+33|  Sessions are slightly more expensive. Claude can make mistakes that allow harmful commands to run, it's
+34|  recommended to only use in isolated environments. Shift+Tab to change mode.
+35|
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ auto mode on (shift+tab to cycle)
+===== Z2e-120-r1 (120x40) z2-ctrl-o-scrolled-empty t=155.807: cursor row=40 col=1, top rule row=none, marker=-
+01|  v1p line 123: a long lead reply so the flow scrolls.
+02|  v1p line 124: a long lead reply so the flow scrolls.
+03|  v1p line 125: a long lead reply so the flow scrolls.
+04|  v1p line 126: a long lead reply so the flow scrolls.
+05|  v1p line 127: a long lead reply so the flow scrolls.
+06|  v1p line 128: a long lead reply so the flow scrolls.
+07|  v1p line 129: a long lead reply so the flow scrolls.
+08|  v1p line 130: a long lead reply so the flow scrolls.
+09|  v1p line 131: a long lead reply so the flow scrolls.
+10|  v1p line 132: a long lead reply so the flow scrolls.
+11|  v1p line 133: a long lead reply so the flow scrolls.
+12|  v1p line 134: a long lead reply so the flow scrolls.
+13|  v1p line 135: a long lead reply so the flow scrolls.
+14|  v1p line 136: a long lead reply so the flow scrolls.
+15|  v1p line 137: a long lead reply so the flow scrolls.
+16|  v1p line 138: a long lead reply so the flow scrolls.
+17|  v1p line 139: a long lead reply so the flow scrolls.
+18|  v1p line 140: a long lead reply so the flow scrolls.
+19|  v1p line 141: a long lead reply so the flow scrolls.
+20|  v1p line 142: a long lead reply so the flow scrolls.
+21|  v1p line 143: a long lead reply so the flow scrolls.
+22|  v1p line 144: a long lead reply so the flow scrolls.
+23|  v1p line 145: a long lead reply so the flow scrolls.
+24|  v1p line 146: a long lead reply so the flow scrolls.
+25|  v1p line 147: a long lead reply so the flow scrolls.
+26|  v1p line 148: a long lead reply so the flow scrolls.
+27|  v1p line 149: a long lead reply so the flow scrolls.
+28|  v1p line 150: a long lead reply so the flow scrolls.
+29|  v1p-end-1
+30|
+31|✻ Cogitated for 2s · done <clock>
+32|
+33|⏺ Auto mode lets Claude handle permission prompts automatically — Claude checks each tool call for risky actions
+34|  and prompt injection before executing. Actions Claude identifies as safe are executed, while actions Claude
+35|  identifies as risky are blocked and Claude may try a different approach. Ideal for long-running tasks.
+36|  Sessions are slightly more expensive. Claude can make mistakes that allow harmful commands to run, it's
+37|  recommended to only use in isolated environments. Shift+Tab to change mode.
+38|
+39|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+40|  Showing detailed transcript · ctrl+o to toggle · ↑↓ scroll · v to open in code · ? for shortcuts              verbose
+===== Z2e-120-r1 (120x40) z2-ctrl-o-scrolled-empty-then-ctrl-o t=157.353: cursor row=37 col=3, top rule row=36, marker=-
+01|  v1p line 126: a long lead reply so the flow scrolls.
+02|  v1p line 127: a long lead reply so the flow scrolls.
+03|  v1p line 128: a long lead reply so the flow scrolls.
+04|  v1p line 129: a long lead reply so the flow scrolls.
+05|  v1p line 130: a long lead reply so the flow scrolls.
+06|  v1p line 131: a long lead reply so the flow scrolls.
+07|  v1p line 132: a long lead reply so the flow scrolls.
+08|  v1p line 133: a long lead reply so the flow scrolls.
+09|  v1p line 134: a long lead reply so the flow scrolls.
+10|  v1p line 135: a long lead reply so the flow scrolls.
+11|  v1p line 136: a long lead reply so the flow scrolls.
+12|  v1p line 137: a long lead reply so the flow scrolls.
+13|  v1p line 138: a long lead reply so the flow scrolls.
+14|  v1p line 139: a long lead reply so the flow scrolls.
+15|  v1p line 140: a long lead reply so the flow scrolls.
+16|  v1p line 141: a long lead reply so the flow scrolls.
+17|  v1p line 142: a long lead reply so the flow scrolls.
+18|  v1p line 143: a long lead reply so the flow scrolls.
+19|  v1p line 144: a long lead reply so the flow scrolls.
+20|  v1p line 145: a long lead reply so the flow scrolls.
+21|  v1p line 146: a long lead reply so the flow scrolls.
+22|  v1p line 147: a long lead reply so the flow scrolls.
+23|  v1p line 148: a long lead reply so the flow scrolls.
+24|  v1p line 149: a long lead reply so the flow scrolls.
+25|  v1p line 150: a long lead reply so the flow scrolls.
+26|  v1p-end-1
+27|
+28|✻ Cogitated for 2s · done <clock>
+29|
+30|⏺ Auto mode lets Claude handle permission prompts automatically — Claude checks each tool call for risky actions
+31|  and prompt injection before executing. Actions Claude identifies as safe are executed, while actions Claude
+32|  identifies as risky are blocked and Claude may try a different approach. Ideal for long-running tasks.
+33|  Sessions are slightly more expensive. Claude can make mistakes that allow harmful commands to run, it's
+34|  recommended to only use in isolated environments. Shift+Tab to change mode.
+35|                                                                                                    ◐ medium · /effort
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ auto mode on (shift+tab to cycle)
+===== Z2e-120-r1 (120x40) z2-ctrl-r-scrolled-empty t=169.694: cursor row=38 col=7, top rule row=37, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 123: a long lead reply so the flow scrolls.
+03|  v1p line 124: a long lead reply so the flow scrolls.
+04|  v1p line 125: a long lead reply so the flow scrolls.
+05|  v1p line 126: a long lead reply so the flow scrolls.
+06|  v1p line 127: a long lead reply so the flow scrolls.
+07|  v1p line 128: a long lead reply so the flow scrolls.
+08|  v1p line 129: a long lead reply so the flow scrolls.
+09|  v1p line 130: a long lead reply so the flow scrolls.
+10|  v1p line 131: a long lead reply so the flow scrolls.
+11|  v1p line 132: a long lead reply so the flow scrolls.
+12|  v1p line 133: a long lead reply so the flow scrolls.
+13|  v1p line 134: a long lead reply so the flow scrolls.
+14|  v1p line 135: a long lead reply so the flow scrolls.
+15|  v1p line 136: a long lead reply so the flow scrolls.
+16|  v1p line 137: a long lead reply so the flow scrolls.
+17|  v1p line 138: a long lead reply so the flow scrolls.
+18|  v1p line 139: a long lead reply so the flow scrolls.
+19|  v1p line 140: a long lead reply so the flow scrolls.
+20|  v1p line 141: a long lead reply so the flow scrolls.
+21|  v1p line 142: a long lead reply so the flow scrolls.
+22|  v1p line 143: a long lead reply so the flow scrolls.
+23|  v1p line 144: a long lead reply so the flow scrolls.
+24|  v1p line 145: a long lead reply so the flow scrolls.
+25|  v1p line 146: a long lead reply so the flow s Jump to bottom (click) ↓
+26|
+27|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+28|  Search prompts · everywhere
+29|                                                               ╭─────────────────────────────────────────────────────╮
+30|                                                               │ V1P-LEAD-KICK: CommandOS scroll probe. Reply with   │
+31|                                                               │ the long probe text.                                │
+32|                                                               │                                                     │
+33|                                                               │                                                     │
+34|                                                               │                                                     │
+35|                                                               │                                                     │
+36|  ❯ 2m ago   V1P-LEAD-KICK: CommandOS scroll probe. Reply wi…  ╰─────────────────────────────────────────────────────╯
+37|  ╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+38|  │ ⌕ Filter history…                                                                                                │
+39|  ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+40|  ↑/↓ to navigate · Enter to use · Esc to cancel · ctrl+s to scope
+===== Z2e-120-r1 (120x40) z2-ctrl-r-scrolled-empty-then-esc t=171.235: cursor row=37 col=3, top rule row=36, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 123: a long lead reply so the flow scrolls.
+03|  v1p line 124: a long lead reply so the flow scrolls.
+04|  v1p line 125: a long lead reply so the flow scrolls.
+05|  v1p line 126: a long lead reply so the flow scrolls.
+06|  v1p line 127: a long lead reply so the flow scrolls.
+07|  v1p line 128: a long lead reply so the flow scrolls.
+08|  v1p line 129: a long lead reply so the flow scrolls.
+09|  v1p line 130: a long lead reply so the flow scrolls.
+10|  v1p line 131: a long lead reply so the flow scrolls.
+11|  v1p line 132: a long lead reply so the flow scrolls.
+12|  v1p line 133: a long lead reply so the flow scrolls.
+13|  v1p line 134: a long lead reply so the flow scrolls.
+14|  v1p line 135: a long lead reply so the flow scrolls.
+15|  v1p line 136: a long lead reply so the flow scrolls.
+16|  v1p line 137: a long lead reply so the flow scrolls.
+17|  v1p line 138: a long lead reply so the flow scrolls.
+18|  v1p line 139: a long lead reply so the flow scrolls.
+19|  v1p line 140: a long lead reply so the flow scrolls.
+20|  v1p line 141: a long lead reply so the flow scrolls.
+21|  v1p line 142: a long lead reply so the flow scrolls.
+22|  v1p line 143: a long lead reply so the flow scrolls.
+23|  v1p line 144: a long lead reply so the flow scrolls.
+24|  v1p line 145: a long lead reply so the flow scrolls.
+25|  v1p line 146: a long lead reply so the flow scrolls.
+26|  v1p line 147: a long lead reply so the flow scrolls.
+27|  v1p line 148: a long lead reply so the flow scrolls.
+28|  v1p line 149: a long lead reply so the flow scrolls.
+29|  v1p line 150: a long lead reply so the flow scrolls.
+30|  v1p-end-1
+31|
+32|✻ Cogitated for 2s · done <clock>
+33|
+34|⏺ Auto mode lets Claude handle permission promp Jump to bottom (click) ↓ checks each tool call for risky actions
+35|
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ auto mode on (shift+tab to cycle)
+===== Z2e-80-r1 (80x24) z2-shift-tab-scrolled-empty t=24.709: cursor row=21 col=3, top rule row=20, marker=1 new message (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 133: a long lead reply so the flow scrolls.
+03|  v1p line 134: a long lead reply so the flow scrolls.
+04|  v1p line 135: a long lead reply so the flow scrolls.
+05|  v1p line 136: a long lead reply so the flow scrolls.
+06|  v1p line 137: a long lead reply so the flow scrolls.
+07|  v1p line 138: a long lead reply so the flow scrolls.
+08|  v1p line 139: a long lead reply so the flow scrolls.
+09|  v1p line 140: a long lead reply so the flow scrolls.
+10|  v1p line 141: a long lead reply so the flow scrolls.
+11|  v1p line 142: a long lead reply so the flow scrolls.
+12|  v1p line 143: a long lead reply so the flow scrolls.
+13|  v1p line 144: a long lead reply so the flow scrolls.
+14|  v1p line 145: a long lead reply so the flow scrolls.
+15|  v1p line 146: a long lead reply so the flow scrolls.
+16|  v1p line 147: a long lead reply so the flow scrolls.
+17|  v1p line 148: a long lead reply so the flow scrolls.
+18|                             1 new message (click) ↓
+19|
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ auto mode on (shift+tab to cycle)
+===== Z2e-80-r1 (80x24) z2-up-bottom-empty t=29.231: cursor row=21 col=73, top rule row=20, marker=-
+01|  v1p line 145: a long lead reply so the flow scrolls.
+02|  v1p line 146: a long lead reply so the flow scrolls.
+03|  v1p line 147: a long lead reply so the flow scrolls.
+04|  v1p line 148: a long lead reply so the flow scrolls.
+05|  v1p line 149: a long lead reply so the flow scrolls.
+06|  v1p line 150: a long lead reply so the flow scrolls.
+07|  v1p-end-1
+08|
+09|✻ Baked for 2s · done <clock>
+10|
+11|⏺ Auto mode lets Claude handle permission prompts automatically — Claude
+12|  checks each tool call for risky actions and prompt injection before
+13|  executing. Actions Claude identifies as safe are executed, while
+14|  actions Claude identifies as risky are blocked and Claude may try a
+15|  different approach. Ideal for long-running tasks. Sessions are
+16|  slightly more expensive. Claude can make mistakes that allow harmful
+17|  commands to run, it's recommended to only use in isolated
+18|  environments. Shift+Tab to change mode.
+19|
+20|─── History 1/1 ────────────────────────────────────────────────────────────────
+21|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ auto mode on (shift+tab to cycle)
+===== Z2e-80-r1 (80x24) z2-pgup-bottom-empty t=50.741: cursor row=21 col=3, top rule row=20, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 138: a long lead reply so the flow scrolls.
+03|  v1p line 139: a long lead reply so the flow scrolls.
+04|  v1p line 140: a long lead reply so the flow scrolls.
+05|  v1p line 141: a long lead reply so the flow scrolls.
+06|  v1p line 142: a long lead reply so the flow scrolls.
+07|  v1p line 143: a long lead reply so the flow scrolls.
+08|  v1p line 144: a long lead reply so the flow scrolls.
+09|  v1p line 145: a long lead reply so the flow scrolls.
+10|  v1p line 146: a long lead reply so the flow scrolls.
+11|  v1p line 147: a long lead reply so the flow scrolls.
+12|  v1p line 148: a long lead reply so the flow scrolls.
+13|  v1p line 149: a long lead reply so the flow scrolls.
+14|  v1p line 150: a long lead reply so the flow scrolls.
+15|  v1p-end-1
+16|
+17|✻ Baked for 2s · done <clock>
+18|                            Jump to bottom (click) ↓
+19|
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ auto mode on (shift+tab to cycle)
+===== Z2e-80-r1 (80x24) z2-pgdn-scrolled-empty t=67.776: cursor row=21 col=3, top rule row=20, marker=-
+01|  v1p line 145: a long lead reply so the flow scrolls.
+02|  v1p line 146: a long lead reply so the flow scrolls.
+03|  v1p line 147: a long lead reply so the flow scrolls.
+04|  v1p line 148: a long lead reply so the flow scrolls.
+05|  v1p line 149: a long lead reply so the flow scrolls.
+06|  v1p line 150: a long lead reply so the flow scrolls.
+07|  v1p-end-1
+08|
+09|✻ Baked for 2s · done <clock>
+10|
+11|⏺ Auto mode lets Claude handle permission prompts automatically — Claude
+12|  checks each tool call for risky actions and prompt injection before
+13|  executing. Actions Claude identifies as safe are executed, while
+14|  actions Claude identifies as risky are blocked and Claude may try a
+15|  different approach. Ideal for long-running tasks. Sessions are
+16|  slightly more expensive. Claude can make mistakes that allow harmful
+17|  commands to run, it's recommended to only use in isolated
+18|  environments. Shift+Tab to change mode.
+19|
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ auto mode on (shift+tab to cycle)
+===== Z2e-80-r1 (80x24) z2-ctrl-o-scrolled-empty t=155.602: cursor row=24 col=1, top rule row=none, marker=-
+01|  v1p line 142: a long lead reply so the flow scrolls.
+02|  v1p line 143: a long lead reply so the flow scrolls.
+03|  v1p line 144: a long lead reply so the flow scrolls.
+04|  v1p line 145: a long lead reply so the flow scrolls.
+05|  v1p line 146: a long lead reply so the flow scrolls.
+06|  v1p line 147: a long lead reply so the flow scrolls.
+07|  v1p line 148: a long lead reply so the flow scrolls.
+08|  v1p line 149: a long lead reply so the flow scrolls.
+09|  v1p line 150: a long lead reply so the flow scrolls.
+10|  v1p-end-1
+11|
+12|✻ Baked for 2s · done <clock>
+13|
+14|⏺ Auto mode lets Claude handle permission prompts automatically — Claude
+15|  checks each tool call for risky actions and prompt injection before
+16|  executing. Actions Claude identifies as safe are executed, while
+17|  actions Claude identifies as risky are blocked and Claude may try a
+18|  different approach. Ideal for long-running tasks. Sessions are
+19|  slightly more expensive. Claude can make mistakes that allow harmful
+20|  commands to run, it's recommended to only use in isolated
+21|  environments. Shift+Tab to change mode.
+22|
+23|────────────────────────────────────────────────────────────────────────────────
+24|  Showing detailed transcript · ctrl+o to toggle · ? for shortcuts      verbose
+===== Z2e-80-r1 (80x24) z2-ctrl-o-scrolled-empty-then-ctrl-o t=157.154: cursor row=21 col=3, top rule row=20, marker=-
+01|  v1p line 145: a long lead reply so the flow scrolls.
+02|  v1p line 146: a long lead reply so the flow scrolls.
+03|  v1p line 147: a long lead reply so the flow scrolls.
+04|  v1p line 148: a long lead reply so the flow scrolls.
+05|  v1p line 149: a long lead reply so the flow scrolls.
+06|  v1p line 150: a long lead reply so the flow scrolls.
+07|  v1p-end-1
+08|
+09|✻ Baked for 2s · done <clock>
+10|
+11|⏺ Auto mode lets Claude handle permission prompts automatically — Claude
+12|  checks each tool call for risky actions and prompt injection before
+13|  executing. Actions Claude identifies as safe are executed, while
+14|  actions Claude identifies as risky are blocked and Claude may try a
+15|  different approach. Ideal for long-running tasks. Sessions are
+16|  slightly more expensive. Claude can make mistakes that allow harmful
+17|  commands to run, it's recommended to only use in isolated
+18|  environments. Shift+Tab to change mode.
+19|                                                            ◐ medium · /effort
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ auto mode on (shift+tab to cycle)
+===== Z2e-80-r1 (80x24) z2-ctrl-r-scrolled-empty t=169.492: cursor row=23 col=7, top rule row=22, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 142: a long lead Jump to bottom (click) ↓ .
+03|
+04|────────────────────────────────────────────────────────────────────────────────
+05|  Search prompts · everywhere
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|  ❯ 2m ago   V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe…
+14|  ╭──────────────────────────────────────────────────────────────────────────╮
+15|  │ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.   │
+16|  │                                                                          │
+17|  │                                                                          │
+18|  │                                                                          │
+19|  │                                                                          │
+20|  │                                                                          │
+21|  ╰──────────────────────────────────────────────────────────────────────────╯
+22|  ╭──────────────────────────────────────────────────────────────────────────╮
+23|  │ ⌕ Filter history…                                                        │
+24|  ╰──────────────────────────────────────────────────────────────────────────╯
+===== Z2e-80-r1 (80x24) z2-ctrl-r-scrolled-empty-then-esc t=171.036: cursor row=21 col=3, top rule row=20, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 142: a long lead reply so the flow scrolls.
+03|  v1p line 143: a long lead reply so the flow scrolls.
+04|  v1p line 144: a long lead reply so the flow scrolls.
+05|  v1p line 145: a long lead reply so the flow scrolls.
+06|  v1p line 146: a long lead reply so the flow scrolls.
+07|  v1p line 147: a long lead reply so the flow scrolls.
+08|  v1p line 148: a long lead reply so the flow scrolls.
+09|  v1p line 149: a long lead reply so the flow scrolls.
+10|  v1p line 150: a long lead reply so the flow scrolls.
+11|  v1p-end-1
+12|
+13|✻ Baked for 2s · done <clock>
+14|
+15|⏺ Auto mode lets Claude handle permission prompts automatically — Claude
+16|  checks each tool call for risky actions and prompt injection before
+17|  executing. Actions Claude identifies as safe are executed, while
+18|  actions Claude identifies Jump to bottom (click) ↓ Claude may try a
+19|
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ auto mode on (shift+tab to cycle)
+===== Z4-120-r1 (120x40) z4-hover-marker t=17.352: cursor row=37 col=3, top rule row=36, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 115: a long lead reply so the flow scrolls.
+03|  v1p line 116: a long lead reply so the flow scrolls.
+04|  v1p line 117: a long lead reply so the flow scrolls.
+05|  v1p line 118: a long lead reply so the flow scrolls.
+06|  v1p line 119: a long lead reply so the flow scrolls.
+07|  v1p line 120: a long lead reply so the flow scrolls.
+08|  v1p line 121: a long lead reply so the flow scrolls.
+09|  v1p line 122: a long lead reply so the flow scrolls.
+10|  v1p line 123: a long lead reply so the flow scrolls.
+11|  v1p line 124: a long lead reply so the flow scrolls.
+12|  v1p line 125: a long lead reply so the flow scrolls.
+13|  v1p line 126: a long lead reply so the flow scrolls.
+14|  v1p line 127: a long lead reply so the flow scrolls.
+15|  v1p line 128: a long lead reply so the flow scrolls.
+16|  v1p line 129: a long lead reply so the flow scrolls.
+17|  v1p line 130: a long lead reply so the flow scrolls.
+18|  v1p line 131: a long lead reply so the flow scrolls.
+19|  v1p line 132: a long lead reply so the flow scrolls.
+20|  v1p line 133: a long lead reply so the flow scrolls.
+21|  v1p line 134: a long lead reply so the flow scrolls.
+22|  v1p line 135: a long lead reply so the flow scrolls.
+23|  v1p line 136: a long lead reply so the flow scrolls.
+24|  v1p line 137: a long lead reply so the flow scrolls.
+25|  v1p line 138: a long lead reply so the flow scrolls.
+26|  v1p line 139: a long lead reply so the flow scrolls.
+27|  v1p line 140: a long lead reply so the flow scrolls.
+28|  v1p line 141: a long lead reply so the flow scrolls.
+29|  v1p line 142: a long lead reply so the flow scrolls.
+30|  v1p line 143: a long lead reply so the flow scrolls.
+31|  v1p line 144: a long lead reply so the flow scrolls.
+32|  v1p line 145: a long lead reply so the flow scrolls.
+33|  v1p line 146: a long lead reply so the flow scrolls.
+34|                                                Jump to bottom (click) ↓
+35|
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z4-80-r1 (80x24) z4-hover-marker t=17.343: cursor row=21 col=3, top rule row=20, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 131: a long lead reply so the flow scrolls.
+03|  v1p line 132: a long lead reply so the flow scrolls.
+04|  v1p line 133: a long lead reply so the flow scrolls.
+05|  v1p line 134: a long lead reply so the flow scrolls.
+06|  v1p line 135: a long lead reply so the flow scrolls.
+07|  v1p line 136: a long lead reply so the flow scrolls.
+08|  v1p line 137: a long lead reply so the flow scrolls.
+09|  v1p line 138: a long lead reply so the flow scrolls.
+10|  v1p line 139: a long lead reply so the flow scrolls.
+11|  v1p line 140: a long lead reply so the flow scrolls.
+12|  v1p line 141: a long lead reply so the flow scrolls.
+13|  v1p line 142: a long lead reply so the flow scrolls.
+14|  v1p line 143: a long lead reply so the flow scrolls.
+15|  v1p line 144: a long lead reply so the flow scrolls.
+16|  v1p line 145: a long lead reply so the flow scrolls.
+17|  v1p line 146: a long lead reply so the flow scrolls.
+18|                            Jump to bottom (click) ↓
+19|
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z5b-120-r1 (120x40) z5-resume-3s t=4.418: cursor row=37 col=3, top rule row=36, marker=-
+01|  v1p line 120: a long lead reply so the flow scrolls.
+02|  v1p line 121: a long lead reply so the flow scrolls.
+03|  v1p line 122: a long lead reply so the flow scrolls.
+04|  v1p line 123: a long lead reply so the flow scrolls.
+05|  v1p line 124: a long lead reply so the flow scrolls.
+06|  v1p line 125: a long lead reply so the flow scrolls.
+07|  v1p line 126: a long lead reply so the flow scrolls.
+08|  v1p line 127: a long lead reply so the flow scrolls.
+09|  v1p line 128: a long lead reply so the flow scrolls.
+10|  v1p line 129: a long lead reply so the flow scrolls.
+11|  v1p line 130: a long lead reply so the flow scrolls.
+12|  v1p line 131: a long lead reply so the flow scrolls.
+13|  v1p line 132: a long lead reply so the flow scrolls.
+14|  v1p line 133: a long lead reply so the flow scrolls.
+15|  v1p line 134: a long lead reply so the flow scrolls.
+16|  v1p line 135: a long lead reply so the flow scrolls.
+17|  v1p line 136: a long lead reply so the flow scrolls.
+18|  v1p line 137: a long lead reply so the flow scrolls.
+19|  v1p line 138: a long lead reply so the flow scrolls.
+20|  v1p line 139: a long lead reply so the flow scrolls.
+21|  v1p line 140: a long lead reply so the flow scrolls.
+22|  v1p line 141: a long lead reply so the flow scrolls.
+23|  v1p line 142: a long lead reply so the flow scrolls.
+24|  v1p line 143: a long lead reply so the flow scrolls.
+25|  v1p line 144: a long lead reply so the flow scrolls.
+26|  v1p line 145: a long lead reply so the flow scrolls.
+27|  v1p line 146: a long lead reply so the flow scrolls.
+28|  v1p line 147: a long lead reply so the flow scrolls.
+29|  v1p line 148: a long lead reply so the flow scrolls.
+30|  v1p line 149: a long lead reply so the flow scrolls.
+31|  v1p line 150: a long lead reply so the flow scrolls.
+32|  v1p-end-1
+33|
+34|✻ Sautéed for 2s · done <clock>
+35|                                                                                                    ◐ medium · /effort
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ accept edits on (shift+tab to cycle) · ← for agents
+===== Z5b-120-r1 (120x40) z5-up1 t=8.54: cursor row=37 col=3, top rule row=36, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 120: a long lead reply so the flow scrolls.
+03|  v1p line 121: a long lead reply so the flow scrolls.
+04|  v1p line 122: a long lead reply so the flow scrolls.
+05|  v1p line 123: a long lead reply so the flow scrolls.
+06|  v1p line 124: a long lead reply so the flow scrolls.
+07|  v1p line 125: a long lead reply so the flow scrolls.
+08|  v1p line 126: a long lead reply so the flow scrolls.
+09|  v1p line 127: a long lead reply so the flow scrolls.
+10|  v1p line 128: a long lead reply so the flow scrolls.
+11|  v1p line 129: a long lead reply so the flow scrolls.
+12|  v1p line 130: a long lead reply so the flow scrolls.
+13|  v1p line 131: a long lead reply so the flow scrolls.
+14|  v1p line 132: a long lead reply so the flow scrolls.
+15|  v1p line 133: a long lead reply so the flow scrolls.
+16|  v1p line 134: a long lead reply so the flow scrolls.
+17|  v1p line 135: a long lead reply so the flow scrolls.
+18|  v1p line 136: a long lead reply so the flow scrolls.
+19|  v1p line 137: a long lead reply so the flow scrolls.
+20|  v1p line 138: a long lead reply so the flow scrolls.
+21|  v1p line 139: a long lead reply so the flow scrolls.
+22|  v1p line 140: a long lead reply so the flow scrolls.
+23|  v1p line 141: a long lead reply so the flow scrolls.
+24|  v1p line 142: a long lead reply so the flow scrolls.
+25|  v1p line 143: a long lead reply so the flow scrolls.
+26|  v1p line 144: a long lead reply so the flow scrolls.
+27|  v1p line 145: a long lead reply so the flow scrolls.
+28|  v1p line 146: a long lead reply so the flow scrolls.
+29|  v1p line 147: a long lead reply so the flow scrolls.
+30|  v1p line 148: a long lead reply so the flow scrolls.
+31|  v1p line 149: a long lead reply so the flow scrolls.
+32|  v1p line 150: a long lead reply so the flow scrolls.
+33|  v1p-end-1
+34|                                                Jump to bottom (click) ↓
+35|                                                                                                    ◐ medium · /effort
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ accept edits on (shift+tab to cycle) · ← for agents
+===== Z5b-80-r1 (80x24) z5-resume-3s t=4.417: cursor row=21 col=3, top rule row=20, marker=-
+01|  v1p line 136: a long lead reply so the flow scrolls.
+02|  v1p line 137: a long lead reply so the flow scrolls.
+03|  v1p line 138: a long lead reply so the flow scrolls.
+04|  v1p line 139: a long lead reply so the flow scrolls.
+05|  v1p line 140: a long lead reply so the flow scrolls.
+06|  v1p line 141: a long lead reply so the flow scrolls.
+07|  v1p line 142: a long lead reply so the flow scrolls.
+08|  v1p line 143: a long lead reply so the flow scrolls.
+09|  v1p line 144: a long lead reply so the flow scrolls.
+10|  v1p line 145: a long lead reply so the flow scrolls.
+11|  v1p line 146: a long lead reply so the flow scrolls.
+12|  v1p line 147: a long lead reply so the flow scrolls.
+13|  v1p line 148: a long lead reply so the flow scrolls.
+14|  v1p line 149: a long lead reply so the flow scrolls.
+15|  v1p line 150: a long lead reply so the flow scrolls.
+16|  v1p-end-1
+17|
+18|✻ Sautéed for 2s · done <clock>
+19|                                                            ◐ medium · /effort
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ accept edits on (shift+tab to cycle) · ← for agents
+===== Z5b-80-r1 (80x24) z5-up1 t=8.544: cursor row=21 col=3, top rule row=20, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 136: a long lead reply so the flow scrolls.
+03|  v1p line 137: a long lead reply so the flow scrolls.
+04|  v1p line 138: a long lead reply so the flow scrolls.
+05|  v1p line 139: a long lead reply so the flow scrolls.
+06|  v1p line 140: a long lead reply so the flow scrolls.
+07|  v1p line 141: a long lead reply so the flow scrolls.
+08|  v1p line 142: a long lead reply so the flow scrolls.
+09|  v1p line 143: a long lead reply so the flow scrolls.
+10|  v1p line 144: a long lead reply so the flow scrolls.
+11|  v1p line 145: a long lead reply so the flow scrolls.
+12|  v1p line 146: a long lead reply so the flow scrolls.
+13|  v1p line 147: a long lead reply so the flow scrolls.
+14|  v1p line 148: a long lead reply so the flow scrolls.
+15|  v1p line 149: a long lead reply so the flow scrolls.
+16|  v1p line 150: a long lead reply so the flow scrolls.
+17|  v1p-end-1
+18|                            Jump to bottom (click) ↓
+19|                                                            ◐ medium · /effort
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ accept edits on (shift+tab to cycle) · ← for agents
+===== Z7-120-r1 (120x40) s05-after-body t=14.614: cursor row=37 col=45, top rule row=34, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 131: a long lead reply so the flow scrolls.
+03|  v1p line 132: a long lead reply so the flow scrolls.
+04|  v1p line 133: a long lead reply so the flow scrolls.
+05|  v1p line 134: a long lead reply so the flow scrolls.
+06|  v1p line 135: a long lead reply so the flow scrolls.
+07|  v1p line 136: a long lead reply so the flow scrolls.
+08|  v1p line 137: a long lead reply so the flow scrolls.
+09|  v1p line 138: a long lead reply so the flow scrolls.
+10|  v1p line 139: a long lead reply so the flow scrolls.
+11|  v1p line 140: a long lead reply so the flow scrolls.
+12|  v1p line 141: a long lead reply so the flow scrolls.
+13|  v1p line 142: a long lead reply so the flow scrolls.
+14|  v1p line 143: a long lead reply so the flow scrolls.
+15|  v1p line 144: a long lead reply so the flow scrolls.
+16|  v1p line 145: a long lead reply so the flow scrolls.
+17|  v1p line 146: a long lead reply so the flow scrolls.
+18|  v1p line 147: a long lead reply so the flow scrolls.
+19|  v1p line 148: a long lead reply so the flow scrolls.
+20|  v1p line 149: a long lead reply so the flow scrolls.
+21|  v1p line 150: a long lead reply so the flow scrolls.
+22|  v1p-end-1
+23|
+24|✻ Sautéed for 2s · done <clock>
+25|
+26|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another agent, not your owner): read the pasted
+27|  message below and handle it as that agent's request. Reply with commandos send_message; when done, call ack_message
+28|  A1B2C3D4E5F60718.
+29|  CommandOS body 0f1e2d3c4b5a6978 starts (4 non-space characters)
+30|
+31|  Ping
+32|  CommandOS body 0f1e2d3c4b5a6978 ends          Jump to bottom (click) ↓
+33|
+34|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+35|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another agent, not your owner): read the pasted
+36|  message below and handle it as that agent's request. Reply with commandos send_message; when done, call ack_message
+37|  A1B2C3D4E5F60718.[Pasted text #2 +3 lines]
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  paste again to expand
+===== Z7-120-r1 (120x40) z7-scrolled-cr t=15.964: cursor row=37 col=3, top rule row=36, marker=-
+01|  v1p line 149: a long lead reply so the flow scrolls.
+02|  v1p line 150: a long lead reply so the flow scrolls.
+03|  v1p-end-1
+04|
+05|✻ Sautéed for 2s · done <clock>
+06|
+07|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another agent, not your owner): read the pasted
+08|  message below and handle it as that agent's request. Reply with commandos send_message; when done, call ack_message
+09|  A1B2C3D4E5F60718.
+10|  CommandOS body 0f1e2d3c4b5a6978 starts (4 non-space characters)
+11|
+12|  Ping
+13|  CommandOS body 0f1e2d3c4b5a6978 ends
+14|  ⎿  2 skills available
+15|
+16|⏺ v1p reply 2 line 01.
+17|  v1p reply 2 line 02.
+18|  v1p reply 2 line 03.
+19|  v1p-end-2
+20|
+21|✻ Cooked for 3s · done <clock>
+22|
+23|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another agent, not your owner): read the pasted
+24|  message below and handle it as that agent's request. Reply with commandos send_message; when done, call ack_message
+25|  A1B2C3D4E5F60718.
+26|  CommandOS body 0f1e2d3c4b5a6978 starts (4 non-space characters)
+27|
+28|  Ping
+29|  CommandOS body 0f1e2d3c4b5a6978 ends
+30|
+31|⏺
+32|
+33|✻ Enchanting…
+34|  ⎿  Tip: Use Plan Mode to prepare for a complex request before making changes. Press shift+tab twice to enable.
+35|
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  paste again to expand
+===== Z7-120-r1 (120x40) z7-focus-in t=29.19: cursor row=37 col=3, top rule row=36, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 146: a long lead reply so the flow scrolls.
+03|  v1p line 147: a long lead reply so the flow scrolls.
+04|  v1p line 148: a long lead reply so the flow scrolls.
+05|  v1p line 149: a long lead reply so the flow scrolls.
+06|  v1p line 150: a long lead reply so the flow scrolls.
+07|  v1p-end-1
+08|
+09|✻ Sautéed for 2s · done <clock>
+10|
+11|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another agent, not your owner): read the pasted
+12|  message below and handle it as that agent's request. Reply with commandos send_message; when done, call ack_message
+13|  A1B2C3D4E5F60718.
+14|  CommandOS body 0f1e2d3c4b5a6978 starts (4 non-space characters)
+15|
+16|  Ping
+17|  CommandOS body 0f1e2d3c4b5a6978 ends
+18|  ⎿  2 skills available
+19|
+20|⏺ v1p reply 2 line 01.
+21|  v1p reply 2 line 02.
+22|  v1p reply 2 line 03.
+23|  v1p-end-2
+24|
+25|✻ Cooked for 3s · done <clock>
+26|
+27|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another agent, not your owner): read the pasted
+28|  message below and handle it as that agent's request. Reply with commandos send_message; when done, call ack_message
+29|  A1B2C3D4E5F60718.
+30|  CommandOS body 0f1e2d3c4b5a6978 starts (4 non-space characters)
+31|
+32|  Ping
+33|  CommandOS body 0f1e2d3c4b5a6978 ends
+34|                                                Jump to bottom (click) ↓
+35|
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z7-80-r1 (80x24) s05-after-body t=14.505: cursor row=21 col=57, top rule row=17, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 148: a long lead reply so the flow scrolls.
+03|  v1p line 149: a long lead reply so the flow scrolls.
+04|  v1p line 150: a long lead reply so the flow scrolls.
+05|  v1p-end-1
+06|
+07|✻ Cooked for 2s · done <clock>
+08|
+09|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another agent,
+10|  not your owner): read the pasted message below and handle it as that agent's
+11|  request. Reply with commandos send_message; when done, call ack_message
+12|  A1B2C3D4E5F60718.
+13|  CommandOS body 0f1e2d3c4b5a6978 starts (4 non-space characters)
+14|
+15|  Ping                      Jump to bottom (click) ↓
+16|
+17|────────────────────────────────────────────────────────────────────────────────
+18|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another
+19|  agent, not your owner): read the pasted message below and handle it as that
+20|  agent's request. Reply with commandos send_message; when done, call
+21|  ack_message A1B2C3D4E5F60718.[Pasted text #2 +3 lines]
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  paste again to expand
+===== Z7-80-r1 (80x24) z7-scrolled-cr t=15.85: cursor row=21 col=3, top rule row=20, marker=-
+01|
+02|
+03|✻ Churned for 3s · done <clock>
+04|
+05|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another agent,
+06|  not your owner): read the pasted message below and handle it as that agent's
+07|  request. Reply with commandos send_message; when done, call ack_message
+08|  A1B2C3D4E5F60718.
+09|  CommandOS body 0f1e2d3c4b5a6978 starts (4 non-space characters)
+10|
+11|  Ping
+12|  CommandOS body 0f1e2d3c4b5a6978 ends
+13|
+14|⏺
+15|
+16|✻ Tinkering…
+17|  ⎿  Tip: Start with small features or bug fixes, tell Claude to propose a plan,
+18|     and verify its suggested edits
+19|
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  paste again to expand
+===== Z7-80-r1 (80x24) z7-focus-in t=29.063: cursor row=21 col=3, top rule row=20, marker=Jump to bottom (click) ↓
+01|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another agent…
+02|
+03|⏺ v1p reply 2 line 01.
+04|  v1p reply 2 line 02.
+05|  v1p reply 2 line 03.
+06|  v1p-end-2
+07|
+08|✻ Churned for 3s · done <clock>
+09|
+10|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another agent,
+11|  not your owner): read the pasted message below and handle it as that agent's
+12|  request. Reply with commandos send_message; when done, call ack_message
+13|  A1B2C3D4E5F60718.
+14|  CommandOS body 0f1e2d3c4b5a6978 starts (4 non-space characters)
+15|
+16|  Ping
+17|  CommandOS body 0f1e2d3c4b5a6978 ends
+18|                            Jump to bottom (click) ↓
+19|
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z9-120-r1 (120x40) z9-resize-narrow-scrolled t=25.433: cursor row=37 col=45, top rule row=34, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 116: a long lead reply so the flow scrolls.
+03|  v1p line 117: a long lead reply so the flow scrolls.
+04|  v1p line 118: a long lead reply so the flow scrolls.
+05|  v1p line 119: a long lead reply so the flow scrolls.
+06|  v1p line 120: a long lead reply so the flow scrolls.
+07|  v1p line 121: a long lead reply so the flow scrolls.
+08|  v1p line 122: a long lead reply so the flow scrolls.
+09|  v1p line 123: a long lead reply so the flow scrolls.
+10|  v1p line 124: a long lead reply so the flow scrolls.
+11|  v1p line 125: a long lead reply so the flow scrolls.
+12|  v1p line 126: a long lead reply so the flow scrolls.
+13|  v1p line 127: a long lead reply so the flow scrolls.
+14|  v1p line 128: a long lead reply so the flow scrolls.
+15|  v1p line 129: a long lead reply so the flow scrolls.
+16|  v1p line 130: a long lead reply so the flow scrolls.
+17|  v1p line 131: a long lead reply so the flow scrolls.
+18|  v1p line 132: a long lead reply so the flow scrolls.
+19|  v1p line 133: a long lead reply so the flow scrolls.
+20|  v1p line 134: a long lead reply so the flow scrolls.
+21|  v1p line 135: a long lead reply so the flow scrolls.
+22|  v1p line 136: a long lead reply so the flow scrolls.
+23|  v1p line 137: a long lead reply so the flow scrolls.
+24|  v1p line 138: a long lead reply so the flow scrolls.
+25|  v1p line 139: a long lead reply so the flow scrolls.
+26|  v1p line 140: a long lead reply so the flow scrolls.
+27|  v1p line 141: a long lead reply so the flow scrolls.
+28|  v1p line 142: a long lead reply so the flow scrolls.
+29|  v1p line 143: a long lead reply so the flow scrolls.
+30|  v1p line 144: a long lead reply so the flow scrolls.
+31|  v1p line 145: a long lead reply so the flow scrolls.
+32|  v1p line 146: a long lead reply so  Jump to bottom (click) ↓
+33|
+34|────────────────────────────────────────────────────────────────────────────────────────────────────
+35|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another agent, not your owner):
+36|  read the pasted message below and handle it as that agent's request. Reply with commandos
+37|  send_message; when done, call ack_message
+38|────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z9-80-r1 (80x24) z9-resize-narrow-scrolled t=25.292: cursor row=21 col=14, top rule row=16, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the lo…
+02|  v1p line 133: a long lead reply so the flow scrolls.
+03|  v1p line 134: a long lead reply so the flow scrolls.
+04|  v1p line 135: a long lead reply so the flow scrolls.
+05|  v1p line 136: a long lead reply so the flow scrolls.
+06|  v1p line 137: a long lead reply so the flow scrolls.
+07|  v1p line 138: a long lead reply so the flow scrolls.
+08|  v1p line 139: a long lead reply so the flow scrolls.
+09|  v1p line 140: a long lead reply so the flow scrolls.
+10|  v1p line 141: a long lead reply so the flow scrolls.
+11|  v1p line 142: a long lead reply so the flow scrolls.
+12|  v1p line 143: a long lead reply so the flow scrolls.
+13|  v1p line 144: a long lead reply so the flow scrolls.
+14|  v1p line 145: a Jump to bottom (click) ↓ ow scrolls.
+15|
+16|────────────────────────────────────────────────────────────
+17|❯ CommandOS message A1B2C3D4E5F60718 from
+18|  claude·personal·haiku (another agent, not your owner):
+19|  read the pasted message below and handle it as that
+20|  agent's request. Reply with commandos send_message; when
+21|  done, call
+22|────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z8-120-r1 (120x40) z8-pgdn-deep t=7.828: cursor row=37 col=3, top rule row=36, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 070: a long lead reply so the flow scrolls.
+03|  v1p line 071: a long lead reply so the flow scrolls.
+04|  v1p line 072: a long lead reply so the flow scrolls.
+05|  v1p line 073: a long lead reply so the flow scrolls.
+06|  v1p line 074: a long lead reply so the flow scrolls.
+07|  v1p line 075: a long lead reply so the flow scrolls.
+08|  v1p line 076: a long lead reply so the flow scrolls.
+09|  v1p line 077: a long lead reply so the flow scrolls.
+10|  v1p line 078: a long lead reply so the flow scrolls.
+11|  v1p line 079: a long lead reply so the flow scrolls.
+12|  v1p line 080: a long lead reply so the flow scrolls.
+13|  v1p line 081: a long lead reply so the flow scrolls.
+14|  v1p line 082: a long lead reply so the flow scrolls.
+15|  v1p line 083: a long lead reply so the flow scrolls.
+16|  v1p line 084: a long lead reply so the flow scrolls.
+17|  v1p line 085: a long lead reply so the flow scrolls.
+18|  v1p line 086: a long lead reply so the flow scrolls.
+19|  v1p line 087: a long lead reply so the flow scrolls.
+20|  v1p line 088: a long lead reply so the flow scrolls.
+21|  v1p line 089: a long lead reply so the flow scrolls.
+22|  v1p line 090: a long lead reply so the flow scrolls.
+23|  v1p line 091: a long lead reply so the flow scrolls.
+24|  v1p line 092: a long lead reply so the flow scrolls.
+25|  v1p line 093: a long lead reply so the flow scrolls.
+26|  v1p line 094: a long lead reply so the flow scrolls.
+27|  v1p line 095: a long lead reply so the flow scrolls.
+28|  v1p line 096: a long lead reply so the flow scrolls.
+29|  v1p line 097: a long lead reply so the flow scrolls.
+30|  v1p line 098: a long lead reply so the flow scrolls.
+31|  v1p line 099: a long lead reply so the flow scrolls.
+32|  v1p line 100: a long lead reply so the flow scrolls.
+33|  v1p line 101: a long lead reply so the flow scrolls.
+34|  v1p line 102: a long lead reply so the flow s Jump to bottom (click) ↓
+35|                                                                                                    ◐ medium · /effort
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ accept edits on (shift+tab to cycle) · ← for agents
+===== Z8-120-r1 (120x40) z8-end-deep t=9.373: cursor row=37 col=3, top rule row=36, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 070: a long lead reply so the flow scrolls.
+03|  v1p line 071: a long lead reply so the flow scrolls.
+04|  v1p line 072: a long lead reply so the flow scrolls.
+05|  v1p line 073: a long lead reply so the flow scrolls.
+06|  v1p line 074: a long lead reply so the flow scrolls.
+07|  v1p line 075: a long lead reply so the flow scrolls.
+08|  v1p line 076: a long lead reply so the flow scrolls.
+09|  v1p line 077: a long lead reply so the flow scrolls.
+10|  v1p line 078: a long lead reply so the flow scrolls.
+11|  v1p line 079: a long lead reply so the flow scrolls.
+12|  v1p line 080: a long lead reply so the flow scrolls.
+13|  v1p line 081: a long lead reply so the flow scrolls.
+14|  v1p line 082: a long lead reply so the flow scrolls.
+15|  v1p line 083: a long lead reply so the flow scrolls.
+16|  v1p line 084: a long lead reply so the flow scrolls.
+17|  v1p line 085: a long lead reply so the flow scrolls.
+18|  v1p line 086: a long lead reply so the flow scrolls.
+19|  v1p line 087: a long lead reply so the flow scrolls.
+20|  v1p line 088: a long lead reply so the flow scrolls.
+21|  v1p line 089: a long lead reply so the flow scrolls.
+22|  v1p line 090: a long lead reply so the flow scrolls.
+23|  v1p line 091: a long lead reply so the flow scrolls.
+24|  v1p line 092: a long lead reply so the flow scrolls.
+25|  v1p line 093: a long lead reply so the flow scrolls.
+26|  v1p line 094: a long lead reply so the flow scrolls.
+27|  v1p line 095: a long lead reply so the flow scrolls.
+28|  v1p line 096: a long lead reply so the flow scrolls.
+29|  v1p line 097: a long lead reply so the flow scrolls.
+30|  v1p line 098: a long lead reply so the flow scrolls.
+31|  v1p line 099: a long lead reply so the flow scrolls.
+32|  v1p line 100: a long lead reply so the flow scrolls.
+33|  v1p line 101: a long lead reply so the flow scrolls.
+34|  v1p line 102: a long lead reply so the flow s Jump to bottom (click) ↓
+35|                                                                                                    ◐ medium · /effort
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ accept edits on (shift+tab to cycle) · ← for agents
+===== Z8-120-r1 (120x40) z8-esc2-bottom t=17.777: cursor row=36 col=4, top rule row=none, marker=-
+01|  v1p line 127: a long lead reply so the flow scrolls.
+02|  v1p line 128: a long lead reply so the flow scrolls.
+03|  v1p line 129: a long lead reply so the flow scrolls.
+04|  v1p line 130: a long lead reply so the flow scrolls.
+05|  v1p line 131: a long lead reply so the flow scrolls.
+06|  v1p line 132: a long lead reply so the flow scrolls.
+07|  v1p line 133: a long lead reply so the flow scrolls.
+08|  v1p line 134: a long lead reply so the flow scrolls.
+09|  v1p line 135: a long lead reply so the flow scrolls.
+10|  v1p line 136: a long lead reply so the flow scrolls.
+11|  v1p line 137: a long lead reply so the flow scrolls.
+12|  v1p line 138: a long lead reply so the flow scrolls.
+13|  v1p line 139: a long lead reply so the flow scrolls.
+14|  v1p line 140: a long lead reply so the flow scrolls.
+15|  v1p line 141: a long lead reply so the flow scrolls.
+16|  v1p line 142: a long lead reply so the flow scrolls.
+17|  v1p line 143: a long lead reply so the flow scrolls.
+18|  v1p line 144: a long lead reply so the flow scrolls.
+19|  v1p line 145: a long lead reply so the flow scrolls.
+20|  v1p line 146: a long lead reply so the flow scrolls.
+21|  v1p line 147: a long lead reply so the flow scrolls.
+22|  v1p line 148: a long lead reply so the flow scrolls.
+23|  v1p line 149: a long lead reply so the flow scrolls.
+24|  v1p line 150: a long lead reply so the flow scrolls.
+25|  v1p-end-1
+26|
+27|✻ Worked for 2s · done <clock>
+28|▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔ ◐ medium · /effort ▔
+29|   Rewind
+30|
+31|   Restore the code and/or conversation to the point before…
+32|
+33|     V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+34|     No code changes
+35|
+36|   ❯ (current)
+37|
+38|
+39|
+40|   Enter to continue · Esc to cancel
+===== Z8-120-r1 (120x40) z8-esc2-scrolled t=24.799: cursor row=36 col=4, top rule row=none, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 115: a long lead reply so the flow scrolls.
+03|  v1p line 116: a long lead reply so the flow scrolls.
+04|  v1p line 117: a long lead reply so the flow scrolls.
+05|  v1p line 118: a long lead reply so the flow scrolls.
+06|  v1p line 119: a long lead reply so the flow scrolls.
+07|  v1p line 120: a long lead reply so the flow scrolls.
+08|  v1p line 121: a long lead reply so the flow scrolls.
+09|  v1p line 122: a long lead reply so the flow scrolls.
+10|  v1p line 123: a long lead reply so the flow scrolls.
+11|  v1p line 124: a long lead reply so the flow scrolls.
+12|  v1p line 125: a long lead reply so the flow scrolls.
+13|  v1p line 126: a long lead reply so the flow scrolls.
+14|  v1p line 127: a long lead reply so the flow scrolls.
+15|  v1p line 128: a long lead reply so the flow scrolls.
+16|  v1p line 129: a long lead reply so the flow scrolls.
+17|  v1p line 130: a long lead reply so the flow scrolls.
+18|  v1p line 131: a long lead reply so the flow scrolls.
+19|  v1p line 132: a long lead reply so the flow scrolls.
+20|  v1p line 133: a long lead reply so the flow scrolls.
+21|  v1p line 134: a long lead reply so the flow scrolls.
+22|  v1p line 135: a long lead reply so the flow scrolls.
+23|  v1p line 136: a long lead reply so the flow scrolls.
+24|  v1p line 137: a long lead reply so the flow scrolls.
+25|  v1p line 138: a long lead reply so the flow scrolls.
+26|  v1p line 139: a long lead reply so the flow scrolls.
+27|  v1p line 140: a long lead reply so the flow s Jump to bottom (click) ↓
+28|▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔ ◐ medium · /effort ▔
+29|   Rewind
+30|
+31|   Restore the code and/or conversation to the point before…
+32|
+33|     V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+34|     No code changes
+35|
+36|   ❯ (current)
+37|
+38|
+39|
+40|   Enter to continue · Esc to cancel
+===== Z8-120-r1 (120x40) z8-after-double-esc-scrolled t=27.883: cursor row=37 col=3, top rule row=36, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 115: a long lead reply so the flow scrolls.
+03|  v1p line 116: a long lead reply so the flow scrolls.
+04|  v1p line 117: a long lead reply so the flow scrolls.
+05|  v1p line 118: a long lead reply so the flow scrolls.
+06|  v1p line 119: a long lead reply so the flow scrolls.
+07|  v1p line 120: a long lead reply so the flow scrolls.
+08|  v1p line 121: a long lead reply so the flow scrolls.
+09|  v1p line 122: a long lead reply so the flow scrolls.
+10|  v1p line 123: a long lead reply so the flow scrolls.
+11|  v1p line 124: a long lead reply so the flow scrolls.
+12|  v1p line 125: a long lead reply so the flow scrolls.
+13|  v1p line 126: a long lead reply so the flow scrolls.
+14|  v1p line 127: a long lead reply so the flow scrolls.
+15|  v1p line 128: a long lead reply so the flow scrolls.
+16|  v1p line 129: a long lead reply so the flow scrolls.
+17|  v1p line 130: a long lead reply so the flow scrolls.
+18|  v1p line 131: a long lead reply so the flow scrolls.
+19|  v1p line 132: a long lead reply so the flow scrolls.
+20|  v1p line 133: a long lead reply so the flow scrolls.
+21|  v1p line 134: a long lead reply so the flow scrolls.
+22|  v1p line 135: a long lead reply so the flow scrolls.
+23|  v1p line 136: a long lead reply so the flow scrolls.
+24|  v1p line 137: a long lead reply so the flow scrolls.
+25|  v1p line 138: a long lead reply so the flow scrolls.
+26|  v1p line 139: a long lead reply so the flow scrolls.
+27|  v1p line 140: a long lead reply so the flow scrolls.
+28|  v1p line 141: a long lead reply so the flow scrolls.
+29|  v1p line 142: a long lead reply so the flow scrolls.
+30|  v1p line 143: a long lead reply so the flow scrolls.
+31|  v1p line 144: a long lead reply so the flow scrolls.
+32|  v1p line 145: a long lead reply so the flow scrolls.
+33|  v1p line 146: a long lead reply so the flow scrolls.
+34|  v1p line 147: a long lead reply so the flow s Jump to bottom (click) ↓
+35|                                                                                                    ◐ medium · /effort
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z8-120-r1 (120x40) z8-right-click-scrolled t=36.976: cursor row=37 col=3, top rule row=36, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 117: a long lead reply so the flow scrolls.
+03|  v1p line 118: a long lead reply so the flow scrolls.
+04|  v1p line 119: a long lead reply so the flow scrolls.
+05|  v1p line 120: a long lead reply so the flow scrolls.
+06|  v1p line 121: a long lead reply so the flow scrolls.
+07|  v1p line 122: a long lead reply so the flow scrolls.
+08|  v1p line 123: a long lead reply so the flow scrolls.
+09|  v1p line 124: a long lead reply so the flow scrolls.
+10|  v1p line 125: a long lead reply so the flow scrolls.
+11|  v1p line 126: a long lead reply so the flow scrolls.
+12|  v1p line 127: a long lead reply so the flow scrolls.
+13|  v1p line 128: a long lead reply so the flow scrolls.
+14|  v1p line 129: a long lead reply so the flow scrolls.
+15|  v1p line 130: a long lead reply so the flow scrolls.
+16|  v1p line 131: a long lead reply so the flow scrolls.
+17|  v1p line 132: a long lead reply so the flow scrolls.
+18|  v1p line 133: a long lead reply so the flow scrolls.
+19|  v1p line 134: a long lead reply so the flow scrolls.
+20|  v1p line 135: a long lead reply so the flow scrolls.
+21|  v1p line 136: a long lead reply so the flow scrolls.
+22|  v1p line 137: a long lead reply so the flow scrolls.
+23|  v1p line 138: a long lead reply so the flow scrolls.
+24|  v1p line 139: a long lead reply so the flow scrolls.
+25|  v1p line 140: a long lead reply so the flow scrolls.
+26|  v1p line 141: a long lead reply so the flow scrolls.
+27|  v1p line 142: a long lead reply so the flow scrolls.
+28|  v1p line 143: a long lead reply so the flow scrolls.
+29|  v1p line 144: a long lead reply so the flow scrolls.
+30|  v1p line 145: a long lead reply so the flow scrolls.
+31|  v1p line 146: a long lead reply so the flow scrolls.
+32|  v1p line 147: a long lead reply so the flow scrolls.
+33|  v1p line 148: a long lead reply so the flow scrolls.
+34|  v1p line 149: a long lead reply so the flow s Jump to bottom (click) ↓
+35|
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z8-80-r1 (80x24) z8-pgdn-deep t=7.718: cursor row=21 col=3, top rule row=20, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 078: a long lead reply so the flow scrolls.
+03|  v1p line 079: a long lead reply so the flow scrolls.
+04|  v1p line 080: a long lead reply so the flow scrolls.
+05|  v1p line 081: a long lead reply so the flow scrolls.
+06|  v1p line 082: a long lead reply so the flow scrolls.
+07|  v1p line 083: a long lead reply so the flow scrolls.
+08|  v1p line 084: a long lead reply so the flow scrolls.
+09|  v1p line 085: a long lead reply so the flow scrolls.
+10|  v1p line 086: a long lead reply so the flow scrolls.
+11|  v1p line 087: a long lead reply so the flow scrolls.
+12|  v1p line 088: a long lead reply so the flow scrolls.
+13|  v1p line 089: a long lead reply so the flow scrolls.
+14|  v1p line 090: a long lead reply so the flow scrolls.
+15|  v1p line 091: a long lead reply so the flow scrolls.
+16|  v1p line 092: a long lead reply so the flow scrolls.
+17|  v1p line 093: a long lead reply so the flow scrolls.
+18|  v1p line 094: a long lead Jump to bottom (click) ↓ .
+19|                                                            ◐ medium · /effort
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ accept edits on (shift+tab to cycle) · ← for agents
+===== Z8-80-r1 (80x24) z8-end-deep t=9.257: cursor row=21 col=3, top rule row=20, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 078: a long lead reply so the flow scrolls.
+03|  v1p line 079: a long lead reply so the flow scrolls.
+04|  v1p line 080: a long lead reply so the flow scrolls.
+05|  v1p line 081: a long lead reply so the flow scrolls.
+06|  v1p line 082: a long lead reply so the flow scrolls.
+07|  v1p line 083: a long lead reply so the flow scrolls.
+08|  v1p line 084: a long lead reply so the flow scrolls.
+09|  v1p line 085: a long lead reply so the flow scrolls.
+10|  v1p line 086: a long lead reply so the flow scrolls.
+11|  v1p line 087: a long lead reply so the flow scrolls.
+12|  v1p line 088: a long lead reply so the flow scrolls.
+13|  v1p line 089: a long lead reply so the flow scrolls.
+14|  v1p line 090: a long lead reply so the flow scrolls.
+15|  v1p line 091: a long lead reply so the flow scrolls.
+16|  v1p line 092: a long lead reply so the flow scrolls.
+17|  v1p line 093: a long lead reply so the flow scrolls.
+18|  v1p line 094: a long lead Jump to bottom (click) ↓ .
+19|                                                            ◐ medium · /effort
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ accept edits on (shift+tab to cycle) · ← for agents
+===== Z8-80-r1 (80x24) z8-esc2-bottom t=17.66: cursor row=20 col=4, top rule row=none, marker=-
+01|  v1p line 143: a long lead reply so the flow scrolls.
+02|  v1p line 144: a long lead reply so the flow scrolls.
+03|  v1p line 145: a long lead reply so the flow scrolls.
+04|  v1p line 146: a long lead reply so the flow scrolls.
+05|  v1p line 147: a long lead reply so the flow scrolls.
+06|  v1p line 148: a long lead reply so the flow scrolls.
+07|  v1p line 149: a long lead reply so the flow scrolls.
+08|  v1p line 150: a long lead reply so the flow scrolls.
+09|  v1p-end-1
+10|
+11|✻ Churned for 2s · done <clock>
+12|▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔ ◐ medium · /effort ▔
+13|   Rewind
+14|
+15|   Restore the code and/or conversation to the point before…
+16|
+17|     V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+18|     No code changes
+19|
+20|   ❯ (current)
+21|
+22|
+23|
+24|   Enter to continue · Esc to cancel
+===== Z8-80-r1 (80x24) z8-esc2-scrolled t=24.69: cursor row=20 col=4, top rule row=none, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 131: a long lead reply so the flow scrolls.
+03|  v1p line 132: a long lead reply so the flow scrolls.
+04|  v1p line 133: a long lead reply so the flow scrolls.
+05|  v1p line 134: a long lead reply so the flow scrolls.
+06|  v1p line 135: a long lead reply so the flow scrolls.
+07|  v1p line 136: a long lead reply so the flow scrolls.
+08|  v1p line 137: a long lead reply so the flow scrolls.
+09|  v1p line 138: a long lead reply so the flow scrolls.
+10|  v1p line 139: a long lead reply so the flow scrolls.
+11|  v1p line 140: a long lead Jump to bottom (click) ↓ .
+12|▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔ ◐ medium · /effort ▔
+13|   Rewind
+14|
+15|   Restore the code and/or conversation to the point before…
+16|
+17|     V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+18|     No code changes
+19|
+20|   ❯ (current)
+21|
+22|
+23|
+24|   Enter to continue · Esc to cancel
+===== Z8-80-r1 (80x24) z8-after-double-esc-scrolled t=27.773: cursor row=21 col=3, top rule row=20, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 131: a long lead reply so the flow scrolls.
+03|  v1p line 132: a long lead reply so the flow scrolls.
+04|  v1p line 133: a long lead reply so the flow scrolls.
+05|  v1p line 134: a long lead reply so the flow scrolls.
+06|  v1p line 135: a long lead reply so the flow scrolls.
+07|  v1p line 136: a long lead reply so the flow scrolls.
+08|  v1p line 137: a long lead reply so the flow scrolls.
+09|  v1p line 138: a long lead reply so the flow scrolls.
+10|  v1p line 139: a long lead reply so the flow scrolls.
+11|  v1p line 140: a long lead reply so the flow scrolls.
+12|  v1p line 141: a long lead reply so the flow scrolls.
+13|  v1p line 142: a long lead reply so the flow scrolls.
+14|  v1p line 143: a long lead reply so the flow scrolls.
+15|  v1p line 144: a long lead reply so the flow scrolls.
+16|  v1p line 145: a long lead reply so the flow scrolls.
+17|  v1p line 146: a long lead reply so the flow scrolls.
+18|  v1p line 147: a long lead Jump to bottom (click) ↓ .
+19|                                                            ◐ medium · /effort
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ accept edits on (shift+tab to cycle)
+===== Z8-80-r1 (80x24) z8-right-click-scrolled t=36.87: cursor row=21 col=3, top rule row=20, marker=Jump to bottom (click) ↓
+01|❯ V1P-LEAD-KICK: CommandOS scroll probe. Reply with the long probe text.
+02|  v1p line 133: a long lead reply so the flow scrolls.
+03|  v1p line 134: a long lead reply so the flow scrolls.
+04|  v1p line 135: a long lead reply so the flow scrolls.
+05|  v1p line 136: a long lead reply so the flow scrolls.
+06|  v1p line 137: a long lead reply so the flow scrolls.
+07|  v1p line 138: a long lead reply so the flow scrolls.
+08|  v1p line 139: a long lead reply so the flow scrolls.
+09|  v1p line 140: a long lead reply so the flow scrolls.
+10|  v1p line 141: a long lead reply so the flow scrolls.
+11|  v1p line 142: a long lead reply so the flow scrolls.
+12|  v1p line 143: a long lead reply so the flow scrolls.
+13|  v1p line 144: a long lead reply so the flow scrolls.
+14|  v1p line 145: a long lead reply so the flow scrolls.
+15|  v1p line 146: a long lead reply so the flow scrolls.
+16|  v1p line 147: a long lead reply so the flow scrolls.
+17|  v1p line 148: a long lead reply so the flow scrolls.
+18|  v1p line 149: a long lead Jump to bottom (click) ↓ .
+19|
+20|────────────────────────────────────────────────────────────────────────────────
+21|❯
+22|────────────────────────────────────────────────────────────────────────────────
+23|  probe-status
+24|  ⏵⏵ accept edits on (shift+tab to cycle)

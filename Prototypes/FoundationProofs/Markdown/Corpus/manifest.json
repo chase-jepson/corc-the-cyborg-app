@@ -1,0 +1,120 @@
+{
+  "corpusVersion": 1,
+  "license": "CC0-1.0",
+  "provenance": "synthetic-authored",
+  "description": "Task 7a round-trip corpus. Fully synthetic; fictional in-fixture paths only.",
+  "fixtures": [
+    {
+      "name": "frontmatter-both.md",
+      "flavor": "both",
+      "lineEndings": "crlf",
+      "byteCount": 294,
+      "sha256": "a025b8b703460a84bb90ca9d97f0a172d3a6fe63e84163b72b19a1341e8cc186",
+      "license": "CC0-1.0",
+      "provenance": "synthetic-authored",
+      "constructs": [
+        "front-matter",
+        "headings",
+        "unordered-list",
+        "flavor-divergent-classification"
+      ]
+    },
+    {
+      "name": "github-core.md",
+      "flavor": "strictlyGitHub",
+      "lineEndings": "lf",
+      "byteCount": 594,
+      "sha256": "923f0606e85b85c2dfbe8682d6d8910bd54bb8612b6b11e2552390de9aa4739c",
+      "license": "CC0-1.0",
+      "provenance": "synthetic-authored",
+      "constructs": [
+        "headings",
+        "emphasis",
+        "strong",
+        "code-span",
+        "unordered-list",
+        "task-list",
+        "ordered-list",
+        "table",
+        "link",
+        "image",
+        "blockquote-nested",
+        "code-fence",
+        "strikethrough"
+      ]
+    },
+    {
+      "name": "gitlab-core.md",
+      "flavor": "strictlyGitLab",
+      "lineEndings": "lf",
+      "byteCount": 322,
+      "sha256": "55000bc941f94f1f1807a5061e7fd39e948b02b392f1358e16800c3e3194b2eb",
+      "license": "CC0-1.0",
+      "provenance": "synthetic-authored",
+      "constructs": [
+        "headings",
+        "task-list",
+        "table",
+        "toc-directive",
+        "inline-math",
+        "math-fence",
+        "color-chip"
+      ]
+    },
+    {
+      "name": "large-plan.md",
+      "flavor": "strictlyGitHub",
+      "lineEndings": "lf",
+      "byteCount": 9308,
+      "sha256": "7ea065e0d8e426d65278d3f758ed1bcdbadbfa537734dd855454869bd5622ce4",
+      "license": "CC0-1.0",
+      "provenance": "synthetic-authored",
+      "constructs": [
+        "headings",
+        "paragraphs",
+        "unordered-list",
+        "table",
+        "code-fence",
+        "large-document"
+      ]
+    },
+    {
+      "name": "mixed-endings.md",
+      "flavor": "both",
+      "lineEndings": "mixed",
+      "byteCount": 151,
+      "sha256": "bc6fa3b9554253ee89d356bc47a55c3cb88034a8d9ce1c14305405017a071486",
+      "license": "CC0-1.0",
+      "provenance": "synthetic-authored",
+      "constructs": [
+        "headings",
+        "unordered-list",
+        "mixed-line-endings",
+        "lf",
+        "crlf",
+        "cr",
+        "no-final-newline"
+      ]
+    },
+    {
+      "name": "protected-github.md",
+      "flavor": "strictlyGitHub",
+      "lineEndings": "lf",
+      "byteCount": 445,
+      "sha256": "9a10ebdaab8394fb26c78458668a069e1cc9f8883ebd241aeaa404cf20e1b113",
+      "license": "CC0-1.0",
+      "provenance": "synthetic-authored",
+      "constructs": [
+        "headings",
+        "html-comment",
+        "raw-html-block",
+        "inline-html",
+        "reference-definition",
+        "reference-link",
+        "footnote-reference",
+        "footnote-definition",
+        "unknown-directive"
+      ]
+    }
+  ]
+}

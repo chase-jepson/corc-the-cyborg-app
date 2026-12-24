@@ -1,0 +1,35 @@
+{
+ "note": "Codex 0.164.0 PTY output of cx5-wait-w-1793638818, lane-cx5's zero-spend capture (2026-11-02), the real TUI and a local stand-in answering 429. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/cx5-0164-limit-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "t-wait-limit",
+   "offset": 15258
+  },
+  {
+   "screen": "t-wait-after-esc",
+   "offset": 15519
+  },
+  {
+   "screen": "t-wait-draft",
+   "offset": 16938
+  },
+  {
+   "screen": "t-wait-draft-erased",
+   "offset": 17889
+  },
+  {
+   "screen": "t-wait-picker",
+   "offset": 20724
+  },
+  {
+   "screen": "t-wait-picker-gone",
+   "offset": 21864
+  },
+  {
+   "screen": "t-wait-status",
+   "offset": 25842
+  }
+ ]
+}

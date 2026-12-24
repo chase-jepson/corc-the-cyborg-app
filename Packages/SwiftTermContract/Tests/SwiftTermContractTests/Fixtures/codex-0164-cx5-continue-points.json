@@ -1,0 +1,27 @@
+{
+ "note": "Codex 0.164.0 PTY output of cx5-continue-c-1793638850, lane-cx5's zero-spend capture (2026-11-02), the real TUI and a local stand-in answering 429. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/cx5-0164-limit-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "c-continue-due",
+   "offset": 16964
+  },
+  {
+   "screen": "c-continue-limit",
+   "offset": 16964
+  },
+  {
+   "screen": "c-continue-pasted",
+   "offset": 17298
+  },
+  {
+   "screen": "c-continue-after",
+   "offset": 18494
+  },
+  {
+   "screen": "c-continue-second-limit",
+   "offset": 22380
+  }
+ ]
+}

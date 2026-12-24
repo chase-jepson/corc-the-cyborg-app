@@ -1,0 +1,9 @@
+{
+  "$comment": "SYNTHETIC TEMPLATE (Foundation Task 5, ruling O-5 + B2 gate i — cross-origination sender variant). Committed for hashing; the real seeded copy substitutes the <...> placeholder with a scratch path outside the repo. No credential or real home path appears. WHY THIS EXISTS: a CROSS cell's sender ORIGINATES ONLY — it writes each envelope to its per-sender outbox (O-1) and the HARNESS routes to the recipient; cross-session SendMessage/ListAgents are same-home transports that a cross sender must never use (CrossOrigination.instruction already forbids them by INSTRUCTION). This variant forbids them by PERMISSION too: dontAsk with an ALLOW-LIST ONLY auto-denies every unlisted tool (plus built-in read-only Bash), so with SendMessage and ListAgents OMITTED the sender is outbox-only enforced by the permission layer, not merely the instruction + the CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC env flag (defence in depth; the (A) same-home self-pair sender is a DISTINCT workspace that DOES allow SendMessage — its transport — see seeding/claude-workspace/settings.json). The SOLE allowed tool is the outbox write: Edit(/<COMMANDOS_OUTBOX>/**), where the single-slash placeholder expands to an absolute path yielding the correct filesystem-absolute //abs anchor (path syntax per docs.claude.com/en/permissions; the single-slash-anchors-at-project-root fence semantics are pinned in seeding/claude-workspace/settings.json). No ack-drop/inbox rules (a cross sender never receives), no crossSessionInbound (never a recipient), no hooks (the harness never observes a pure originator's safe boundary). Only Edit(path) gates file writes — Write(path) rules are ignored by file permission checks — so no Write(...) rule is listed.",
+  "permissions": {
+    "defaultMode": "dontAsk",
+    "allow": [
+      "Edit(/<COMMANDOS_OUTBOX>/**)"
+    ]
+  }
+}

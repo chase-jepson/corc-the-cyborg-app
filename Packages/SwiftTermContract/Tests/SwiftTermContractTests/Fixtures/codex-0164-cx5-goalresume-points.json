@@ -1,0 +1,27 @@
+{
+ "note": "Codex 0.164.0 PTY output of cx5-goalr-g-1793653808, zero-spend capture (2026-11-02), the real TUI and a local stand-in answering 429. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/cx5-0164-limit-screens.txt. Ids are fake, the same length.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "gr-goal-due",
+   "offset": 15392
+  },
+  {
+   "screen": "gr-goal-pasted-at-once",
+   "offset": 15392
+  },
+  {
+   "screen": "gr-goal-after-enter-at-once",
+   "offset": 15691
+  },
+  {
+   "screen": "gr-goal-pasted",
+   "offset": 15691
+  },
+  {
+   "screen": "gr-goal-second-limit",
+   "offset": 17300
+  }
+ ]
+}

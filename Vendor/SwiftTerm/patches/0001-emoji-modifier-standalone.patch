@@ -1,0 +1,28 @@
+CommandOS patch 0001: an emoji modifier (a skin tone, U+1F3FB-1F3FF) joins only an emoji modifier base
+right before it; alone it is a color swatch two cells wide (UTS #51 ED-13). Upstream's rule since v1.99.0:
+introduced by d87c046 ("Baseline: fitz rendering fixes", 2026-08-30), refactored the same day by 9c0233b.
+SwiftTerm 1.18.0 joined a lone one to whatever cell stood left of the cursor, at width 0, or dropped it.
+Guards: SwiftTermContract EmojiModifierCellsTests, EmojiModifierSwatchPixelTests, ClaudeLiveGraphemeRowsTests.
+
+diff --git a/Sources/SwiftTerm/Terminal.swift b/Sources/SwiftTerm/Terminal.swift
+index b4502e46..c992dda4 100644
+--- a/Sources/SwiftTerm/Terminal.swift
++++ b/Sources/SwiftTerm/Terminal.swift
+@@ -1466,6 +1466,17 @@ open class Terminal {
+                     }
+                 }
+
++                // CommandOS patch 0001 (UTS #51 ED-13; upstream's rule since 1.99.0): an emoji modifier joins
++                // only an emoji modifier base right before it. Alone, it is a color swatch two cells wide, not a
++                // zero-width mark on whatever cell is left of the cursor, and never dropped.
++                if UnicodeUtil.isEmojiModifier(firstScalarValue) {
++                    let base = target.flatMap { getCharacter(for: buffer.lines[$0.y][$0.x]).unicodeScalars.last }
++                    if base?.properties.isEmojiModifierBase != true {
++                        shouldTryCombine = false
++                        chWidth = 2
++                    }
++                }
++
+                 if shouldTryCombine, let target {
+                     // Fetch the glyph before the cursor, and attempt to combine it.
+                     let existingLine = buffer.lines[target.y]

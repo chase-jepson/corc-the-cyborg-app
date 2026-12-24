@@ -1,0 +1,67 @@
+{
+ "note": "Codex 0.164.0 PTY output of cx3-more-h-1793617543, 120x40 unless a screen says otherwise, lane-cx3 zero-spend capture (2026-11-02), the real TUI and a local stand-in. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/cx3-0164-overlay-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "m-exec-silent",
+   "offset": 19791
+  },
+  {
+   "screen": "m-exec-after-tab",
+   "offset": 19854
+  },
+  {
+   "screen": "m-exec-after-paste",
+   "offset": 19887
+  },
+  {
+   "screen": "m-exec-after-enter",
+   "offset": 21724
+  },
+  {
+   "screen": "m-mcpargs-120",
+   "offset": 27493
+  },
+  {
+   "screen": "m-mcpargs-80",
+   "offset": 32111
+  },
+  {
+   "screen": "m-mcpargs-60",
+   "offset": 36762
+  },
+  {
+   "screen": "m-mcp-after-tab",
+   "offset": 40972
+  },
+  {
+   "screen": "m-mcp-after-paste",
+   "offset": 41779
+  },
+  {
+   "screen": "m-box-pasted",
+   "offset": 49081
+  },
+  {
+   "screen": "m-after-tab-turn",
+   "offset": 55017
+  },
+  {
+   "screen": "m-sub-mcp",
+   "offset": 65618
+  },
+  {
+   "screen": "m-sub-mcp-80",
+   "offset": 68557
+  },
+  {
+   "screen": "m-sub-mcp-60",
+   "offset": 71511
+  },
+  {
+   "screen": "m-sub-mcp-after",
+   "offset": 78654
+  }
+ ]
+}

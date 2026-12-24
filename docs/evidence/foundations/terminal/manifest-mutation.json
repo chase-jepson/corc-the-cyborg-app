@@ -1,0 +1,161 @@
+{
+  "artifactHashes" : {
+    "terminal-mutation-records" : "8d2e4345c5c07068b5e2acc833baa021e36e8bab4893f44f31b4c6d4b15773f0"
+  },
+  "result" : {
+    "assertions" : [
+      {
+        "evidenceSHA256" : "6d7547bd4ffcedf1310eff00a79666a1ef4fcb0fb55ee100c151de15af9be188",
+        "name" : "mutation-run-frame-drop-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "637395ce82a6d55eef31a836a5260642f3df6df130320a9721ce6734988529e9",
+        "name" : "mutation-run-read-truncation-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "c5594e35039361a7df7223cba504e296dc28211eb5115e35b65511f3019d717e",
+        "name" : "mutation-run-frame-reorder-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "c703654e1b4bd770a684c2f45041764d7de3a120e2616a512043c096524ef1ba",
+        "name" : "mutation-run-string-round-trip-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "5c0dd16155780037714243e6676b579525217edca90cafb2452903ec956f6fc4",
+        "name" : "mutation-run-crlf-in-raw-leg-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "1ca1da32ca864e9205be1a8f43883a68752b2c04c8fec2523f42b295cf8301fd",
+        "name" : "mutation-run-skip-tiocswinsz-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "f69e3db2cc32f2bdf794a794c806fa9cc4d5f0ce873a12a511b87622163f71ca",
+        "name" : "mutation-run-strip-bracketed-paste-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "7840125e9d5e0e7ee4848de75907a2d48701cbec64b83552d83adae45dc831fe",
+        "name" : "mutation-run-spawn-no-controlling-terminal-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "3d15402ecb9d0789d82857f1f20967f179bf010d5634c9ce2ddb299983fb065e",
+        "name" : "mutation-run-4b-group-only-ownership-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "d71ef7432472b68d6828540f0d0962f59e77c0c055dfa03d51fb2a6c73bb4417",
+        "name" : "mutation-run-4b-skip-identity-gate-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "b8ad439a9cd7cfde6c9208863bc3138ae02c876eb4d648f1a14db8a270ef595b",
+        "name" : "mutation-run-4b-straight-to-sigkill-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "98381d1d456b951d65b064a3a9ba71ca68f763249605f1e093781497f4c7d9a0",
+        "name" : "mutation-run-4b-walk-from-parent-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "71566b39fe55f4867e7e5aecd371e3538daaabdc34fb2a2cb5bd1b2a250b22a3",
+        "name" : "mutation-run-4b-omit-report-stage-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "3d16374eb86e7b0d65cb7dc82e02515c150c4ef0e855b951458336c22517b6c9",
+        "name" : "mutation-run-4b-walk-drops-escapee-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "acc40a8ae2bdde1923aa6ea9cb6153b15b98389300d982d757cff46948a95463",
+        "name" : "mutation-run-4b-stranger-guard-dropped-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "5bb34e07abf4b89b04dd46c967820b1f00ddda48495e730484bb1c2338a2e3af",
+        "name" : "mutation-run-4b-read-taxonomy-collapsed-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "8850b9e6a31cf19eb2377440f30fe12f2a91bd949cbe24dd68f641b4afe99d51",
+        "name" : "mutation-run-4b-terminate-noop-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "8f5e8c8c2ecb9b04f4daa9791d4da61294e38e538a8567e77b1417ec73fd4911",
+        "name" : "mutation-run-4b-harness-silent-report-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "2d8b972078d8327fed240fa7dcc77064fd1452ce1272c10ff9492fbba8966f9d",
+        "name" : "mutation-run-4b-waitpid-guard-dropped-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "a324d29bc844f0cdd79e4d9b0e76365a4d41685a24941f6392dcef57c97de621",
+        "name" : "mutation-run-4b-reap-lock-held-blocking-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "9a4be2010dfb76e4beb46f011dca6553e6c2bb90970d0f31e46f06216a863a25",
+        "name" : "mutation-run-4b-terminate-identity-unbound-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "50c41cfd613c460147ade26feb00462fed3baf0ec143b1f6ffbb967d301b20ba",
+        "name" : "mutation-run-4b-stage-signal-mismapped-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "0e5513d057095b3f9f695a4880a63e62b4613e0aef70b9bb34cc7b649dd51310",
+        "name" : "mutation-run-4c-replay-wrong-sequence-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "5b1748c6cea997f1b3b87c209af52be3b66b07d10b4e9035d952b68bbd84a786",
+        "name" : "mutation-run-4c-log-truncation-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "4013a2eb924de7730bcbae8b7266d41819131ce6fccbb7567951d8bd87435586",
+        "name" : "mutation-run-4c-detach-zero-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "25811dc413ad9170cf6d7b566792af81c068851623a8e6a8534b0f876a021da5",
+        "name" : "mutation-run-4c-backpressure-stall-rejected",
+        "passed" : true
+      }
+    ],
+    "constraints" : [
+
+    ],
+    "finishedAt" : "2026-08-21T07:59:46Z",
+    "negativeControl" : {
+      "evidenceSHA256" : "1e4d695717abdcb91e86e5c0991ac796f58cdbba6bc4003bb29d744039b79b67",
+      "name" : "negative-control-unmutated-suite-green",
+      "passed" : true
+    },
+    "proofID" : "terminal",
+    "requirementIDs" : [
+      "terminal-mutation"
+    ],
+    "revision" : "1",
+    "sourceRevision" : "7148f7dca294f43787e45da5a704e24de9caa90e",
+    "startedAt" : "2026-08-21T07:59:46Z",
+    "toolVersions" : {
+      "macos" : "26.5.1",
+      "swift" : "Apple Swift version 6.3.3 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)",
+      "xcodebuild" : "Xcode 26.6"
+    },
+    "verdict" : "rejected"
+  }
+}

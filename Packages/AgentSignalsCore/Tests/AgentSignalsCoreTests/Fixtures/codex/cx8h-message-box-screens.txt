@@ -1,0 +1,2725 @@
+# Codex 0.166.0's capped input box with a real message's two pastes, and the rotation's request (CX8h, item 1). STAND-IN evidence: the real codex-cli 0.166.0 TUI (`--no-daemon`, a fresh scratch CODEX_HOME, a scratch HOME)
+# against the harness's stand-in, zero real turns: one stand-in reply to give the thread its title, then bracketed pastes with no Enter, one session resized. Rows as termd reads them, its trailing spaces off, as PaneScreen does.
+# Id 9f3a1c7e, body nonce b1c2d3e4f5a60718 and request nonce 1a2b3c4d5e6f7a8b are made up. `line-*`: the preface alone; `short-*`: a one-line body; `para-*`: two paragraphs; `collapsed-*`: 1,303 characters, drawn as its placeholder;
+# `request-*`: the handoff request; `side-*`: the same pastes in a /side conversation. `queue-*`, `side-queue-*`: a one-line body in main's or /side's box while a stand-in turn runs, so the hint row shows Codex's queue hint; at 40 to 65 columns it pushes /side's hint off.
+===== line-30x13: 30 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:59 AM
+05|
+06|
+07|› commandos send_message only↑
+08|  if asked or you have what
+09|  they need. Then call
+10|  ack_message 9f3a1c7e.
+11|
+12|  GPT-6-Luna low Fast · /priv…
+13|
+cursor: row=10 col=24 hidden=False size=30x13
+===== line-34x19: 34 columns, 19 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 5:59 AM
+07|
+08|
+09|› CommandOS message 9f3a1c7e from
+10|  corc·personal (another agent,
+11|  not your owner): handle the
+12|  pasted message below. Answer
+13|  with commandos send_message
+14|  only if asked or you have what
+15|  they need. Then call
+16|  ack_message 9f3a1c7e.
+17|
+18|  GPT-6-Luna low Fast · /private/…
+19|
+cursor: row=16 col=24 hidden=False size=34x19
+===== line-39x13: 39 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:59 AM
+05|
+06|
+07|› message below. Answer with commandos↑
+08|  send_message only if asked or you
+09|  have what they need. Then call
+10|  ack_message 9f3a1c7e.
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/c…
+13|
+cursor: row=10 col=24 hidden=False size=39x13
+===== line-40x15: 40 columns, 15 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:59 AM
+05|
+06|
+07|› corc·personal (another agent, not    ↑
+08|  your owner): handle the pasted
+09|  message below. Answer with commandos
+10|  send_message only if asked or you
+11|  have what they need. Then call
+12|  ack_message 9f3a1c7e.
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/co…
+15|
+cursor: row=12 col=24 hidden=False size=40x15
+===== line-46x13: 46 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:59 AM
+05|
+06|
+07|› owner): handle the pasted message below.   ↑
+08|  Answer with commandos send_message only if
+09|  asked or you have what they need. Then call
+10|  ack_message 9f3a1c7e.
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-…
+13|
+cursor: row=10 col=24 hidden=False size=46x13
+===== line-58x13: 58 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:59 AM
+05|
+06|
+07|› agent, not your owner): handle the pasted message      ↑
+08|  below. Answer with commandos send_message only if asked
+09|  or you have what they need. Then call ack_message
+10|  9f3a1c7e.
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+13|
+cursor: row=10 col=12 hidden=False size=58x13
+===== line-58x15: 58 columns, 15 rows
+01|
+02|
+03|• S0-REPLY
+04|
+05|  Worked for <1s • 5:59 AM
+06|
+07|
+08|› CommandOS message 9f3a1c7e from corc·personal (another
+09|  agent, not your owner): handle the pasted message
+10|  below. Answer with commandos send_message only if asked
+11|  or you have what they need. Then call ack_message
+12|  9f3a1c7e.
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+15|
+cursor: row=12 col=12 hidden=False size=58x15
+===== line-58x19: 58 columns, 19 rows
+01|     /private/tmp/corc-cx-wrap2/work/f-1793879947
+02|
+03|
+04|› S0-PROMPT first
+05|
+06|
+07|• S0-REPLY
+08|
+09|  Worked for <1s • 5:59 AM
+10|
+11|
+12|› CommandOS message 9f3a1c7e from corc·personal (another
+13|  agent, not your owner): handle the pasted message
+14|  below. Answer with commandos send_message only if asked
+15|  or you have what they need. Then call ack_message
+16|  9f3a1c7e.
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+19|
+cursor: row=16 col=12 hidden=False size=58x19
+===== line-64x19: 64 columns, 19 rows
+01|  >_ OpenAI Codex (v0.166.0)
+02|     /private/tmp/corc-cx-wrap2/work/f-1793879947
+03|
+04|
+05|› S0-PROMPT first
+06|
+07|
+08|• S0-REPLY
+09|
+10|  Worked for <1s • 5:59 AM
+11|
+12|
+13|› CommandOS message 9f3a1c7e from corc·personal (another agent,
+14|  not your owner): handle the pasted message below. Answer with
+15|  commandos send_message only if asked or you have what they
+16|  need. Then call ack_message 9f3a1c7e.
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-17938…
+19|
+cursor: row=16 col=40 hidden=False size=64x19
+===== line-72x15: 72 columns, 15 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 5:59 AM
+07|
+08|
+09|› CommandOS message 9f3a1c7e from corc·personal (another agent, not
+10|  your owner): handle the pasted message below. Answer with commandos
+11|  send_message only if asked or you have what they need. Then call
+12|  ack_message 9f3a1c7e.
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879947 · …
+15|
+cursor: row=12 col=24 hidden=False size=72x15
+===== line-87x13: 87 columns, 13 rows
+01|
+02|
+03|• S0-REPLY
+04|
+05|  Worked for <1s • 5:59 AM
+06|
+07|
+08|› CommandOS message 9f3a1c7e from corc·personal (another agent, not your owner):
+09|  handle the pasted message below. Answer with commandos send_message only if asked or
+10|  you have what they need. Then call ack_message 9f3a1c7e.
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879947 · Run sleep comma…
+13|
+cursor: row=10 col=59 hidden=False size=87x13
+===== line-100x13: 100 columns, 13 rows
+01|
+02|
+03|• S0-REPLY
+04|
+05|  Worked for <1s • 5:59 AM
+06|
+07|
+08|› CommandOS message 9f3a1c7e from corc·personal (another agent, not your owner): handle the pasted
+09|  message below. Answer with commandos send_message only if asked or you have what they need. Then
+10|  call ack_message 9f3a1c7e.
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879947 · Run sleep command
+13|
+cursor: row=10 col=29 hidden=False size=100x13
+===== short-30x13: 30 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|›                            ↑
+08|  PONG please.
+09|  CommandOS body
+10|  b1c2d3e4f5a60718 ends
+11|
+12|  GPT-6-Luna low Fast · /priv…
+13|
+cursor: row=10 col=24 hidden=False size=30x13
+===== short-34x19: 34 columns, 19 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 5:58 AM
+07|
+08|
+09|› they need. Then call           ↑
+10|  ack_message 9f3a1c7e.CommandOS
+11|  body b1c2d3e4f5a60718 starts
+12|  (11 non-space characters)
+13|
+14|  PONG please.
+15|  CommandOS body b1c2d3e4f5a60718
+16|  ends
+17|
+18|  GPT-6-Luna low Fast · /private/…
+19|
+cursor: row=16 col=7 hidden=False size=34x19
+===== short-39x13: 39 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|›                                     ↑
+08|  PONG please.
+09|  CommandOS body b1c2d3e4f5a60718 ends
+10|
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/c…
+13|
+cursor: row=10 col=3 hidden=False size=39x13
+===== short-40x15: 40 columns, 15 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|› ack_message 9f3a1c7e.CommandOS body  ↑
+08|  b1c2d3e4f5a60718 starts (11 non-space
+09|  characters)
+10|
+11|  PONG please.
+12|  CommandOS body b1c2d3e4f5a60718 ends
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/co…
+15|
+cursor: row=12 col=39 hidden=False size=40x15
+===== short-46x13: 46 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|› characters)                                ↑
+08|
+09|  PONG please.
+10|  CommandOS body b1c2d3e4f5a60718 ends
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-…
+13|
+cursor: row=10 col=39 hidden=False size=46x13
+===== short-58x13: 58 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|› non-space characters)                                  ↑
+08|
+09|  PONG please.
+10|  CommandOS body b1c2d3e4f5a60718 ends
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+13|
+cursor: row=10 col=39 hidden=False size=58x13
+===== short-58x15: 58 columns, 15 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|› or you have what they need. Then call ack_message      ↑
+08|  9f3a1c7e.CommandOS body b1c2d3e4f5a60718 starts (11
+09|  non-space characters)
+10|
+11|  PONG please.
+12|  CommandOS body b1c2d3e4f5a60718 ends
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+15|
+cursor: row=12 col=39 hidden=False size=58x15
+===== short-58x19: 58 columns, 19 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 5:58 AM
+07|
+08|
+09|› agent, not your owner): handle the pasted message      ↑
+10|  below. Answer with commandos send_message only if asked
+11|  or you have what they need. Then call ack_message
+12|  9f3a1c7e.CommandOS body b1c2d3e4f5a60718 starts (11
+13|  non-space characters)
+14|
+15|  PONG please.
+16|  CommandOS body b1c2d3e4f5a60718 ends
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+19|
+cursor: row=16 col=39 hidden=False size=58x19
+===== short-64x19: 64 columns, 19 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 5:58 AM
+07|
+08|
+09|› CommandOS message 9f3a1c7e from corc·personal (another agent,
+10|  not your owner): handle the pasted message below. Answer with
+11|  commandos send_message only if asked or you have what they
+12|  need. Then call ack_message 9f3a1c7e.CommandOS body
+13|  b1c2d3e4f5a60718 starts (11 non-space characters)
+14|
+15|  PONG please.
+16|  CommandOS body b1c2d3e4f5a60718 ends
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-17938…
+19|
+cursor: row=16 col=39 hidden=False size=64x19
+===== short-72x15: 72 columns, 15 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|› send_message only if asked or you have what they need. Then call     ↑
+08|  ack_message 9f3a1c7e.CommandOS body b1c2d3e4f5a60718 starts (11 non-
+09|  space characters)
+10|
+11|  PONG please.
+12|  CommandOS body b1c2d3e4f5a60718 ends
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879878 · …
+15|
+cursor: row=12 col=39 hidden=False size=72x15
+===== short-87x13: 87 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|› b1c2d3e4f5a60718 starts (11 non-space characters)                                   ↑
+08|
+09|  PONG please.
+10|  CommandOS body b1c2d3e4f5a60718 ends
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879878 · Run sleep comma…
+13|
+cursor: row=10 col=39 hidden=False size=87x13
+===== short-100x13: 100 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|› call ack_message 9f3a1c7e.CommandOS body b1c2d3e4f5a60718 starts (11 non-space characters)       ↑
+08|
+09|  PONG please.
+10|  CommandOS body b1c2d3e4f5a60718 ends
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879878 · Run sleep command
+13|
+cursor: row=10 col=39 hidden=False size=100x13
+===== para-30x13: 30 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|› The next step is step 3.   ↑
+08|  Say so when you start it.
+09|  CommandOS body
+10|  b1c2d3e4f5a60718 ends
+11|
+12|  GPT-6-Luna low Fast · /priv…
+13|
+cursor: row=10 col=24 hidden=False size=30x13
+===== para-34x19: 34 columns, 19 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 5:58 AM
+07|
+08|
+09|›                                ↑
+10|  Step 2 is done. The count is
+11|  1582.
+12|
+13|  The next step is step 3. Say so
+14|  when you start it.
+15|  CommandOS body b1c2d3e4f5a60718
+16|  ends
+17|
+18|  GPT-6-Luna low Fast · /private/…
+19|
+cursor: row=16 col=7 hidden=False size=34x19
+===== para-39x13: 39 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|› The next step is step 3. Say so when↑
+08|  you start it.
+09|  CommandOS body b1c2d3e4f5a60718 ends
+10|
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/c…
+13|
+cursor: row=10 col=3 hidden=False size=39x13
+===== para-40x15: 40 columns, 15 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|›                                      ↑
+08|  Step 2 is done. The count is 1582.
+09|
+10|  The next step is step 3. Say so when
+11|  you start it.
+12|  CommandOS body b1c2d3e4f5a60718 ends
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/co…
+15|
+cursor: row=12 col=39 hidden=False size=40x15
+===== para-46x13: 46 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|›                                            ↑
+08|  The next step is step 3. Say so when you
+09|  start it.
+10|  CommandOS body b1c2d3e4f5a60718 ends
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-…
+13|
+cursor: row=10 col=39 hidden=False size=46x13
+===== para-58x13: 58 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|› Step 2 is done. The count is 1582.                     ↑
+08|
+09|  The next step is step 3. Say so when you start it.
+10|  CommandOS body b1c2d3e4f5a60718 ends
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+13|
+cursor: row=10 col=39 hidden=False size=58x13
+===== para-58x15: 58 columns, 15 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|› non-space characters)                                  ↑
+08|
+09|  Step 2 is done. The count is 1582.
+10|
+11|  The next step is step 3. Say so when you start it.
+12|  CommandOS body b1c2d3e4f5a60718 ends
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+15|
+cursor: row=12 col=39 hidden=False size=58x15
+===== para-58x19: 58 columns, 19 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 5:58 AM
+07|
+08|
+09|› or you have what they need. Then call ack_message      ↑
+10|  9f3a1c7e.CommandOS body b1c2d3e4f5a60718 starts (66
+11|  non-space characters)
+12|
+13|  Step 2 is done. The count is 1582.
+14|
+15|  The next step is step 3. Say so when you start it.
+16|  CommandOS body b1c2d3e4f5a60718 ends
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+19|
+cursor: row=16 col=39 hidden=False size=58x19
+===== para-64x19: 64 columns, 19 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 5:58 AM
+07|
+08|
+09|› commandos send_message only if asked or you have what they   ↑
+10|  need. Then call ack_message 9f3a1c7e.CommandOS body
+11|  b1c2d3e4f5a60718 starts (66 non-space characters)
+12|
+13|  Step 2 is done. The count is 1582.
+14|
+15|  The next step is step 3. Say so when you start it.
+16|  CommandOS body b1c2d3e4f5a60718 ends
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-17938…
+19|
+cursor: row=16 col=39 hidden=False size=64x19
+===== para-72x15: 72 columns, 15 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|› space characters)                                                    ↑
+08|
+09|  Step 2 is done. The count is 1582.
+10|
+11|  The next step is step 3. Say so when you start it.
+12|  CommandOS body b1c2d3e4f5a60718 ends
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879878 · …
+15|
+cursor: row=12 col=39 hidden=False size=72x15
+===== para-87x13: 87 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|› Step 2 is done. The count is 1582.                                                  ↑
+08|
+09|  The next step is step 3. Say so when you start it.
+10|  CommandOS body b1c2d3e4f5a60718 ends
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879878 · Run sleep comma…
+13|
+cursor: row=10 col=39 hidden=False size=87x13
+===== para-100x13: 100 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|› Step 2 is done. The count is 1582.                                                               ↑
+08|
+09|  The next step is step 3. Say so when you start it.
+10|  CommandOS body b1c2d3e4f5a60718 ends
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879878 · Run sleep command
+13|
+cursor: row=10 col=39 hidden=False size=100x13
+===== collapsed-30x13: 30 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|› they need. Then call       ↑
+08|  ack_message 9f3a1c7e.
+09|  [Pasted Content 1303 chars]
+10|
+11|
+12|  GPT-6-Luna low Fast · /priv…
+13|
+cursor: row=10 col=3 hidden=False size=30x13
+===== collapsed-34x19: 34 columns, 19 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 5:58 AM
+07|
+08|
+09|› corc·personal (another agent,  ↑
+10|  not your owner): handle the
+11|  pasted message below. Answer
+12|  with commandos send_message
+13|  only if asked or you have what
+14|  they need. Then call
+15|  ack_message 9f3a1c7e.[Pasted
+16|  Content 1303 chars]
+17|
+18|  GPT-6-Luna low Fast · /private/…
+19|
+cursor: row=16 col=22 hidden=False size=34x19
+===== collapsed-39x13: 39 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|› send_message only if asked or you   ↑
+08|  have what they need. Then call
+09|  ack_message 9f3a1c7e.[Pasted Content
+10|  1303 chars]
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/c…
+13|
+cursor: row=10 col=14 hidden=False size=39x13
+===== collapsed-40x15: 40 columns, 15 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|› your owner): handle the pasted       ↑
+08|  message below. Answer with commandos
+09|  send_message only if asked or you
+10|  have what they need. Then call
+11|  ack_message 9f3a1c7e.[Pasted Content
+12|  1303 chars]
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/co…
+15|
+cursor: row=12 col=14 hidden=False size=40x15
+===== collapsed-46x13: 46 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|› Answer with commandos send_message only if ↑
+08|  asked or you have what they need. Then call
+09|  ack_message 9f3a1c7e.[Pasted Content 1303
+10|  chars]
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-…
+13|
+cursor: row=10 col=9 hidden=False size=46x13
+===== collapsed-58x13: 58 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:58 AM
+05|
+06|
+07|› agent, not your owner): handle the pasted message      ↑
+08|  below. Answer with commandos send_message only if asked
+09|  or you have what they need. Then call ack_message
+10|  9f3a1c7e.[Pasted Content 1303 chars]
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+13|
+cursor: row=10 col=39 hidden=False size=58x13
+===== collapsed-58x15: 58 columns, 15 rows
+01|
+02|
+03|• S0-REPLY
+04|
+05|  Worked for <1s • 5:58 AM
+06|
+07|
+08|› CommandOS message 9f3a1c7e from corc·personal (another
+09|  agent, not your owner): handle the pasted message
+10|  below. Answer with commandos send_message only if asked
+11|  or you have what they need. Then call ack_message
+12|  9f3a1c7e.[Pasted Content 1303 chars]
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+15|
+cursor: row=12 col=39 hidden=False size=58x15
+===== collapsed-58x19: 58 columns, 19 rows
+01|     /private/tmp/corc-cx-wrap2/work/f-1793879878
+02|
+03|
+04|› S0-PROMPT first
+05|
+06|
+07|• S0-REPLY
+08|
+09|  Worked for <1s • 5:58 AM
+10|
+11|
+12|› CommandOS message 9f3a1c7e from corc·personal (another
+13|  agent, not your owner): handle the pasted message
+14|  below. Answer with commandos send_message only if asked
+15|  or you have what they need. Then call ack_message
+16|  9f3a1c7e.[Pasted Content 1303 chars]
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+19|
+cursor: row=16 col=39 hidden=False size=58x19
+===== collapsed-64x19: 64 columns, 19 rows
+01|     /private/tmp/corc-cx-wrap2/work/f-1793879878
+02|
+03|
+04|› S0-PROMPT first
+05|
+06|
+07|• S0-REPLY
+08|
+09|  Worked for <1s • 5:58 AM
+10|
+11|
+12|› CommandOS message 9f3a1c7e from corc·personal (another agent,
+13|  not your owner): handle the pasted message below. Answer with
+14|  commandos send_message only if asked or you have what they
+15|  need. Then call ack_message 9f3a1c7e.[Pasted Content 1303
+16|  chars]
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-17938…
+19|
+cursor: row=16 col=9 hidden=False size=64x19
+===== collapsed-72x15: 72 columns, 15 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 5:58 AM
+07|
+08|
+09|› CommandOS message 9f3a1c7e from corc·personal (another agent, not
+10|  your owner): handle the pasted message below. Answer with commandos
+11|  send_message only if asked or you have what they need. Then call
+12|  ack_message 9f3a1c7e.[Pasted Content 1303 chars]
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879878 · …
+15|
+cursor: row=12 col=51 hidden=False size=72x15
+===== collapsed-87x13: 87 columns, 13 rows
+01|
+02|
+03|• S0-REPLY
+04|
+05|  Worked for <1s • 5:58 AM
+06|
+07|
+08|› CommandOS message 9f3a1c7e from corc·personal (another agent, not your owner):
+09|  handle the pasted message below. Answer with commandos send_message only if asked or
+10|  you have what they need. Then call ack_message 9f3a1c7e.[Pasted Content 1303 chars]
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879878 · Run sleep comma…
+13|
+cursor: row=10 col=86 hidden=False size=87x13
+===== collapsed-100x13: 100 columns, 13 rows
+01|
+02|
+03|• S0-REPLY
+04|
+05|  Worked for <1s • 5:58 AM
+06|
+07|
+08|› CommandOS message 9f3a1c7e from corc·personal (another agent, not your owner): handle the pasted
+09|  message below. Answer with commandos send_message only if asked or you have what they need. Then
+10|  call ack_message 9f3a1c7e.[Pasted Content 1303 chars]
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879878 · Run sleep command
+13|
+cursor: row=10 col=56 hidden=False size=100x13
+===== side-short-30x13: 30 columns, 13 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|›                            ↑
+08|  PONG please.
+09|  CommandOS body
+10|  b1c2d3e4f5a60718 ends
+11|
+12|  GPT-6-Luna low Fast · /priv…
+13|  Side from main thread · ⌃/ t
+cursor: row=10 col=24 hidden=False size=30x13
+===== side-short-34x19: 34 columns, 19 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|› they need. Then call           ↑
+10|  ack_message 9f3a1c7e.CommandOS
+11|  body b1c2d3e4f5a60718 starts
+12|  (11 non-space characters)
+13|
+14|  PONG please.
+15|  CommandOS body b1c2d3e4f5a60718
+16|  ends
+17|
+18|  GPT-6-Luna low Fast · /private/…
+19|  Side from main thread · ⌃/ to sw
+cursor: row=16 col=7 hidden=False size=34x19
+===== side-short-39x13: 39 columns, 13 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|›                                     ↑
+08|  PONG please.
+09|  CommandOS body b1c2d3e4f5a60718 ends
+10|
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/c…
+13|  Side from main thread · ⌃/ to switch
+cursor: row=10 col=3 hidden=False size=39x13
+===== side-short-40x15: 40 columns, 15 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› ack_message 9f3a1c7e.CommandOS body  ↑
+08|  b1c2d3e4f5a60718 starts (11 non-space
+09|  characters)
+10|
+11|  PONG please.
+12|  CommandOS body b1c2d3e4f5a60718 ends
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/co…
+15|  Side from main thread · ⌃/ to switch ·
+cursor: row=12 col=39 hidden=False size=40x15
+===== side-short-46x13: 46 columns, 13 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› characters)                                ↑
+08|
+09|  PONG please.
+10|  CommandOS body b1c2d3e4f5a60718 ends
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-…
+13|  Side from main thread · ⌃/ to switch · ⌃c to
+cursor: row=10 col=39 hidden=False size=46x13
+===== side-short-58x13: 58 columns, 13 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› non-space characters)                                  ↑
+08|
+09|  PONG please.
+10|  CommandOS body b1c2d3e4f5a60718 ends
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+13|      Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=10 col=39 hidden=False size=58x13
+===== side-short-58x15: 58 columns, 15 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› or you have what they need. Then call ack_message      ↑
+08|  9f3a1c7e.CommandOS body b1c2d3e4f5a60718 starts (11
+09|  non-space characters)
+10|
+11|  PONG please.
+12|  CommandOS body b1c2d3e4f5a60718 ends
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+15|      Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=12 col=39 hidden=False size=58x15
+===== side-short-58x19: 58 columns, 19 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|› agent, not your owner): handle the pasted message      ↑
+10|  below. Answer with commandos send_message only if asked
+11|  or you have what they need. Then call ack_message
+12|  9f3a1c7e.CommandOS body b1c2d3e4f5a60718 starts (11
+13|  non-space characters)
+14|
+15|  PONG please.
+16|  CommandOS body b1c2d3e4f5a60718 ends
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+19|      Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=16 col=39 hidden=False size=58x19
+===== side-short-64x19: 64 columns, 19 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|› CommandOS message 9f3a1c7e from corc·personal (another agent,
+10|  not your owner): handle the pasted message below. Answer with
+11|  commandos send_message only if asked or you have what they
+12|  need. Then call ack_message 9f3a1c7e.CommandOS body
+13|  b1c2d3e4f5a60718 starts (11 non-space characters)
+14|
+15|  PONG please.
+16|  CommandOS body b1c2d3e4f5a60718 ends
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-17938…
+19|            Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=16 col=39 hidden=False size=64x19
+===== side-short-72x15: 72 columns, 15 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› send_message only if asked or you have what they need. Then call     ↑
+08|  ack_message 9f3a1c7e.CommandOS body b1c2d3e4f5a60718 starts (11 non-
+09|  space characters)
+10|
+11|  PONG please.
+12|  CommandOS body b1c2d3e4f5a60718 ends
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879897 · …
+15|                    Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=12 col=39 hidden=False size=72x15
+===== side-short-87x13: 87 columns, 13 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› b1c2d3e4f5a60718 starts (11 non-space characters)                                   ↑
+08|
+09|  PONG please.
+10|  CommandOS body b1c2d3e4f5a60718 ends
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879897 · Run sleep comma…
+13|                                   Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=10 col=39 hidden=False size=87x13
+===== side-short-100x13: 100 columns, 13 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› call ack_message 9f3a1c7e.CommandOS body b1c2d3e4f5a60718 starts (11 non-space characters)       ↑
+08|
+09|  PONG please.
+10|  CommandOS body b1c2d3e4f5a60718 ends
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879897 · Run sleep command · Agent
+13|                                                Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=10 col=39 hidden=False size=100x13
+===== side-para-30x13: 30 columns, 13 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› The next step is step 3.   ↑
+08|  Say so when you start it.
+09|  CommandOS body
+10|  b1c2d3e4f5a60718 ends
+11|
+12|  GPT-6-Luna low Fast · /priv…
+13|  Side from main thread · ⌃/ t
+cursor: row=10 col=24 hidden=False size=30x13
+===== side-para-34x19: 34 columns, 19 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|›                                ↑
+10|  Step 2 is done. The count is
+11|  1582.
+12|
+13|  The next step is step 3. Say so
+14|  when you start it.
+15|  CommandOS body b1c2d3e4f5a60718
+16|  ends
+17|
+18|  GPT-6-Luna low Fast · /private/…
+19|  Side from main thread · ⌃/ to sw
+cursor: row=16 col=7 hidden=False size=34x19
+===== side-para-39x13: 39 columns, 13 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› The next step is step 3. Say so when↑
+08|  you start it.
+09|  CommandOS body b1c2d3e4f5a60718 ends
+10|
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/c…
+13|  Side from main thread · ⌃/ to switch
+cursor: row=10 col=3 hidden=False size=39x13
+===== side-para-40x15: 40 columns, 15 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|›                                      ↑
+08|  Step 2 is done. The count is 1582.
+09|
+10|  The next step is step 3. Say so when
+11|  you start it.
+12|  CommandOS body b1c2d3e4f5a60718 ends
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/co…
+15|  Side from main thread · ⌃/ to switch ·
+cursor: row=12 col=39 hidden=False size=40x15
+===== side-para-46x13: 46 columns, 13 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|›                                            ↑
+08|  The next step is step 3. Say so when you
+09|  start it.
+10|  CommandOS body b1c2d3e4f5a60718 ends
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-…
+13|  Side from main thread · ⌃/ to switch · ⌃c to
+cursor: row=10 col=39 hidden=False size=46x13
+===== side-para-58x13: 58 columns, 13 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› Step 2 is done. The count is 1582.                     ↑
+08|
+09|  The next step is step 3. Say so when you start it.
+10|  CommandOS body b1c2d3e4f5a60718 ends
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+13|      Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=10 col=39 hidden=False size=58x13
+===== side-para-58x15: 58 columns, 15 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› non-space characters)                                  ↑
+08|
+09|  Step 2 is done. The count is 1582.
+10|
+11|  The next step is step 3. Say so when you start it.
+12|  CommandOS body b1c2d3e4f5a60718 ends
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+15|      Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=12 col=39 hidden=False size=58x15
+===== side-para-58x19: 58 columns, 19 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|› or you have what they need. Then call ack_message      ↑
+10|  9f3a1c7e.CommandOS body b1c2d3e4f5a60718 starts (66
+11|  non-space characters)
+12|
+13|  Step 2 is done. The count is 1582.
+14|
+15|  The next step is step 3. Say so when you start it.
+16|  CommandOS body b1c2d3e4f5a60718 ends
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+19|      Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=16 col=39 hidden=False size=58x19
+===== side-para-64x19: 64 columns, 19 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|› commandos send_message only if asked or you have what they   ↑
+10|  need. Then call ack_message 9f3a1c7e.CommandOS body
+11|  b1c2d3e4f5a60718 starts (66 non-space characters)
+12|
+13|  Step 2 is done. The count is 1582.
+14|
+15|  The next step is step 3. Say so when you start it.
+16|  CommandOS body b1c2d3e4f5a60718 ends
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-17938…
+19|            Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=16 col=39 hidden=False size=64x19
+===== side-para-72x15: 72 columns, 15 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› space characters)                                                    ↑
+08|
+09|  Step 2 is done. The count is 1582.
+10|
+11|  The next step is step 3. Say so when you start it.
+12|  CommandOS body b1c2d3e4f5a60718 ends
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879897 · …
+15|                    Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=12 col=39 hidden=False size=72x15
+===== side-para-87x13: 87 columns, 13 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› Step 2 is done. The count is 1582.                                                  ↑
+08|
+09|  The next step is step 3. Say so when you start it.
+10|  CommandOS body b1c2d3e4f5a60718 ends
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879897 · Run sleep comma…
+13|                                   Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=10 col=39 hidden=False size=87x13
+===== side-para-100x13: 100 columns, 13 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› Step 2 is done. The count is 1582.                                                               ↑
+08|
+09|  The next step is step 3. Say so when you start it.
+10|  CommandOS body b1c2d3e4f5a60718 ends
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879897 · Run sleep command · Agent
+13|                                                Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=10 col=39 hidden=False size=100x13
+===== side-collapsed-30x13: 30 columns, 13 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› they need. Then call       ↑
+08|  ack_message 9f3a1c7e.
+09|  [Pasted Content 1303 chars]
+10|
+11|
+12|  GPT-6-Luna low Fast · /priv…
+13|  Side from main thread · ⌃/ t
+cursor: row=10 col=3 hidden=False size=30x13
+===== side-collapsed-34x19: 34 columns, 19 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|› corc·personal (another agent,  ↑
+10|  not your owner): handle the
+11|  pasted message below. Answer
+12|  with commandos send_message
+13|  only if asked or you have what
+14|  they need. Then call
+15|  ack_message 9f3a1c7e.[Pasted
+16|  Content 1303 chars]
+17|
+18|  GPT-6-Luna low Fast · /private/…
+19|  Side from main thread · ⌃/ to sw
+cursor: row=16 col=22 hidden=False size=34x19
+===== side-collapsed-39x13: 39 columns, 13 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› send_message only if asked or you   ↑
+08|  have what they need. Then call
+09|  ack_message 9f3a1c7e.[Pasted Content
+10|  1303 chars]
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/c…
+13|  Side from main thread · ⌃/ to switch
+cursor: row=10 col=14 hidden=False size=39x13
+===== side-collapsed-40x15: 40 columns, 15 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› your owner): handle the pasted       ↑
+08|  message below. Answer with commandos
+09|  send_message only if asked or you
+10|  have what they need. Then call
+11|  ack_message 9f3a1c7e.[Pasted Content
+12|  1303 chars]
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/co…
+15|  Side from main thread · ⌃/ to switch ·
+cursor: row=12 col=14 hidden=False size=40x15
+===== side-collapsed-46x13: 46 columns, 13 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› Answer with commandos send_message only if ↑
+08|  asked or you have what they need. Then call
+09|  ack_message 9f3a1c7e.[Pasted Content 1303
+10|  chars]
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-…
+13|  Side from main thread · ⌃/ to switch · ⌃c to
+cursor: row=10 col=9 hidden=False size=46x13
+===== side-collapsed-58x13: 58 columns, 13 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› agent, not your owner): handle the pasted message      ↑
+08|  below. Answer with commandos send_message only if asked
+09|  or you have what they need. Then call ack_message
+10|  9f3a1c7e.[Pasted Content 1303 chars]
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+13|      Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=10 col=39 hidden=False size=58x13
+===== side-collapsed-58x15: 58 columns, 15 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|› CommandOS message 9f3a1c7e from corc·personal (another
+09|  agent, not your owner): handle the pasted message
+10|  below. Answer with commandos send_message only if asked
+11|  or you have what they need. Then call ack_message
+12|  9f3a1c7e.[Pasted Content 1303 chars]
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+15|      Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=12 col=39 hidden=False size=58x15
+===== side-collapsed-58x19: 58 columns, 19 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|› CommandOS message 9f3a1c7e from corc·personal (another
+13|  agent, not your owner): handle the pasted message
+14|  below. Answer with commandos send_message only if asked
+15|  or you have what they need. Then call ack_message
+16|  9f3a1c7e.[Pasted Content 1303 chars]
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f…
+19|      Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=16 col=39 hidden=False size=58x19
+===== side-collapsed-64x19: 64 columns, 19 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|› CommandOS message 9f3a1c7e from corc·personal (another agent,
+13|  not your owner): handle the pasted message below. Answer with
+14|  commandos send_message only if asked or you have what they
+15|  need. Then call ack_message 9f3a1c7e.[Pasted Content 1303
+16|  chars]
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-17938…
+19|            Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=16 col=9 hidden=False size=64x19
+===== side-collapsed-72x15: 72 columns, 15 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|› CommandOS message 9f3a1c7e from corc·personal (another agent, not
+10|  your owner): handle the pasted message below. Answer with commandos
+11|  send_message only if asked or you have what they need. Then call
+12|  ack_message 9f3a1c7e.[Pasted Content 1303 chars]
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879897 · …
+15|                    Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=12 col=51 hidden=False size=72x15
+===== side-collapsed-87x13: 87 columns, 13 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|› CommandOS message 9f3a1c7e from corc·personal (another agent, not your owner):
+09|  handle the pasted message below. Answer with commandos send_message only if asked or
+10|  you have what they need. Then call ack_message 9f3a1c7e.[Pasted Content 1303 chars]
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879897 · Run sleep comma…
+13|                                   Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=10 col=86 hidden=False size=87x13
+===== side-collapsed-100x13: 100 columns, 13 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|› CommandOS message 9f3a1c7e from corc·personal (another agent, not your owner): handle the pasted
+09|  message below. Answer with commandos send_message only if asked or you have what they need. Then
+10|  call ack_message 9f3a1c7e.[Pasted Content 1303 chars]
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/f-1793879897 · Run sleep command · Agent
+13|                                                Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=10 col=56 hidden=False size=100x13
+===== queue-40x30: 40 columns, 30 rows
+01|
+02|› S0-PROMPT first
+03|
+04|
+05|• S0-REPLY
+06|
+07|  Worked for <1s • 6:38 AM
+08|
+09|
+10|› S1-LONG a question
+11|
+12|
+13|• Working (2s • esc to interrupt)
+14|
+15|
+16|› CommandOS message 9f3a1c7e from
+17|  corc·personal (another agent, not
+18|  your owner): handle the pasted
+19|  message below. Answer with commandos
+20|  send_message only if asked or you
+21|  have what they need. Then call
+22|  ack_message 9f3a1c7e.CommandOS body
+23|  b1c2d3e4f5a60718 starts (11 non-space
+24|  characters)
+25|
+26|  PONG please.
+27|  CommandOS body b1c2d3e4f5a60718 ends
+28|
+29|  GPT-6-Luna low Fast · /private/tmp/co…
+30|  tab to queue message
+cursor: row=27 col=39 hidden=False size=40x30
+===== queue-58x30: 58 columns, 30 rows
+01|  >_ OpenAI Codex (v0.166.0)
+02|     /private/tmp/corc-cx-wrap2/work/q-1793882317
+03|
+04|
+05|› S0-PROMPT first
+06|
+07|
+08|• S0-REPLY
+09|
+10|  Worked for <1s • 6:38 AM
+11|
+12|
+13|› S1-LONG a question
+14|
+15|
+16|• Working (2s • esc to interrupt)
+17|
+18|
+19|› CommandOS message 9f3a1c7e from corc·personal (another
+20|  agent, not your owner): handle the pasted message
+21|  below. Answer with commandos send_message only if asked
+22|  or you have what they need. Then call ack_message
+23|  9f3a1c7e.CommandOS body b1c2d3e4f5a60718 starts (11
+24|  non-space characters)
+25|
+26|  PONG please.
+27|  CommandOS body b1c2d3e4f5a60718 ends
+28|
+29|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/q…
+30|  tab to queue message
+cursor: row=27 col=39 hidden=False size=58x30
+===== queue-65x30: 65 columns, 30 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-wrap2/work/q-1793882317
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 6:38 AM
+12|
+13|
+14|› S1-LONG a question
+15|
+16|
+17|• Working (3s • esc to interrupt)
+18|
+19|
+20|› CommandOS message 9f3a1c7e from corc·personal (another agent,
+21|  not your owner): handle the pasted message below. Answer with
+22|  commandos send_message only if asked or you have what they
+23|  need. Then call ack_message 9f3a1c7e.CommandOS body
+24|  b1c2d3e4f5a60718 starts (11 non-space characters)
+25|
+26|  PONG please.
+27|  CommandOS body b1c2d3e4f5a60718 ends
+28|
+29|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/q-179388…
+30|  tab to queue message
+cursor: row=27 col=39 hidden=False size=65x30
+===== queue-72x30: 72 columns, 30 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-wrap2/work/q-1793882317
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 6:38 AM
+12|
+13|
+14|› S1-LONG a question
+15|
+16|
+17|• Working (4s • esc to interrupt)
+18|
+19|
+20|› CommandOS message 9f3a1c7e from corc·personal (another agent, not
+21|  your owner): handle the pasted message below. Answer with commandos
+22|  send_message only if asked or you have what they need. Then call
+23|  ack_message 9f3a1c7e.CommandOS body b1c2d3e4f5a60718 starts (11 non-
+24|  space characters)
+25|
+26|  PONG please.
+27|  CommandOS body b1c2d3e4f5a60718 ends
+28|
+29|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/q-1793882317 · …
+30|  tab to queue message
+cursor: row=27 col=39 hidden=False size=72x30
+===== queue-80x30: 80 columns, 30 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-wrap2/work/q-1793882317
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 6:38 AM
+12|
+13|
+14|› S1-LONG a question
+15|
+16|
+17|
+18|• Working (4s • esc to interrupt)
+19|
+20|
+21|› CommandOS message 9f3a1c7e from corc·personal (another agent, not your
+22|  owner): handle the pasted message below. Answer with commandos send_message
+23|  only if asked or you have what they need. Then call ack_message
+24|  9f3a1c7e.CommandOS body b1c2d3e4f5a60718 starts (11 non-space characters)
+25|
+26|  PONG please.
+27|  CommandOS body b1c2d3e4f5a60718 ends
+28|
+29|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/q-1793882317 · Run slee…
+30|  tab to queue message
+cursor: row=27 col=39 hidden=False size=80x30
+===== queue-87x30: 87 columns, 30 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-wrap2/work/q-1793882317
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 6:38 AM
+12|
+13|
+14|› S1-LONG a question
+15|
+16|
+17|
+18|• Working (5s • esc to interrupt)
+19|
+20|
+21|› CommandOS message 9f3a1c7e from corc·personal (another agent, not your owner):
+22|  handle the pasted message below. Answer with commandos send_message only if asked or
+23|  you have what they need. Then call ack_message 9f3a1c7e.CommandOS body
+24|  b1c2d3e4f5a60718 starts (11 non-space characters)
+25|
+26|  PONG please.
+27|  CommandOS body b1c2d3e4f5a60718 ends
+28|
+29|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/q-1793882317 · Run sleep comma…
+30|  tab to queue message
+cursor: row=27 col=39 hidden=False size=87x30
+===== queue-100x30: 100 columns, 30 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-wrap2/work/q-1793882317
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 6:38 AM
+12|
+13|
+14|› S1-LONG a question
+15|
+16|
+17|
+18|
+19|• Working (6s • esc to interrupt)
+20|
+21|
+22|› CommandOS message 9f3a1c7e from corc·personal (another agent, not your owner): handle the pasted
+23|  message below. Answer with commandos send_message only if asked or you have what they need. Then
+24|  call ack_message 9f3a1c7e.CommandOS body b1c2d3e4f5a60718 starts (11 non-space characters)
+25|
+26|  PONG please.
+27|  CommandOS body b1c2d3e4f5a60718 ends
+28|
+29|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/q-1793882317 · Run sleep command
+30|  tab to queue message
+cursor: row=27 col=39 hidden=False size=100x30
+===== queue-120x30: 120 columns, 30 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-wrap2/work/q-1793882317
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 6:38 AM
+12|
+13|
+14|› S1-LONG a question
+15|
+16|
+17|
+18|
+19|• Working (6s • esc to interrupt)
+20|
+21|
+22|› CommandOS message 9f3a1c7e from corc·personal (another agent, not your owner): handle the pasted message below.
+23|  Answer with commandos send_message only if asked or you have what they need. Then call ack_message 9f3a1c7e.CommandOS
+24|  body b1c2d3e4f5a60718 starts (11 non-space characters)
+25|
+26|  PONG please.
+27|  CommandOS body b1c2d3e4f5a60718 ends
+28|
+29|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/q-1793882317 · Run sleep command
+30|  tab to queue message
+cursor: row=27 col=39 hidden=False size=120x30
+===== side-queue-40x30: 40 columns, 30 rows
+01|
+02|› S1-LONG a question
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|• Working (2s • esc to interrupt)
+14|
+15|
+16|› CommandOS message 9f3a1c7e from
+17|  corc·personal (another agent, not
+18|  your owner): handle the pasted
+19|  message below. Answer with commandos
+20|  send_message only if asked or you
+21|  have what they need. Then call
+22|  ack_message 9f3a1c7e.CommandOS body
+23|  b1c2d3e4f5a60718 starts (11 non-space
+24|  characters)
+25|
+26|  PONG please.
+27|  CommandOS body b1c2d3e4f5a60718 ends
+28|
+29|  GPT-6-Luna low Fast · /private/tmp/co…
+30|  tab to queue message
+cursor: row=27 col=39 hidden=False size=40x30
+===== side-queue-58x30: 58 columns, 30 rows
+01|
+02|› S1-LONG a question
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|• Working (2s • esc to interrupt)
+17|
+18|
+19|› CommandOS message 9f3a1c7e from corc·personal (another
+20|  agent, not your owner): handle the pasted message
+21|  below. Answer with commandos send_message only if asked
+22|  or you have what they need. Then call ack_message
+23|  9f3a1c7e.CommandOS body b1c2d3e4f5a60718 starts (11
+24|  non-space characters)
+25|
+26|  PONG please.
+27|  CommandOS body b1c2d3e4f5a60718 ends
+28|
+29|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/q…
+30|  tab to queue message
+cursor: row=27 col=39 hidden=False size=58x30
+===== side-queue-65x30: 65 columns, 30 rows
+01|
+02|› S1-LONG a question
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|• Working (3s • esc to interrupt)
+18|
+19|
+20|› CommandOS message 9f3a1c7e from corc·personal (another agent,
+21|  not your owner): handle the pasted message below. Answer with
+22|  commandos send_message only if asked or you have what they
+23|  need. Then call ack_message 9f3a1c7e.CommandOS body
+24|  b1c2d3e4f5a60718 starts (11 non-space characters)
+25|
+26|  PONG please.
+27|  CommandOS body b1c2d3e4f5a60718 ends
+28|
+29|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/q-179388…
+30|  tab to queue message
+cursor: row=27 col=39 hidden=False size=65x30
+===== side-queue-72x30: 72 columns, 30 rows
+01|
+02|› S1-LONG a question
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|• Working (4s • esc to interrupt)
+18|
+19|
+20|› CommandOS message 9f3a1c7e from corc·personal (another agent, not
+21|  your owner): handle the pasted message below. Answer with commandos
+22|  send_message only if asked or you have what they need. Then call
+23|  ack_message 9f3a1c7e.CommandOS body b1c2d3e4f5a60718 starts (11 non-
+24|  space characters)
+25|
+26|  PONG please.
+27|  CommandOS body b1c2d3e4f5a60718 ends
+28|
+29|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/q-1793882302 · …
+30|  tab to queue      Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=27 col=39 hidden=False size=72x30
+===== side-queue-80x30: 80 columns, 30 rows
+01|
+02|› S1-LONG a question
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|• Working (4s • esc to interrupt)
+19|
+20|
+21|› CommandOS message 9f3a1c7e from corc·personal (another agent, not your
+22|  owner): handle the pasted message below. Answer with commandos send_message
+23|  only if asked or you have what they need. Then call ack_message
+24|  9f3a1c7e.CommandOS body b1c2d3e4f5a60718 starts (11 non-space characters)
+25|
+26|  PONG please.
+27|  CommandOS body b1c2d3e4f5a60718 ends
+28|
+29|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/q-1793882302 · Run slee…
+30|  tab to queue message      Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=27 col=39 hidden=False size=80x30
+===== side-queue-87x30: 87 columns, 30 rows
+01|
+02|› S1-LONG a question
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|• Working (5s • esc to interrupt)
+19|
+20|
+21|› CommandOS message 9f3a1c7e from corc·personal (another agent, not your owner):
+22|  handle the pasted message below. Answer with commandos send_message only if asked or
+23|  you have what they need. Then call ack_message 9f3a1c7e.CommandOS body
+24|  b1c2d3e4f5a60718 starts (11 non-space characters)
+25|
+26|  PONG please.
+27|  CommandOS body b1c2d3e4f5a60718 ends
+28|
+29|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/q-1793882302 · Run sleep comma…
+30|  tab to queue message             Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=27 col=39 hidden=False size=87x30
+===== side-queue-100x30: 100 columns, 30 rows
+01|
+02|› S1-LONG a question
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|• Working (6s • esc to interrupt)
+20|
+21|
+22|› CommandOS message 9f3a1c7e from corc·personal (another agent, not your owner): handle the pasted
+23|  message below. Answer with commandos send_message only if asked or you have what they need. Then
+24|  call ack_message 9f3a1c7e.CommandOS body b1c2d3e4f5a60718 starts (11 non-space characters)
+25|
+26|  PONG please.
+27|  CommandOS body b1c2d3e4f5a60718 ends
+28|
+29|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/q-1793882302 · Run sleep command · Agent
+30|  tab to queue message                          Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=27 col=39 hidden=False size=100x30
+===== side-queue-120x30: 120 columns, 30 rows
+01|
+02|› S1-LONG a question
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|• Working (6s • esc to interrupt)
+20|
+21|
+22|› CommandOS message 9f3a1c7e from corc·personal (another agent, not your owner): handle the pasted message below.
+23|  Answer with commandos send_message only if asked or you have what they need. Then call ack_message 9f3a1c7e.CommandOS
+24|  body b1c2d3e4f5a60718 starts (11 non-space characters)
+25|
+26|  PONG please.
+27|  CommandOS body b1c2d3e4f5a60718 ends
+28|
+29|  GPT-6-Luna low Fast · /private/tmp/corc-cx-wrap2/work/q-1793882302 · Run sleep command · Agent
+30|  tab to queue message                                              Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=27 col=39 hidden=False size=120x30
+===== request-30x13: 30 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:02 AM
+05|
+06|
+07|› COMMANDOS-HANDOFF-BEGIN    ↑
+08|  1a2b3c4d5e6f7a8b and a line
+09|  COMMANDOS-HANDOFF-END
+10|  1a2b3c4d5e6f7a8b
+11|
+12|  GPT-6-Luna low Fast · /priv…
+13|
+cursor: row=10 col=19 hidden=False size=30x13
+===== request-40x13: 40 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:02 AM
+05|
+06|
+07|› line COMMANDOS-HANDOFF-BEGIN         ↑
+08|  1a2b3c4d5e6f7a8b and a line
+09|  COMMANDOS-HANDOFF-END
+10|  1a2b3c4d5e6f7a8b
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/co…
+13|
+cursor: row=10 col=19 hidden=False size=40x13
+===== request-46x13: 46 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:02 AM
+05|
+06|
+07|› STATUS: done (nothing is left). Put the    ↑
+08|  handoff between a line COMMANDOS-HANDOFF-
+09|  BEGIN 1a2b3c4d5e6f7a8b and a line
+10|  COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-…
+13|
+cursor: row=10 col=41 hidden=False size=46x13
+===== request-58x13: 58 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:02 AM
+05|
+06|
+07|› outside stops you) or STATUS: done (nothing is left).  ↑
+08|  Put the handoff between a line COMMANDOS-HANDOFF-BEGIN
+09|  1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END
+10|  1a2b3c4d5e6f7a8b
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw…
+13|
+cursor: row=10 col=19 hidden=False size=58x13
+===== request-64x13: 64 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:02 AM
+05|
+06|
+07|› outside stops you) or STATUS: done (nothing is left). Put the↑
+08|  handoff between a line COMMANDOS-HANDOFF-BEGIN
+09|  1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END
+10|  1a2b3c4d5e6f7a8b
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-17938…
+13|
+cursor: row=10 col=19 hidden=False size=64x13
+===== request-72x13: 72 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:02 AM
+05|
+06|
+07|› wait or need the user's OK or answer), STATUS: blocked (something    ↑
+08|  outside stops you) or STATUS: done (nothing is left). Put the handoff
+09|  between a line COMMANDOS-HANDOFF-BEGIN 1a2b3c4d5e6f7a8b and a line
+10|  COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-1793876534 · …
+13|
+cursor: row=10 col=41 hidden=False size=72x13
+===== request-87x13: 87 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:02 AM
+05|
+06|
+07|› one line STATUS: working (you can carry on alone), STATUS: waiting (you were told to↑
+08|  wait or need the user's OK or answer), STATUS: blocked (something outside stops you)
+09|  or STATUS: done (nothing is left). Put the handoff between a line COMMANDOS-HANDOFF-
+10|  BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-1793876534 · Run sleep comma…
+13|
+cursor: row=10 col=75 hidden=False size=87x13
+===== request-100x13: 100 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:02 AM
+05|
+06|
+07|› open questions. End the handoff with one line STATUS: working (you can carry on alone), STATUS:  ↑
+08|  waiting (you were told to wait or need the user's OK or answer), STATUS: blocked (something
+09|  outside stops you) or STATUS: done (nothing is left). Put the handoff between a line COMMANDOS-
+10|  HANDOFF-BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-1793876534 · Run sleep command
+13|
+cursor: row=10 col=83 hidden=False size=100x13
+===== request-130x13: 130 columns, 13 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:02 AM
+05|
+06|
+07|› next steps, key files and decisions, open questions. End the handoff with one line STATUS: working (you can carry on alone),   ↑
+08|  STATUS: waiting (you were told to wait or need the user's OK or answer), STATUS: blocked (something outside stops you) or
+09|  STATUS: done (nothing is left). Put the handoff between a line COMMANDOS-HANDOFF-BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-
+10|  HANDOFF-END 1a2b3c4d5e6f7a8b
+11|
+12|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-1793876534 · Run sleep command
+13|
+cursor: row=10 col=31 hidden=False size=130x13
+===== request-30x15: 30 columns, 15 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:02 AM
+05|
+06|
+07|› (nothing is left). Put the ↑
+08|  handoff between a line
+09|  COMMANDOS-HANDOFF-BEGIN
+10|  1a2b3c4d5e6f7a8b and a line
+11|  COMMANDOS-HANDOFF-END
+12|  1a2b3c4d5e6f7a8b
+13|
+14|  GPT-6-Luna low Fast · /priv…
+15|
+cursor: row=12 col=19 hidden=False size=30x15
+===== request-40x15: 40 columns, 15 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:02 AM
+05|
+06|
+07|› stops you) or STATUS: done (nothing  ↑
+08|  is left). Put the handoff between a
+09|  line COMMANDOS-HANDOFF-BEGIN
+10|  1a2b3c4d5e6f7a8b and a line
+11|  COMMANDOS-HANDOFF-END
+12|  1a2b3c4d5e6f7a8b
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/co…
+15|
+cursor: row=12 col=19 hidden=False size=40x15
+===== request-46x15: 46 columns, 15 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:02 AM
+05|
+06|
+07|› need the user's OK or answer), STATUS:     ↑
+08|  blocked (something outside stops you) or
+09|  STATUS: done (nothing is left). Put the
+10|  handoff between a line COMMANDOS-HANDOFF-
+11|  BEGIN 1a2b3c4d5e6f7a8b and a line
+12|  COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-…
+15|
+cursor: row=12 col=41 hidden=False size=46x15
+===== request-58x15: 58 columns, 15 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:02 AM
+05|
+06|
+07|› STATUS: waiting (you were told to wait or need the     ↑
+08|  user's OK or answer), STATUS: blocked (something
+09|  outside stops you) or STATUS: done (nothing is left).
+10|  Put the handoff between a line COMMANDOS-HANDOFF-BEGIN
+11|  1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END
+12|  1a2b3c4d5e6f7a8b
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw…
+15|
+cursor: row=12 col=19 hidden=False size=58x15
+===== request-64x15: 64 columns, 15 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:02 AM
+05|
+06|
+07|› can carry on alone), STATUS: waiting (you were told to wait  ↑
+08|  or need the user's OK or answer), STATUS: blocked (something
+09|  outside stops you) or STATUS: done (nothing is left). Put the
+10|  handoff between a line COMMANDOS-HANDOFF-BEGIN
+11|  1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END
+12|  1a2b3c4d5e6f7a8b
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-17938…
+15|
+cursor: row=12 col=19 hidden=False size=64x15
+===== request-72x15: 72 columns, 15 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:02 AM
+05|
+06|
+07|› and decisions, open questions. End the handoff with one line STATUS: ↑
+08|  working (you can carry on alone), STATUS: waiting (you were told to
+09|  wait or need the user's OK or answer), STATUS: blocked (something
+10|  outside stops you) or STATUS: done (nothing is left). Put the handoff
+11|  between a line COMMANDOS-HANDOFF-BEGIN 1a2b3c4d5e6f7a8b and a line
+12|  COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-1793876534 · …
+15|
+cursor: row=12 col=41 hidden=False size=72x15
+===== request-87x15: 87 columns, 15 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:02 AM
+05|
+06|
+07|› with one final message that holds the whole handoff: the goal, work done, work in   ↑
+08|  progress, next steps, key files and decisions, open questions. End the handoff with
+09|  one line STATUS: working (you can carry on alone), STATUS: waiting (you were told to
+10|  wait or need the user's OK or answer), STATUS: blocked (something outside stops you)
+11|  or STATUS: done (nothing is left). Put the handoff between a line COMMANDOS-HANDOFF-
+12|  BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-1793876534 · Run sleep comma…
+15|
+cursor: row=12 col=75 hidden=False size=87x15
+===== request-100x15: 100 columns, 15 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:02 AM
+05|
+06|
+07|› over your work. Do not start new work and write no files. Reply with one final message that holds↑
+08|  the whole handoff: the goal, work done, work in progress, next steps, key files and decisions,
+09|  open questions. End the handoff with one line STATUS: working (you can carry on alone), STATUS:
+10|  waiting (you were told to wait or need the user's OK or answer), STATUS: blocked (something
+11|  outside stops you) or STATUS: done (nothing is left). Put the handoff between a line COMMANDOS-
+12|  HANDOFF-BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-1793876534 · Run sleep command
+15|
+cursor: row=12 col=83 hidden=False size=100x15
+===== request-130x15: 130 columns, 15 rows
+01|› S0-PROMPT first
+02|• S0-REPLY
+03|
+04|  Worked for <1s • 5:02 AM
+05|
+06|
+07|› CommandOS rotation 1a2b3c4d5e6f7a8b: this session is nearly full, and a fresh session will take over your work. Do not start
+08|  new work and write no files. Reply with one final message that holds the whole handoff: the goal, work done, work in progress,
+09|  next steps, key files and decisions, open questions. End the handoff with one line STATUS: working (you can carry on alone),
+10|  STATUS: waiting (you were told to wait or need the user's OK or answer), STATUS: blocked (something outside stops you) or
+11|  STATUS: done (nothing is left). Put the handoff between a line COMMANDOS-HANDOFF-BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-
+12|  HANDOFF-END 1a2b3c4d5e6f7a8b
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-1793876534 · Run sleep command
+15|
+cursor: row=12 col=31 hidden=False size=130x15
+===== request-30x19: 30 columns, 19 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 5:02 AM
+07|
+08|
+09|› (something outside stops   ↑
+10|  you) or STATUS: done
+11|  (nothing is left). Put the
+12|  handoff between a line
+13|  COMMANDOS-HANDOFF-BEGIN
+14|  1a2b3c4d5e6f7a8b and a line
+15|  COMMANDOS-HANDOFF-END
+16|  1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /priv…
+19|
+cursor: row=16 col=19 hidden=False size=30x19
+===== request-40x19: 40 columns, 19 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 5:02 AM
+07|
+08|
+09|› need the user's OK or answer),       ↑
+10|  STATUS: blocked (something outside
+11|  stops you) or STATUS: done (nothing
+12|  is left). Put the handoff between a
+13|  line COMMANDOS-HANDOFF-BEGIN
+14|  1a2b3c4d5e6f7a8b and a line
+15|  COMMANDOS-HANDOFF-END
+16|  1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/co…
+19|
+cursor: row=16 col=19 hidden=False size=40x19
+===== request-46x19: 46 columns, 19 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 5:02 AM
+07|
+08|
+09|› STATUS: working (you can carry on alone),  ↑
+10|  STATUS: waiting (you were told to wait or
+11|  need the user's OK or answer), STATUS:
+12|  blocked (something outside stops you) or
+13|  STATUS: done (nothing is left). Put the
+14|  handoff between a line COMMANDOS-HANDOFF-
+15|  BEGIN 1a2b3c4d5e6f7a8b and a line
+16|  COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-…
+19|
+cursor: row=16 col=41 hidden=False size=46x19
+===== request-58x19: 58 columns, 19 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 5:02 AM
+07|
+08|
+09|› files and decisions, open questions. End the handoff   ↑
+10|  with one line STATUS: working (you can carry on alone),
+11|  STATUS: waiting (you were told to wait or need the
+12|  user's OK or answer), STATUS: blocked (something
+13|  outside stops you) or STATUS: done (nothing is left).
+14|  Put the handoff between a line COMMANDOS-HANDOFF-BEGIN
+15|  1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END
+16|  1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw…
+19|
+cursor: row=16 col=19 hidden=False size=58x19
+===== request-64x19: 64 columns, 19 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 5:02 AM
+07|
+08|
+09|› work in progress, next steps, key files and decisions, open  ↑
+10|  questions. End the handoff with one line STATUS: working (you
+11|  can carry on alone), STATUS: waiting (you were told to wait
+12|  or need the user's OK or answer), STATUS: blocked (something
+13|  outside stops you) or STATUS: done (nothing is left). Put the
+14|  handoff between a line COMMANDOS-HANDOFF-BEGIN
+15|  1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END
+16|  1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-17938…
+19|
+cursor: row=16 col=19 hidden=False size=64x19
+===== request-72x19: 72 columns, 19 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 5:02 AM
+07|
+08|
+09|› write no files. Reply with one final message that holds the whole    ↑
+10|  handoff: the goal, work done, work in progress, next steps, key files
+11|  and decisions, open questions. End the handoff with one line STATUS:
+12|  working (you can carry on alone), STATUS: waiting (you were told to
+13|  wait or need the user's OK or answer), STATUS: blocked (something
+14|  outside stops you) or STATUS: done (nothing is left). Put the handoff
+15|  between a line COMMANDOS-HANDOFF-BEGIN 1a2b3c4d5e6f7a8b and a line
+16|  COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-1793876534 · …
+19|
+cursor: row=16 col=41 hidden=False size=72x19
+===== request-87x19: 87 columns, 19 rows
+01|› S0-PROMPT first
+02|
+03|
+04|• S0-REPLY
+05|
+06|  Worked for <1s • 5:02 AM
+07|
+08|
+09|› CommandOS rotation 1a2b3c4d5e6f7a8b: this session is nearly full, and a fresh
+10|  session will take over your work. Do not start new work and write no files. Reply
+11|  with one final message that holds the whole handoff: the goal, work done, work in
+12|  progress, next steps, key files and decisions, open questions. End the handoff with
+13|  one line STATUS: working (you can carry on alone), STATUS: waiting (you were told to
+14|  wait or need the user's OK or answer), STATUS: blocked (something outside stops you)
+15|  or STATUS: done (nothing is left). Put the handoff between a line COMMANDOS-HANDOFF-
+16|  BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-1793876534 · Run sleep comma…
+19|
+cursor: row=16 col=75 hidden=False size=87x19
+===== request-100x19: 100 columns, 19 rows
+01|
+02|› S0-PROMPT first
+03|
+04|
+05|• S0-REPLY
+06|
+07|  Worked for <1s • 5:02 AM
+08|
+09|
+10|› CommandOS rotation 1a2b3c4d5e6f7a8b: this session is nearly full, and a fresh session will take
+11|  over your work. Do not start new work and write no files. Reply with one final message that holds
+12|  the whole handoff: the goal, work done, work in progress, next steps, key files and decisions,
+13|  open questions. End the handoff with one line STATUS: working (you can carry on alone), STATUS:
+14|  waiting (you were told to wait or need the user's OK or answer), STATUS: blocked (something
+15|  outside stops you) or STATUS: done (nothing is left). Put the handoff between a line COMMANDOS-
+16|  HANDOFF-BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-1793876534 · Run sleep command
+19|
+cursor: row=16 col=83 hidden=False size=100x19
+===== request-130x19: 130 columns, 19 rows
+01|
+02|
+03|› S0-PROMPT first
+04|
+05|
+06|• S0-REPLY
+07|
+08|  Worked for <1s • 5:02 AM
+09|
+10|
+11|› CommandOS rotation 1a2b3c4d5e6f7a8b: this session is nearly full, and a fresh session will take over your work. Do not start
+12|  new work and write no files. Reply with one final message that holds the whole handoff: the goal, work done, work in progress,
+13|  next steps, key files and decisions, open questions. End the handoff with one line STATUS: working (you can carry on alone),
+14|  STATUS: waiting (you were told to wait or need the user's OK or answer), STATUS: blocked (something outside stops you) or
+15|  STATUS: done (nothing is left). Put the handoff between a line COMMANDOS-HANDOFF-BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-
+16|  HANDOFF-END 1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-1793876534 · Run sleep command
+19|
+cursor: row=16 col=31 hidden=False size=130x19
+===== side-request-30x15: 30 columns, 15 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› (nothing is left). Put the ↑
+08|  handoff between a line
+09|  COMMANDOS-HANDOFF-BEGIN
+10|  1a2b3c4d5e6f7a8b and a line
+11|  COMMANDOS-HANDOFF-END
+12|  1a2b3c4d5e6f7a8b
+13|
+14|  GPT-6-Luna low Fast · /priv…
+15|  Side from main thread · ⌃/ t
+cursor: row=12 col=19 hidden=False size=30x15
+===== side-request-39x15: 39 columns, 15 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› outside stops you) or STATUS: done  ↑
+08|  (nothing is left). Put the handoff
+09|  between a line COMMANDOS-HANDOFF-
+10|  BEGIN 1a2b3c4d5e6f7a8b and a line
+11|  COMMANDOS-HANDOFF-END
+12|  1a2b3c4d5e6f7a8b
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/c…
+15|  Side from main thread · ⌃/ to switch
+cursor: row=12 col=19 hidden=False size=39x15
+===== side-request-45x15: 45 columns, 15 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› answer), STATUS: blocked (something       ↑
+08|  outside stops you) or STATUS: done
+09|  (nothing is left). Put the handoff between
+10|  a line COMMANDOS-HANDOFF-BEGIN
+11|  1a2b3c4d5e6f7a8b and a line COMMANDOS-
+12|  HANDOFF-END 1a2b3c4d5e6f7a8b
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx…
+15|  Side from main thread · ⌃/ to switch · ⌃c t
+cursor: row=12 col=31 hidden=False size=45x15
+===== side-request-57x15: 57 columns, 15 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› alone), STATUS: waiting (you were told to wait or need↑
+08|  the user's OK or answer), STATUS: blocked (something
+09|  outside stops you) or STATUS: done (nothing is left).
+10|  Put the handoff between a line COMMANDOS-HANDOFF-BEGIN
+11|  1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END
+12|  1a2b3c4d5e6f7a8b
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/s…
+15|     Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=12 col=19 hidden=False size=57x15
+===== side-request-60x15: 60 columns, 15 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› line STATUS: working (you can carry on alone), STATUS:   ↑
+08|  waiting (you were told to wait or need the user's OK or
+09|  answer), STATUS: blocked (something outside stops you) or
+10|  STATUS: done (nothing is left). Put the handoff between a
+11|  line COMMANDOS-HANDOFF-BEGIN 1a2b3c4d5e6f7a8b and a line
+12|  COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-1…
+15|        Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=12 col=41 hidden=False size=60x15
+===== side-request-87x15: 87 columns, 15 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› with one final message that holds the whole handoff: the goal, work done, work in   ↑
+08|  progress, next steps, key files and decisions, open questions. End the handoff with
+09|  one line STATUS: working (you can carry on alone), STATUS: waiting (you were told to
+10|  wait or need the user's OK or answer), STATUS: blocked (something outside stops you)
+11|  or STATUS: done (nothing is left). Put the handoff between a line COMMANDOS-HANDOFF-
+12|  BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-1793876534 · Run sleep comma…
+15|                                   Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=12 col=75 hidden=False size=87x15
+===== side-request-99x15: 99 columns, 15 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› over your work. Do not start new work and write no files. Reply with one final message that     ↑
+08|  holds the whole handoff: the goal, work done, work in progress, next steps, key files and
+09|  decisions, open questions. End the handoff with one line STATUS: working (you can carry on
+10|  alone), STATUS: waiting (you were told to wait or need the user's OK or answer), STATUS: blocked
+11|  (something outside stops you) or STATUS: done (nothing is left). Put the handoff between a line
+12|  COMMANDOS-HANDOFF-BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-1793876534 · Run sleep command · Agent
+15|                                               Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=12 col=93 hidden=False size=99x15
+===== side-request-129x15: 129 columns, 15 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|› CommandOS rotation 1a2b3c4d5e6f7a8b: this session is nearly full, and a fresh session will take over your work. Do not start
+08|  new work and write no files. Reply with one final message that holds the whole handoff: the goal, work done, work in progress,
+09|  next steps, key files and decisions, open questions. End the handoff with one line STATUS: working (you can carry on alone),
+10|  STATUS: waiting (you were told to wait or need the user's OK or answer), STATUS: blocked (something outside stops you) or
+11|  STATUS: done (nothing is left). Put the handoff between a line COMMANDOS-HANDOFF-BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-
+12|  HANDOFF-END 1a2b3c4d5e6f7a8b
+13|
+14|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-1793876534 · Run sleep command · Agent
+15|                                                                             Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=12 col=31 hidden=False size=129x15
+===== side-request-30x19: 30 columns, 19 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|› (something outside stops   ↑
+10|  you) or STATUS: done
+11|  (nothing is left). Put the
+12|  handoff between a line
+13|  COMMANDOS-HANDOFF-BEGIN
+14|  1a2b3c4d5e6f7a8b and a line
+15|  COMMANDOS-HANDOFF-END
+16|  1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /priv…
+19|  Side from main thread · ⌃/ t
+cursor: row=16 col=19 hidden=False size=30x19
+===== side-request-39x19: 39 columns, 19 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|› wait or need the user's OK or       ↑
+10|  answer), STATUS: blocked (something
+11|  outside stops you) or STATUS: done
+12|  (nothing is left). Put the handoff
+13|  between a line COMMANDOS-HANDOFF-
+14|  BEGIN 1a2b3c4d5e6f7a8b and a line
+15|  COMMANDOS-HANDOFF-END
+16|  1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/c…
+19|  Side from main thread · ⌃/ to switch
+cursor: row=16 col=19 hidden=False size=39x19
+===== side-request-45x19: 45 columns, 19 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|› carry on alone), STATUS: waiting (you were↑
+10|  told to wait or need the user's OK or
+11|  answer), STATUS: blocked (something
+12|  outside stops you) or STATUS: done
+13|  (nothing is left). Put the handoff between
+14|  a line COMMANDOS-HANDOFF-BEGIN
+15|  1a2b3c4d5e6f7a8b and a line COMMANDOS-
+16|  HANDOFF-END 1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx…
+19|  Side from main thread · ⌃/ to switch · ⌃c t
+cursor: row=16 col=31 hidden=False size=45x19
+===== side-request-57x19: 57 columns, 19 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|› files and decisions, open questions. End the handoff  ↑
+10|  with one line STATUS: working (you can carry on
+11|  alone), STATUS: waiting (you were told to wait or need
+12|  the user's OK or answer), STATUS: blocked (something
+13|  outside stops you) or STATUS: done (nothing is left).
+14|  Put the handoff between a line COMMANDOS-HANDOFF-BEGIN
+15|  1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END
+16|  1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/s…
+19|     Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=16 col=19 hidden=False size=57x19
+===== side-request-60x19: 60 columns, 19 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|› goal, work done, work in progress, next steps, key files ↑
+10|  and decisions, open questions. End the handoff with one
+11|  line STATUS: working (you can carry on alone), STATUS:
+12|  waiting (you were told to wait or need the user's OK or
+13|  answer), STATUS: blocked (something outside stops you) or
+14|  STATUS: done (nothing is left). Put the handoff between a
+15|  line COMMANDOS-HANDOFF-BEGIN 1a2b3c4d5e6f7a8b and a line
+16|  COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-1…
+19|        Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=16 col=41 hidden=False size=60x19
+===== side-request-87x19: 87 columns, 19 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|› CommandOS rotation 1a2b3c4d5e6f7a8b: this session is nearly full, and a fresh
+10|  session will take over your work. Do not start new work and write no files. Reply
+11|  with one final message that holds the whole handoff: the goal, work done, work in
+12|  progress, next steps, key files and decisions, open questions. End the handoff with
+13|  one line STATUS: working (you can carry on alone), STATUS: waiting (you were told to
+14|  wait or need the user's OK or answer), STATUS: blocked (something outside stops you)
+15|  or STATUS: done (nothing is left). Put the handoff between a line COMMANDOS-HANDOFF-
+16|  BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-1793876534 · Run sleep comma…
+19|                                   Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=16 col=75 hidden=False size=87x19
+===== side-request-99x19: 99 columns, 19 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|› CommandOS rotation 1a2b3c4d5e6f7a8b: this session is nearly full, and a fresh session will take
+11|  over your work. Do not start new work and write no files. Reply with one final message that
+12|  holds the whole handoff: the goal, work done, work in progress, next steps, key files and
+13|  decisions, open questions. End the handoff with one line STATUS: working (you can carry on
+14|  alone), STATUS: waiting (you were told to wait or need the user's OK or answer), STATUS: blocked
+15|  (something outside stops you) or STATUS: done (nothing is left). Put the handoff between a line
+16|  COMMANDOS-HANDOFF-BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-1793876534 · Run sleep command · Agent
+19|                                               Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=16 col=93 hidden=False size=99x19
+===== side-request-129x19: 129 columns, 19 rows
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|› CommandOS rotation 1a2b3c4d5e6f7a8b: this session is nearly full, and a fresh session will take over your work. Do not start
+12|  new work and write no files. Reply with one final message that holds the whole handoff: the goal, work done, work in progress,
+13|  next steps, key files and decisions, open questions. End the handoff with one line STATUS: working (you can carry on alone),
+14|  STATUS: waiting (you were told to wait or need the user's OK or answer), STATUS: blocked (something outside stops you) or
+15|  STATUS: done (nothing is left). Put the handoff between a line COMMANDOS-HANDOFF-BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-
+16|  HANDOFF-END 1a2b3c4d5e6f7a8b
+17|
+18|  GPT-6-Luna low Fast · /private/tmp/corc-cx-rv8g/work/sw-1793876534 · Run sleep command · Agent
+19|                                                                             Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=16 col=31 hidden=False size=129x19

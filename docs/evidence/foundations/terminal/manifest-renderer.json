@@ -1,0 +1,57 @@
+{
+  "artifactHashes" : {
+    "terminal-renderer-swiftterm-records" : "2ccdac658a4bfbba7dab4d35ed4d40bcd38fae3304f3b4987e688863a5715429"
+  },
+  "result" : {
+    "assertions" : [
+      {
+        "evidenceSHA256" : "e139ac8eeb1d9695d9bd839c2ca4030cf018f3cca82b4a147625716b83a8d85a",
+        "name" : "swiftterm-renders-recorded-frame-stream",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "460a472d2d4b7a484d19e39343355483fc0a4b542b73652b7fb54911cd749e09",
+        "name" : "swiftterm-routes-keyboard-input",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "1734be6f6aaf37f83269130fb9e1529522a128ad4f196af21e2e2659e843acfd",
+        "name" : "swiftterm-accepts-focus",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "86c53d4f8d005293e432bf2770eaf165b3363bcb0e07c3eb4785cd3502e6a8fa",
+        "name" : "swiftterm-selection-and-copy",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "55418ecea0fc0ba16a8d2f1b2914208473f7ca6b068fcb47bd43d7e250fd4c05",
+        "name" : "swiftterm-scalable-font",
+        "passed" : true
+      }
+    ],
+    "constraints" : [
+      "macos-voiceover-text-gap: SwiftTerm 1.18.0's macOS TerminalView exposes no NSAccessibility text semantics (no-op AccessibilityService, no overrides), so VoiceOver reads no terminal grid text; the iOS view sets isAccessibilityElement=true by contrast",
+      "metal-toolchain-build-prerequisite: building SwiftTerm 1.18.0 requires the Metal Toolchain (bundled Shaders.metal); it was installed via xcodebuild -downloadComponent MetalToolchain (no sudo), a fence amendment pending Chase ratification"
+    ],
+    "finishedAt" : "2026-08-21T09:01:52Z",
+    "negativeControl" : {
+      "evidenceSHA256" : "976202055cc39ae88a53f20031cca31b2f9bf056055629e48e1508501edd6647",
+      "name" : "negative-control-inaccessible-element-fails-a11y-check",
+      "passed" : true
+    },
+    "proofID" : "terminal-renderer-swiftterm",
+    "requirementIDs" : [
+      "terminal-renderer-evaluation"
+    ],
+    "revision" : "1",
+    "sourceRevision" : "9c27fcfd2742de68b7fda9fbde9373f051de4099",
+    "startedAt" : "2026-08-21T09:01:52Z",
+    "toolVersions" : {
+      "macos" : "26.5.1",
+      "swift" : "Apple Swift version 6.3.3 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)",
+      "xcodebuild" : "Xcode 26.6"
+    },
+    "verdict" : "accepted-with-constraint"
+  }
+}

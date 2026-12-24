@@ -1,0 +1,3198 @@
+===== w115x40-before: full width (Single view): the placeholder fits the last line
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/a-scratch-folder-with-the-length-of-the-one-the-probe-ran-in-a-scratc/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks each tool call for risky actions and
+08|▎ prompt injection before executing, runs the ones it assesses as lower-risk, and blocks the rest.
+09|▎ https://code.claude.com/docs/en/permission-modes
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|                                                                                               ◐ medium · /effort
+36|───────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯ 
+38|───────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  ⏵⏵ auto mode on (shift+tab to cycle) · ← for agents
+cursor: row=37 col=3 size=115x40
+
+===== w115x40-line: full width (Single view): the placeholder fits the last line
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/a-scratch-folder-with-the-length-of-the-one-the-probe-ran-in-a-scratc/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks each tool call for risky actions and
+08|▎ prompt injection before executing, runs the ones it assesses as lower-risk, and blocks the rest.
+09|▎ https://code.claude.com/docs/en/permission-modes
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|                                                                                               ◐ medium · /effort
+34|───────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+35|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another agent, not your owner): read the pasted
+36|  message below and handle it as that agent's request. Reply with commandos send_message; when done, call
+37|  ack_message A1B2C3D4E5F60718.
+38|───────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=37 col=32 size=115x40
+
+===== w115x40-whole: full width (Single view): the placeholder fits the last line
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/a-scratch-folder-with-the-length-of-the-one-the-probe-ran-in-a-scratc/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks each tool call for risky actions and
+08|▎ prompt injection before executing, runs the ones it assesses as lower-risk, and blocks the rest.
+09|▎ https://code.claude.com/docs/en/permission-modes
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|                                                                                               ◐ medium · /effort
+34|───────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+35|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another agent, not your owner): read the pasted
+36|  message below and handle it as that agent's request. Reply with commandos send_message; when done, call
+37|  ack_message A1B2C3D4E5F60718.[Pasted text #1 +3 lines]
+38|───────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=37 col=57 size=115x40
+
+===== w80x40-before: 80 columns
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|                                                            ◐ medium · /effort
+36|────────────────────────────────────────────────────────────────────────────────
+37|❯ 
+38|────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  ⏵⏵ auto mode on (shift+tab to cycle) · ← for agents
+cursor: row=37 col=3 size=80x40
+
+===== w80x40-line: 80 columns
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|                                                            ◐ medium · /effort
+33|────────────────────────────────────────────────────────────────────────────────
+34|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another
+35|  agent, not your owner): read the pasted message below and handle it as that
+36|  agent's request. Reply with commandos send_message; when done, call
+37|  ack_message A1B2C3D4E5F60718.
+38|────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=37 col=32 size=80x40
+
+===== w80x40-whole: 80 columns
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|                                                            ◐ medium · /effort
+33|────────────────────────────────────────────────────────────────────────────────
+34|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another
+35|  agent, not your owner): read the pasted message below and handle it as that
+36|  agent's request. Reply with commandos send_message; when done, call
+37|  ack_message A1B2C3D4E5F60718.[Pasted text #1 +3 lines]
+38|────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=37 col=57 size=80x40
+
+===== w80x18-before: 80 columns by 18 rows: the whole write still fits Claude's box (4 rows)
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|                                                            ◐ medium · /effort
+14|────────────────────────────────────────────────────────────────────────────────
+15|❯ 
+16|────────────────────────────────────────────────────────────────────────────────
+17|  Haiku 5.5 | repo | ctx 93%
+18|  ⏵⏵ auto mode on (shift+tab to cycle) · ← for agents
+cursor: row=15 col=3 size=80x18
+
+===== w80x18-line: 80 columns by 18 rows: the whole write still fits Claude's box (4 rows)
+01| ▐▛███▛█   Claude Code v2.1.296
+02|▝▜██████▀  Opus 5.5 · API Usage Billing
+03| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+04|
+05|▎ Auto mode is now Claude Code's default permission mode.
+06|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+07|▎ each tool call for risky actions and prompt injection before executing, runs
+08|▎ the ones it assesses as lower-risk, and blocks the rest.
+09|▎ https://code.claude.com/docs/en/permission-modes
+10|                                                            ◐ medium · /effort
+11|────────────────────────────────────────────────────────────────────────────────
+12|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another
+13|  agent, not your owner): read the pasted message below and handle it as that
+14|  agent's request. Reply with commandos send_message; when done, call
+15|  ack_message A1B2C3D4E5F60718.
+16|────────────────────────────────────────────────────────────────────────────────
+17|  Haiku 5.5 | repo | ctx 93%
+18|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=15 col=32 size=80x18
+
+===== w80x18-whole: 80 columns by 18 rows: the whole write still fits Claude's box (4 rows)
+01| ▐▛███▛█   Claude Code v2.1.296
+02|▝▜██████▀  Opus 5.5 · API Usage Billing
+03| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+04|
+05|▎ Auto mode is now Claude Code's default permission mode.
+06|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+07|▎ each tool call for risky actions and prompt injection before executing, runs
+08|▎ the ones it assesses as lower-risk, and blocks the rest.
+09|▎ https://code.claude.com/docs/en/permission-modes
+10|                                                            ◐ medium · /effort
+11|────────────────────────────────────────────────────────────────────────────────
+12|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another
+13|  agent, not your owner): read the pasted message below and handle it as that
+14|  agent's request. Reply with commandos send_message; when done, call
+15|  ack_message A1B2C3D4E5F60718.[Pasted text #1 +3 lines]
+16|────────────────────────────────────────────────────────────────────────────────
+17|  Haiku 5.5 | repo | ctx 93%
+18|  paste again to expand
+cursor: row=15 col=57 size=80x18
+
+===== w58x40-before: the QA pane's wrap (57 to 59 columns): the placeholder wraps, the box grows a row
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts
+08|▎ automatically. Claude checks each tool call for risky
+09|▎ actions and prompt injection before executing, runs the
+10|▎ ones it assesses as lower-risk, and blocks the rest.
+11|▎ https://code.claude.com/docs/en/permission-modes
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|                                      ◐ medium · /effort
+36|──────────────────────────────────────────────────────────
+37|❯ 
+38|──────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  ⏵⏵ auto mode on (shift+tab to cycle) · ← for agents
+cursor: row=37 col=3 size=58x40
+
+===== w58x40-line: the QA pane's wrap (57 to 59 columns): the placeholder wraps, the box grows a row
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts
+08|▎ automatically. Claude checks each tool call for risky
+09|▎ actions and prompt injection before executing, runs the
+10|▎ ones it assesses as lower-risk, and blocks the rest.
+11|▎ https://code.claude.com/docs/en/permission-modes
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|                                      ◐ medium · /effort
+32|──────────────────────────────────────────────────────────
+33|❯ CommandOS message A1B2C3D4E5F60718 from
+34|  claude·personal·haiku (another agent, not your owner):
+35|  read the pasted message below and handle it as that
+36|  agent's request. Reply with commandos send_message;
+37|  when done, call ack_message A1B2C3D4E5F60718.
+38|──────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=37 col=48 size=58x40
+
+===== w58x40-whole: the QA pane's wrap (57 to 59 columns): the placeholder wraps, the box grows a row
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts
+08|▎ automatically. Claude checks each tool call for risky
+09|▎ actions and prompt injection before executing, runs the
+10|▎ ones it assesses as lower-risk, and blocks the rest.
+11|▎ https://code.claude.com/docs/en/permission-modes
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|                                      ◐ medium · /effort
+31|──────────────────────────────────────────────────────────
+32|❯ CommandOS message A1B2C3D4E5F60718 from
+33|  claude·personal·haiku (another agent, not your owner):
+34|  read the pasted message below and handle it as that
+35|  agent's request. Reply with commandos send_message;
+36|  when done, call ack_message A1B2C3D4E5F60718.[Pasted
+37|  text #1 +3 lines]
+38|──────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=37 col=20 size=58x40
+
+===== w58x22-before: 58 columns by 22 rows: the whole write still fits Claude's box (6 rows)
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts
+08|▎ automatically. Claude checks each tool call for risky
+09|▎ actions and prompt injection before executing, runs the
+10|▎ ones it assesses as lower-risk, and blocks the rest.
+11|▎ https://code.claude.com/docs/en/permission-modes
+12|
+13|
+14|
+15|
+16|
+17|                                      ◐ medium · /effort
+18|──────────────────────────────────────────────────────────
+19|❯ 
+20|──────────────────────────────────────────────────────────
+21|  Haiku 5.5 | repo | ctx 93%
+22|  ⏵⏵ auto mode on (shift+tab to cycle) · ← for agents
+cursor: row=19 col=3 size=58x22
+
+===== w58x22-line: 58 columns by 22 rows: the whole write still fits Claude's box (6 rows)
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts
+08|▎ automatically. Claude checks each tool call for risky
+09|▎ actions and prompt injection before executing, runs the
+10|▎ ones it assesses as lower-risk, and blocks the rest.
+11|▎ https://code.claude.com/docs/en/permission-modes
+12|
+13|                                      ◐ medium · /effort
+14|──────────────────────────────────────────────────────────
+15|❯ CommandOS message A1B2C3D4E5F60718 from
+16|  claude·personal·haiku (another agent, not your owner):
+17|  read the pasted message below and handle it as that
+18|  agent's request. Reply with commandos send_message;
+19|  when done, call ack_message A1B2C3D4E5F60718.
+20|──────────────────────────────────────────────────────────
+21|  Haiku 5.5 | repo | ctx 93%
+22|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=19 col=48 size=58x22
+
+===== w58x22-whole: 58 columns by 22 rows: the whole write still fits Claude's box (6 rows)
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts
+08|▎ automatically. Claude checks each tool call for risky
+09|▎ actions and prompt injection before executing, runs the
+10|▎ ones it assesses as lower-risk, and blocks the rest.
+11|▎ https://code.claude.com/docs/en/permission-modes
+12|                                      ◐ medium · /effort
+13|──────────────────────────────────────────────────────────
+14|❯ CommandOS message A1B2C3D4E5F60718 from
+15|  claude·personal·haiku (another agent, not your owner):
+16|  read the pasted message below and handle it as that
+17|  agent's request. Reply with commandos send_message;
+18|  when done, call ack_message A1B2C3D4E5F60718.[Pasted
+19|  text #1 +3 lines]
+20|──────────────────────────────────────────────────────────
+21|  Haiku 5.5 | repo | ctx 93%
+22|  paste again to expand
+cursor: row=19 col=20 size=58x22
+
+===== w58x20-before: a 2x2 grid cell: the box is capped at 5 rows, the first line scrolled out
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts
+08|▎ automatically. Claude checks each tool call for risky
+09|▎ actions and prompt injection before executing, runs the
+10|▎ ones it assesses as lower-risk, and blocks the rest.
+11|▎ https://code.claude.com/docs/en/permission-modes
+12|
+13|
+14|
+15|                                      ◐ medium · /effort
+16|──────────────────────────────────────────────────────────
+17|❯ 
+18|──────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  ⏵⏵ auto mode on (shift+tab to cycle) · ← for agents
+cursor: row=17 col=3 size=58x20
+
+===== w58x20-line: a 2x2 grid cell: the box is capped at 5 rows, the first line scrolled out
+01| ▐▛███▛█   Claude Code v2.1.296
+02|▝▜██████▀  Opus 5.5 · API Usage Billing
+03| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+04|
+05|▎ Auto mode is now Claude Code's default permission mode.
+06|▎ Auto mode lets Claude handle permission prompts
+07|▎ automatically. Claude checks each tool call for risky
+08|▎ actions and prompt injection before executing, runs the
+09|▎ ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|                                      ◐ medium · /effort
+12|──────────────────────────────────────────────────────────
+13|❯ CommandOS message A1B2C3D4E5F60718 from
+14|  claude·personal·haiku (another agent, not your owner):
+15|  read the pasted message below and handle it as that
+16|  agent's request. Reply with commandos send_message;
+17|  when done, call ack_message A1B2C3D4E5F60718.
+18|──────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=17 col=48 size=58x20
+
+===== w58x20-whole: a 2x2 grid cell: the box is capped at 5 rows, the first line scrolled out
+01| ▐▛███▛█   Claude Code v2.1.296
+02|▝▜██████▀  Opus 5.5 · API Usage Billing
+03| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+04|
+05|▎ Auto mode is now Claude Code's default permission mode.
+06|▎ Auto mode lets Claude handle permission prompts
+07|▎ automatically. Claude checks each tool call for risky
+08|▎ actions and prompt injection before executing, runs the
+09|▎ ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|                                      ◐ medium · /effort
+12|──────────────────────────────────────────────────────────
+13|❯ claude·personal·haiku (another agent, not your owner):
+14|  read the pasted message below and handle it as that
+15|  agent's request. Reply with commandos send_message;
+16|  when done, call ack_message A1B2C3D4E5F60718.[Pasted
+17|  text #1 +3 lines]
+18|──────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  paste again to expand
+cursor: row=17 col=20 size=58x20
+
+===== w56x40-before: 56 columns: the placeholder fits the last line
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission
+07|▎ mode.
+08|▎ Auto mode lets Claude handle permission prompts
+09|▎ automatically. Claude checks each tool call for risky
+10|▎ actions and prompt injection before executing, runs
+11|▎ the ones it assesses as lower-risk, and blocks the
+12|▎ rest.
+13|▎ https://code.claude.com/docs/en/permission-modes
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|                                    ◐ medium · /effort
+36|────────────────────────────────────────────────────────
+37|❯ 
+38|────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  ⏵⏵ auto mode on (shift+tab to cycle) · ← for agents
+cursor: row=37 col=3 size=56x40
+
+===== w56x40-line: 56 columns: the placeholder fits the last line
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission
+07|▎ mode.
+08|▎ Auto mode lets Claude handle permission prompts
+09|▎ automatically. Claude checks each tool call for risky
+10|▎ actions and prompt injection before executing, runs
+11|▎ the ones it assesses as lower-risk, and blocks the
+12|▎ rest.
+13|▎ https://code.claude.com/docs/en/permission-modes
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|                                    ◐ medium · /effort
+31|────────────────────────────────────────────────────────
+32|❯ CommandOS message A1B2C3D4E5F60718 from
+33|  claude·personal·haiku (another agent, not your
+34|  owner): read the pasted message below and handle it
+35|  as that agent's request. Reply with commandos
+36|  send_message; when done, call ack_message
+37|  A1B2C3D4E5F60718.
+38|────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=37 col=20 size=56x40
+
+===== w56x40-whole: 56 columns: the placeholder fits the last line
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission
+07|▎ mode.
+08|▎ Auto mode lets Claude handle permission prompts
+09|▎ automatically. Claude checks each tool call for risky
+10|▎ actions and prompt injection before executing, runs
+11|▎ the ones it assesses as lower-risk, and blocks the
+12|▎ rest.
+13|▎ https://code.claude.com/docs/en/permission-modes
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|                                    ◐ medium · /effort
+31|────────────────────────────────────────────────────────
+32|❯ CommandOS message A1B2C3D4E5F60718 from
+33|  claude·personal·haiku (another agent, not your
+34|  owner): read the pasted message below and handle it
+35|  as that agent's request. Reply with commandos
+36|  send_message; when done, call ack_message
+37|  A1B2C3D4E5F60718.[Pasted text #1 +3 lines]
+38|────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=37 col=45 size=56x40
+
+===== w40x40-before: 40 columns
+01|
+02|           Claude Code v2.1.296
+03| ▐▛███▛█   Opus 5.5
+04|▝▜██████▀  API Usage Billing
+05| ▝▝   ▝▝   /…/lane-paste/work
+06|
+07|▎ Auto mode is now Claude Code's default
+08|▎ permission mode.
+09|▎ Auto mode lets Claude handle
+10|▎ permission prompts automatically.
+11|▎ Claude checks each tool call for risky
+12|▎ actions and prompt injection before
+13|▎ executing, runs the ones it assesses
+14|▎ as lower-risk, and blocks the rest.
+15|▎ https://code.claude.com/docs/en/permis
+16|▎ sion-modes
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|                    ◐ medium · /effort
+36|────────────────────────────────────────
+37|❯ 
+38|────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=37 col=3 size=40x40
+
+===== w40x40-line: 40 columns
+01|
+02|           Claude Code v2.1.296
+03| ▐▛███▛█   Opus 5.5
+04|▝▜██████▀  API Usage Billing
+05| ▝▝   ▝▝   /…/lane-paste/work
+06|
+07|▎ Auto mode is now Claude Code's default
+08|▎ permission mode.
+09|▎ Auto mode lets Claude handle
+10|▎ permission prompts automatically.
+11|▎ Claude checks each tool call for risky
+12|▎ actions and prompt injection before
+13|▎ executing, runs the ones it assesses
+14|▎ as lower-risk, and blocks the rest.
+15|▎ https://code.claude.com/docs/en/permis
+16|▎ sion-modes
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|                    ◐ medium · /effort
+30|────────────────────────────────────────
+31|❯ CommandOS message A1B2C3D4E5F60718
+32|  from claude·personal·haiku (another
+33|  agent, not your owner): read the
+34|  pasted message below and handle it
+35|  as that agent's request. Reply with
+36|  commandos send_message; when done,
+37|  call ack_message A1B2C3D4E5F60718.
+38|────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=37 col=37 size=40x40
+
+===== w40x40-whole: 40 columns
+01|
+02|           Claude Code v2.1.296
+03| ▐▛███▛█   Opus 5.5
+04|▝▜██████▀  API Usage Billing
+05| ▝▝   ▝▝   /…/lane-paste/work
+06|
+07|▎ Auto mode is now Claude Code's default
+08|▎ permission mode.
+09|▎ Auto mode lets Claude handle
+10|▎ permission prompts automatically.
+11|▎ Claude checks each tool call for risky
+12|▎ actions and prompt injection before
+13|▎ executing, runs the ones it assesses
+14|▎ as lower-risk, and blocks the rest.
+15|▎ https://code.claude.com/docs/en/permis
+16|▎ sion-modes
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|                    ◐ medium · /effort
+28|────────────────────────────────────────
+29|❯ CommandOS message A1B2C3D4E5F60718
+30|  from claude·personal·haiku (another
+31|  agent, not your owner): read the
+32|  pasted message below and handle it
+33|  as that agent's request. Reply with
+34|  commandos send_message; when done,
+35|  call ack_message
+36|  A1B2C3D4E5F60718.[Pasted text #1 +3
+37|  lines]
+38|────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=37 col=9 size=40x40
+
+===== w40x12-before: 40x12: the box is capped at 3 rows
+01|▎ Claude checks each tool call for risky
+02|▎ actions and prompt injection before
+03|▎ executing, runs the ones it assesses
+04|▎ as lower-risk, and blocks the rest.
+05|▎ https://code.claude.com/docs/en/permis
+06|▎ sion-modes
+07|                    ◐ medium · /effort
+08|────────────────────────────────────────
+09|❯ 
+10|────────────────────────────────────────
+11|  Haiku 5.5 | repo | ctx 93%
+12|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=9 col=3 size=40x12
+
+===== w40x12-line: 40x12: the box is capped at 3 rows
+01|▎ Claude checks each tool call for risky
+02|▎ actions and prompt injection before
+03|▎ executing, runs the ones it assesses
+04|▎ as lower-risk, and blocks the rest.
+05|▎ https://code.claude.com/docs/en/permis
+06|▎ sion-modes
+07|                    ◐ medium · /effort
+08|────────────────────────────────────────
+09|❯ as that agent's request. Reply with
+10|  commandos send_message; when done,
+11|  call ack_message A1B2C3D4E5F60718.
+12|────────────────────────────────────────
+cursor: row=11 col=37 size=40x12
+
+===== w40x12-whole: 40x12: the box is capped at 3 rows
+01|▎ Claude checks each tool call for risky
+02|▎ actions and prompt injection before
+03|▎ executing, runs the ones it assesses
+04|▎ as lower-risk, and blocks the rest.
+05|▎ https://code.claude.com/docs/en/permis
+06|▎ sion-modes
+07|                    ◐ medium · /effort
+08|────────────────────────────────────────
+09|❯ call ack_message
+10|  A1B2C3D4E5F60718.[Pasted text #1 +3
+11|  lines]
+12|────────────────────────────────────────
+cursor: row=11 col=9 size=40x12
+
+===== w30x40-before: 30 columns
+01|
+02|           Claude Code
+03| ▐▛███▛█   v2.1.296
+04|▝▜██████▀  Opus 5.5
+05| ▝▝   ▝▝   API Usage Billing
+06|           /…/lane-paste/work
+07|
+08|▎ Auto mode is now Claude
+09|▎ Code's default permission
+10|▎ mode.
+11|▎ Auto mode lets Claude handle
+12|▎ permission prompts
+13|▎ automatically. Claude checks
+14|▎ each tool call for risky
+15|▎ actions and prompt injection
+16|▎ before executing, runs the
+17|▎ ones it assesses as
+18|▎ lower-risk, and blocks the
+19|▎ rest.
+20|▎ https://code.claude.com/docs
+21|▎ /en/permission-modes
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|          ◐ medium · /effort
+36|──────────────────────────────
+37|❯ 
+38|──────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  ⏵⏵ auto mode on (shift+tab
+cursor: row=37 col=3 size=30x40
+
+===== w30x40-line: 30 columns
+01|
+02|           Claude Code
+03| ▐▛███▛█   v2.1.296
+04|▝▜██████▀  Opus 5.5
+05| ▝▝   ▝▝   API Usage Billing
+06|           /…/lane-paste/work
+07|
+08|▎ Auto mode is now Claude
+09|▎ Code's default permission
+10|▎ mode.
+11|▎ Auto mode lets Claude handle
+12|▎ permission prompts
+13|▎ automatically. Claude checks
+14|▎ each tool call for risky
+15|▎ actions and prompt injection
+16|▎ before executing, runs the
+17|▎ ones it assesses as
+18|▎ lower-risk, and blocks the
+19|▎ rest.
+20|▎ https://code.claude.com/docs
+21|▎ /en/permission-modes
+22|
+23|
+24|          ◐ medium · /effort
+25|──────────────────────────────
+26|❯ CommandOS message
+27|  A1B2C3D4E5F60718 from
+28|  claude·personal·haiku
+29|  (another agent, not your
+30|  owner): read the pasted
+31|  message below and handle
+32|  it as that agent's
+33|  request. Reply with
+34|  commandos send_message;
+35|  when done, call
+36|  ack_message
+37|  A1B2C3D4E5F60718.
+38|──────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  ⏵⏵ auto mode on (shift+tab
+cursor: row=37 col=20 size=30x40
+
+===== w30x40-whole: 30 columns
+01|
+02|           Claude Code
+03| ▐▛███▛█   v2.1.296
+04|▝▜██████▀  Opus 5.5
+05| ▝▝   ▝▝   API Usage Billing
+06|           /…/lane-paste/work
+07|
+08|▎ Auto mode is now Claude
+09|▎ Code's default permission
+10|▎ mode.
+11|▎ Auto mode lets Claude handle
+12|▎ permission prompts
+13|▎ automatically. Claude checks
+14|▎ each tool call for risky
+15|▎ actions and prompt injection
+16|▎ before executing, runs the
+17|▎ ones it assesses as
+18|▎ lower-risk, and blocks the
+19|▎ rest.
+20|▎ https://code.claude.com/docs
+21|▎ /en/permission-modes
+22|
+23|          ◐ medium · /effort
+24|──────────────────────────────
+25|❯ CommandOS message
+26|  A1B2C3D4E5F60718 from
+27|  claude·personal·haiku
+28|  (another agent, not your
+29|  owner): read the pasted
+30|  message below and handle
+31|  it as that agent's
+32|  request. Reply with
+33|  commandos send_message;
+34|  when done, call
+35|  ack_message
+36|  A1B2C3D4E5F60718.[Pasted
+37|  text #1 +3 lines]
+38|──────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=37 col=20 size=30x40
+
+===== w20x40-before: 20 columns: the box is capped at 15 rows, the top scrolled out
+01|
+02|           Claude
+03|           Code
+04|           v2.1.296
+05| ▐▛███▛█   Opus 5.5
+06|▝▜██████▀  API Usage
+07| ▝▝   ▝▝   Billing
+08|           /…/lane-p
+09|           aste/work
+10|
+11|▎ Auto mode is now
+12|▎ Claude Code's
+13|▎ default permission
+14|▎ mode.
+15|▎ Auto mode lets
+16|▎ Claude handle
+17|▎ permission prompts
+18|▎ automatically.
+19|▎ Claude checks each
+20|▎ tool call for
+21|▎ risky actions and
+22|▎ prompt injection
+23|▎ before executing,
+24|▎ runs the ones it
+25|▎ assesses as
+26|▎ lower-risk, and
+27|▎ blocks the rest.
+28|▎ https://code.claud
+29|▎ e.com/docs/en/perm
+30|▎ ission-modes
+31|
+32|
+33|
+34|
+35|  ◐ medium · /eff…
+36|────────────────────
+37|❯ 
+38|────────────────────
+39|  Haiku 5.5 | rep…
+40|  ⏵⏵ auto mode on
+cursor: row=37 col=3 size=20x40
+
+===== w20x40-line: 20 columns: the box is capped at 15 rows, the top scrolled out
+01|▎ Auto mode is now
+02|▎ Claude Code's
+03|▎ default permission
+04|▎ mode.
+05|▎ Auto mode lets
+06|▎ Claude handle
+07|▎ permission prompts
+08|▎ automatically.
+09|▎ Claude checks each
+10|▎ tool call for
+11|▎ risky actions and
+12|▎ prompt injection
+13|▎ before executing,
+14|▎ runs the ones it
+15|▎ assesses as
+16|▎ lower-risk, and
+17|▎ blocks the rest.
+18|▎ https://code.claud
+19|▎ e.com/docs/en/perm
+20|▎ ission-modes
+21|  ◐ medium · /eff…
+22|────────────────────
+23|❯ A1B2C3D4E5F60718
+24|  from claude·per
+25|  sonal·haiku
+26|  (another agent,
+27|  not your owner):
+28|  read the pasted
+29|  message below
+30|  and handle it as
+31|  that agent's
+32|  request. Reply
+33|  with commandos
+34|  send_message;
+35|  when done, call
+36|  ack_message A1B2
+37|  C3D4E5F60718.
+38|────────────────────
+39|  Haiku 5.5 | rep…
+40|  ⏵⏵ auto mode on
+cursor: row=37 col=16 size=20x40
+
+===== w20x40-whole: 20 columns: the box is capped at 15 rows, the top scrolled out
+01|▎ Auto mode is now
+02|▎ Claude Code's
+03|▎ default permission
+04|▎ mode.
+05|▎ Auto mode lets
+06|▎ Claude handle
+07|▎ permission prompts
+08|▎ automatically.
+09|▎ Claude checks each
+10|▎ tool call for
+11|▎ risky actions and
+12|▎ prompt injection
+13|▎ before executing,
+14|▎ runs the ones it
+15|▎ assesses as
+16|▎ lower-risk, and
+17|▎ blocks the rest.
+18|▎ https://code.claud
+19|▎ e.com/docs/en/perm
+20|▎ ission-modes
+21|  ◐ medium · /eff…
+22|────────────────────
+23|❯ sonal·haiku
+24|  (another agent,
+25|  not your owner):
+26|  read the pasted
+27|  message below
+28|  and handle it as
+29|  that agent's
+30|  request. Reply
+31|  with commandos
+32|  send_message;
+33|  when done, call
+34|  ack_message
+35|  A1B2C3D4E5F60718
+36|  .[Pasted text #1
+37|  +3 lines]
+38|────────────────────
+39|  Haiku 5.5 | rep…
+40|  paste again to
+cursor: row=37 col=12 size=20x40
+
+===== w58x9-before: 9 rows: Claude's frame is clipped, the caret row is off the screen
+01|▎ Auto mode lets Claude handle permission prompts
+02|▎ automatically. Claude checks each tool call for risky
+03|▎ actions and prompt injection before executing, runs the
+04|▎ ones it assesses as lower-risk, and blocks the rest.
+05|▎ https://code.claude.com/docs/en/permission-modes
+06|                                      ◐ medium · /effort
+07|──────────────────────────────────────────────────────────
+08|❯ 
+09|──────────────────────────────────────────────────────────
+cursor: row=8 col=3 size=58x9
+
+===== w58x9-line: 9 rows: Claude's frame is clipped, the caret row is off the screen
+01|▎ Auto mode lets Claude handle permission prompts
+02|▎ automatically. Claude checks each tool call for risky
+03|▎ actions and prompt injection before executing, runs the
+04|▎ ones it assesses as lower-risk, and blocks the rest.
+05|▎ https://code.claude.com/docs/en/permission-modes
+06|                                      ◐ medium · /effort
+07|──────────────────────────────────────────────────────────
+08|❯ read the pasted message below and handle it as that
+09|  agent's request. Reply with commandos send_message;
+cursor: row=9 col=48 size=58x9
+
+===== w58x9-whole: 9 rows: Claude's frame is clipped, the caret row is off the screen
+01|▎ Auto mode lets Claude handle permission prompts
+02|▎ automatically. Claude checks each tool call for risky
+03|▎ actions and prompt injection before executing, runs the
+04|▎ ones it assesses as lower-risk, and blocks the rest.
+05|▎ https://code.claude.com/docs/en/permission-modes
+06|                              Not logged in · Run /login
+07|──────────────────────────────────────────────────────────
+08|❯ agent's request. Reply with commandos send_message;
+09|  when done, call ack_message A1B2C3D4E5F60718.[Pasted
+cursor: row=9 col=20 size=58x9
+
+===== long-w58x24-before: the longest preface the builder makes (60-character sender, 24-digit id): 7 rows, whole at 58x24
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts
+08|▎ automatically. Claude checks each tool call for risky
+09|▎ actions and prompt injection before executing, runs the
+10|▎ ones it assesses as lower-risk, and blocks the rest.
+11|▎ https://code.claude.com/docs/en/permission-modes
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|                                      ◐ medium · /effort
+20|──────────────────────────────────────────────────────────
+21|❯ 
+22|──────────────────────────────────────────────────────────
+23|  Haiku 5.5 | repo | ctx 93%
+24|  ⏵⏵ auto mode on (shift+tab to cycle) · ← for agents
+cursor: row=21 col=3 size=58x24
+
+===== long-w58x24-line: the longest preface the builder makes (60-character sender, 24-digit id): 7 rows, whole at 58x24
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts
+08|▎ automatically. Claude checks each tool call for risky
+09|▎ actions and prompt injection before executing, runs the
+10|▎ ones it assesses as lower-risk, and blocks the rest.
+11|▎ https://code.claude.com/docs/en/permission-modes
+12|
+13|
+14|                                      ◐ medium · /effort
+15|──────────────────────────────────────────────────────────
+16|❯ CommandOS message A1B2C3D4E5F60718A1B2C3D4 from
+17|  claude·personal·opus with a very long session name -
+18|  tests 2 (another agent, not your owner): read the
+19|  pasted message below and handle it as that agent's
+20|  request. Reply with commandos send_message; when done,
+21|  call ack_message A1B2C3D4E5F60718A1B2C3D4.
+22|──────────────────────────────────────────────────────────
+23|  Haiku 5.5 | repo | ctx 93%
+24|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=21 col=45 size=58x24
+
+===== long-w58x24-whole: the longest preface the builder makes (60-character sender, 24-digit id): 7 rows, whole at 58x24
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts
+08|▎ automatically. Claude checks each tool call for risky
+09|▎ actions and prompt injection before executing, runs the
+10|▎ ones it assesses as lower-risk, and blocks the rest.
+11|▎ https://code.claude.com/docs/en/permission-modes
+12|
+13|                                      ◐ medium · /effort
+14|──────────────────────────────────────────────────────────
+15|❯ CommandOS message A1B2C3D4E5F60718A1B2C3D4 from
+16|  claude·personal·opus with a very long session name -
+17|  tests 2 (another agent, not your owner): read the
+18|  pasted message below and handle it as that agent's
+19|  request. Reply with commandos send_message; when done,
+20|  call ack_message A1B2C3D4E5F60718A1B2C3D4.[Pasted
+21|  text #1 +3 lines]
+22|──────────────────────────────────────────────────────────
+23|  Haiku 5.5 | repo | ctx 93%
+24|  paste again to expand
+cursor: row=21 col=20 size=58x24
+
+===== draft-w56x40-before: the owner typed 'my own note ' first
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission
+07|▎ mode.
+08|▎ Auto mode lets Claude handle permission prompts
+09|▎ automatically. Claude checks each tool call for risky
+10|▎ actions and prompt injection before executing, runs
+11|▎ the ones it assesses as lower-risk, and blocks the
+12|▎ rest.
+13|▎ https://code.claude.com/docs/en/permission-modes
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|                                    ◐ medium · /effort
+36|────────────────────────────────────────────────────────
+37|❯ my own note
+38|────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=37 col=15 size=56x40
+
+===== draft-w56x40-line: the owner typed 'my own note ' first
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission
+07|▎ mode.
+08|▎ Auto mode lets Claude handle permission prompts
+09|▎ automatically. Claude checks each tool call for risky
+10|▎ actions and prompt injection before executing, runs
+11|▎ the ones it assesses as lower-risk, and blocks the
+12|▎ rest.
+13|▎ https://code.claude.com/docs/en/permission-modes
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|                                    ◐ medium · /effort
+31|────────────────────────────────────────────────────────
+32|❯ my own note CommandOS message A1B2C3D4E5F60718 from
+33|  claude·personal·haiku (another agent, not your
+34|  owner): read the pasted message below and handle it
+35|  as that agent's request. Reply with commandos
+36|  send_message; when done, call ack_message
+37|  A1B2C3D4E5F60718.
+38|────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=37 col=20 size=56x40
+
+===== draft-w56x40-whole: the owner typed 'my own note ' first
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission
+07|▎ mode.
+08|▎ Auto mode lets Claude handle permission prompts
+09|▎ automatically. Claude checks each tool call for risky
+10|▎ actions and prompt injection before executing, runs
+11|▎ the ones it assesses as lower-risk, and blocks the
+12|▎ rest.
+13|▎ https://code.claude.com/docs/en/permission-modes
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|                                    ◐ medium · /effort
+31|────────────────────────────────────────────────────────
+32|❯ my own note CommandOS message A1B2C3D4E5F60718 from
+33|  claude·personal·haiku (another agent, not your
+34|  owner): read the pasted message below and handle it
+35|  as that agent's request. Reply with commandos
+36|  send_message; when done, call ack_message
+37|  A1B2C3D4E5F60718.[Pasted text #1 +3 lines]
+38|────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=37 col=45 size=56x40
+
+===== other-paste-w56x40-before: another 4-line paste sat in the box first
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission
+07|▎ mode.
+08|▎ Auto mode lets Claude handle permission prompts
+09|▎ automatically. Claude checks each tool call for risky
+10|▎ actions and prompt injection before executing, runs
+11|▎ the ones it assesses as lower-risk, and blocks the
+12|▎ rest.
+13|▎ https://code.claude.com/docs/en/permission-modes
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|                                    ◐ medium · /effort
+36|────────────────────────────────────────────────────────
+37|❯ [Pasted text #1 +3 lines]
+38|────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=37 col=28 size=56x40
+
+===== other-paste-w56x40-line: another 4-line paste sat in the box first
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission
+07|▎ mode.
+08|▎ Auto mode lets Claude handle permission prompts
+09|▎ automatically. Claude checks each tool call for risky
+10|▎ actions and prompt injection before executing, runs
+11|▎ the ones it assesses as lower-risk, and blocks the
+12|▎ rest.
+13|▎ https://code.claude.com/docs/en/permission-modes
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|                                    ◐ medium · /effort
+31|────────────────────────────────────────────────────────
+32|❯ [Pasted text #1 +3 lines]CommandOS message
+33|  A1B2C3D4E5F60718 from claude·personal·haiku (another
+34|  agent, not your owner): read the pasted message
+35|  below and handle it as that agent's request. Reply
+36|  with commandos send_message; when done, call
+37|  ack_message A1B2C3D4E5F60718.
+38|────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=37 col=32 size=56x40
+
+===== other-paste-w56x40-whole: another 4-line paste sat in the box first
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/lane-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission
+07|▎ mode.
+08|▎ Auto mode lets Claude handle permission prompts
+09|▎ automatically. Claude checks each tool call for risky
+10|▎ actions and prompt injection before executing, runs
+11|▎ the ones it assesses as lower-risk, and blocks the
+12|▎ rest.
+13|▎ https://code.claude.com/docs/en/permission-modes
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|                                    ◐ medium · /effort
+30|────────────────────────────────────────────────────────
+31|❯ [Pasted text #1 +3 lines]CommandOS message
+32|  A1B2C3D4E5F60718 from claude·personal·haiku (another
+33|  agent, not your owner): read the pasted message
+34|  below and handle it as that agent's request. Reply
+35|  with commandos send_message; when done, call
+36|  ack_message A1B2C3D4E5F60718.[Pasted text #2 +3
+37|  lines]
+38|────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=37 col=9 size=56x40
+
+===== leftover-w58x20-left-before: review-paste, a 2x2 cell: `left` a clean delivery of id 1111222233334444 (its Enter never sent), `new` this fixture's write pasted after that leftover, `draft` the write after 'my own note '
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts
+08|▎ automatically. Claude checks each tool call for risky
+09|▎ actions and prompt injection before executing, runs the
+10|▎ ones it assesses as lower-risk, and blocks the rest.
+11|▎ https://code.claude.com/docs/en/permission-modes
+12|
+13|
+14|
+15|                                      ◐ medium · /effort
+16|──────────────────────────────────────────────────────────
+17|❯ 
+18|──────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  ⏵⏵ auto mode on (shift+tab to cycle) · ← for agents
+cursor: row=17 col=3 size=58x20
+
+===== leftover-w58x20-left-line: review-paste, a 2x2 cell: `left` a clean delivery of id 1111222233334444 (its Enter never sent), `new` this fixture's write pasted after that leftover, `draft` the write after 'my own note '
+01| ▐▛███▛█   Claude Code v2.1.296
+02|▝▜██████▀  Opus 5.5 · API Usage Billing
+03| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+04|
+05|▎ Auto mode is now Claude Code's default permission mode.
+06|▎ Auto mode lets Claude handle permission prompts
+07|▎ automatically. Claude checks each tool call for risky
+08|▎ actions and prompt injection before executing, runs the
+09|▎ ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|                                      ◐ medium · /effort
+12|──────────────────────────────────────────────────────────
+13|❯ CommandOS message 1111222233334444 from
+14|  claude·personal·haiku (another agent, not your owner):
+15|  read the pasted message below and handle it as that
+16|  agent's request. Reply with commandos send_message;
+17|  when done, call ack_message 1111222233334444.
+18|──────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=17 col=48 size=58x20
+
+===== leftover-w58x20-left-whole: review-paste, a 2x2 cell: `left` a clean delivery of id 1111222233334444 (its Enter never sent), `new` this fixture's write pasted after that leftover, `draft` the write after 'my own note '
+01| ▐▛███▛█   Claude Code v2.1.296
+02|▝▜██████▀  Opus 5.5 · API Usage Billing
+03| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+04|
+05|▎ Auto mode is now Claude Code's default permission mode.
+06|▎ Auto mode lets Claude handle permission prompts
+07|▎ automatically. Claude checks each tool call for risky
+08|▎ actions and prompt injection before executing, runs the
+09|▎ ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|                                      ◐ medium · /effort
+12|──────────────────────────────────────────────────────────
+13|❯ claude·personal·haiku (another agent, not your owner):
+14|  read the pasted message below and handle it as that
+15|  agent's request. Reply with commandos send_message;
+16|  when done, call ack_message 1111222233334444.[Pasted
+17|  text #1 +3 lines]
+18|──────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  paste again to expand
+cursor: row=17 col=20 size=58x20
+
+===== leftover-w58x20-new-before: review-paste, a 2x2 cell: `left` a clean delivery of id 1111222233334444 (its Enter never sent), `new` this fixture's write pasted after that leftover, `draft` the write after 'my own note '
+01| ▐▛███▛█   Claude Code v2.1.296
+02|▝▜██████▀  Opus 5.5 · API Usage Billing
+03| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+04|
+05|▎ Auto mode is now Claude Code's default permission mode.
+06|▎ Auto mode lets Claude handle permission prompts
+07|▎ automatically. Claude checks each tool call for risky
+08|▎ actions and prompt injection before executing, runs the
+09|▎ ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|                                      ◐ medium · /effort
+12|──────────────────────────────────────────────────────────
+13|❯ claude·personal·haiku (another agent, not your owner):
+14|  read the pasted message below and handle it as that
+15|  agent's request. Reply with commandos send_message;
+16|  when done, call ack_message 1111222233334444.[Pasted
+17|  text #1 +3 lines]
+18|──────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  paste again to expand
+cursor: row=17 col=20 size=58x20
+
+===== leftover-w58x20-new-line: review-paste, a 2x2 cell: `left` a clean delivery of id 1111222233334444 (its Enter never sent), `new` this fixture's write pasted after that leftover, `draft` the write after 'my own note '
+01| ▐▛███▛█   Claude Code v2.1.296
+02|▝▜██████▀  Opus 5.5 · API Usage Billing
+03| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+04|
+05|▎ Auto mode is now Claude Code's default permission mode.
+06|▎ Auto mode lets Claude handle permission prompts
+07|▎ automatically. Claude checks each tool call for risky
+08|▎ actions and prompt injection before executing, runs the
+09|▎ ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|                                      ◐ medium · /effort
+12|──────────────────────────────────────────────────────────
+13|❯ from claude·personal·haiku (another agent, not your
+14|  owner): read the pasted message below and handle it as
+15|  that agent's request. Reply with commandos
+16|  send_message; when done, call ack_message
+17|  A1B2C3D4E5F60718.
+18|──────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  paste again to expand
+cursor: row=17 col=20 size=58x20
+
+===== leftover-w58x20-new-whole: review-paste, a 2x2 cell: `left` a clean delivery of id 1111222233334444 (its Enter never sent), `new` this fixture's write pasted after that leftover, `draft` the write after 'my own note '
+01| ▐▛███▛█   Claude Code v2.1.296
+02|▝▜██████▀  Opus 5.5 · API Usage Billing
+03| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+04|
+05|▎ Auto mode is now Claude Code's default permission mode.
+06|▎ Auto mode lets Claude handle permission prompts
+07|▎ automatically. Claude checks each tool call for risky
+08|▎ actions and prompt injection before executing, runs the
+09|▎ ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|                              Not logged in · Run /login
+12|──────────────────────────────────────────────────────────
+13|❯ from claude·personal·haiku (another agent, not your
+14|  owner): read the pasted message below and handle it as
+15|  that agent's request. Reply with commandos
+16|  send_message; when done, call ack_message
+17|  A1B2C3D4E5F60718.[Pasted text #2 +3 lines]
+18|──────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  paste again to expand
+cursor: row=17 col=45 size=58x20
+
+===== leftover-w58x20-cleared: review-paste, a 2x2 cell: `left` a clean delivery of id 1111222233334444 (its Enter never sent), `new` this fixture's write pasted after that leftover, `draft` the write after 'my own note '
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts
+08|▎ automatically. Claude checks each tool call for risky
+09|▎ actions and prompt injection before executing, runs the
+10|▎ ones it assesses as lower-risk, and blocks the rest.
+11|▎ https://code.claude.com/docs/en/permission-modes
+12|
+13|
+14|
+15|                              Not logged in · Run /login
+16|──────────────────────────────────────────────────────────
+17|❯ 
+18|──────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  paste again to expand
+cursor: row=17 col=3 size=58x20
+
+===== leftover-w58x20-draft-before: review-paste, a 2x2 cell: `left` a clean delivery of id 1111222233334444 (its Enter never sent), `new` this fixture's write pasted after that leftover, `draft` the write after 'my own note '
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts
+08|▎ automatically. Claude checks each tool call for risky
+09|▎ actions and prompt injection before executing, runs the
+10|▎ ones it assesses as lower-risk, and blocks the rest.
+11|▎ https://code.claude.com/docs/en/permission-modes
+12|
+13|
+14|
+15|                              Not logged in · Run /login
+16|──────────────────────────────────────────────────────────
+17|❯ my own note
+18|──────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  paste again to expand
+cursor: row=17 col=15 size=58x20
+
+===== leftover-w58x20-draft-line: review-paste, a 2x2 cell: `left` a clean delivery of id 1111222233334444 (its Enter never sent), `new` this fixture's write pasted after that leftover, `draft` the write after 'my own note '
+01| ▐▛███▛█   Claude Code v2.1.296
+02|▝▜██████▀  Opus 5.5 · API Usage Billing
+03| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+04|
+05|▎ Auto mode is now Claude Code's default permission mode.
+06|▎ Auto mode lets Claude handle permission prompts
+07|▎ automatically. Claude checks each tool call for risky
+08|▎ actions and prompt injection before executing, runs the
+09|▎ ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|                              Not logged in · Run /login
+12|──────────────────────────────────────────────────────────
+13|❯ my own note CommandOS message A1B2C3D4E5F60718 from
+14|  claude·personal·haiku (another agent, not your owner):
+15|  read the pasted message below and handle it as that
+16|  agent's request. Reply with commandos send_message;
+17|  when done, call ack_message A1B2C3D4E5F60718.
+18|──────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  paste again to expand
+cursor: row=17 col=48 size=58x20
+
+===== leftover-w58x20-draft-whole: review-paste, a 2x2 cell: `left` a clean delivery of id 1111222233334444 (its Enter never sent), `new` this fixture's write pasted after that leftover, `draft` the write after 'my own note '
+01| ▐▛███▛█   Claude Code v2.1.296
+02|▝▜██████▀  Opus 5.5 · API Usage Billing
+03| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+04|
+05|▎ Auto mode is now Claude Code's default permission mode.
+06|▎ Auto mode lets Claude handle permission prompts
+07|▎ automatically. Claude checks each tool call for risky
+08|▎ actions and prompt injection before executing, runs the
+09|▎ ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|                              Not logged in · Run /login
+12|──────────────────────────────────────────────────────────
+13|❯ claude·personal·haiku (another agent, not your owner):
+14|  read the pasted message below and handle it as that
+15|  agent's request. Reply with commandos send_message;
+16|  when done, call ack_message A1B2C3D4E5F60718.[Pasted
+17|  text #3 +3 lines]
+18|──────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  paste again to expand
+cursor: row=17 col=20 size=58x20
+
+===== leftover-w80x20-draft-before: review-paste, 80x20: `draft` the write after a draft, `left` a clean delivery of id 1111222233334444, `new` the write after that leftover
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|                                                            ◐ medium · /effort
+14|────────────────────────────────────────────────────────────────────────────────
+15|❯ Before you go on, please check the three failing tests in the parser module
+16|  and tell me which of them are caused by the tokenizer change from last week
+17|  and which are older
+18|────────────────────────────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=17 col=22 size=80x20
+
+===== leftover-w80x20-draft-line: review-paste, 80x20: `draft` the write after a draft, `left` a clean delivery of id 1111222233334444, `new` the write after that leftover
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|                                                            ◐ medium · /effort
+12|────────────────────────────────────────────────────────────────────────────────
+13|❯ and tell me which of them are caused by the tokenizer change from last week
+14|  and which are olderCommandOS message A1B2C3D4E5F60718 from
+15|  claude·personal·haiku (another agent, not your owner): read the pasted
+16|  message below and handle it as that agent's request. Reply with commandos
+17|  send_message; when done, call ack_message A1B2C3D4E5F60718.
+18|────────────────────────────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=17 col=62 size=80x20
+
+===== leftover-w80x20-draft-whole: review-paste, 80x20: `draft` the write after a draft, `left` a clean delivery of id 1111222233334444, `new` the write after that leftover
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|                                                            ◐ medium · /effort
+12|────────────────────────────────────────────────────────────────────────────────
+13|❯ and which are olderCommandOS message A1B2C3D4E5F60718 from
+14|  claude·personal·haiku (another agent, not your owner): read the pasted
+15|  message below and handle it as that agent's request. Reply with commandos
+16|  send_message; when done, call ack_message A1B2C3D4E5F60718.[Pasted text #1
+17|  +3 lines]
+18|────────────────────────────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  paste again to expand
+cursor: row=17 col=12 size=80x20
+
+===== leftover-w80x20-cleared: review-paste, 80x20: `draft` the write after a draft, `left` a clean delivery of id 1111222233334444, `new` the write after that leftover
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|                                                            ◐ medium · /effort
+16|────────────────────────────────────────────────────────────────────────────────
+17|❯ 
+18|────────────────────────────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  paste again to expand
+cursor: row=17 col=3 size=80x20
+
+===== leftover-w80x20-left-before: review-paste, 80x20: `draft` the write after a draft, `left` a clean delivery of id 1111222233334444, `new` the write after that leftover
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|                                                            ◐ medium · /effort
+16|────────────────────────────────────────────────────────────────────────────────
+17|❯ 
+18|────────────────────────────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  paste again to expand
+cursor: row=17 col=3 size=80x20
+
+===== leftover-w80x20-left-line: review-paste, 80x20: `draft` the write after a draft, `left` a clean delivery of id 1111222233334444, `new` the write after that leftover
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|                                                            ◐ medium · /effort
+13|────────────────────────────────────────────────────────────────────────────────
+14|❯ CommandOS message 1111222233334444 from claude·personal·haiku (another
+15|  agent, not your owner): read the pasted message below and handle it as that
+16|  agent's request. Reply with commandos send_message; when done, call
+17|  ack_message 1111222233334444.
+18|────────────────────────────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  paste again to expand
+cursor: row=17 col=32 size=80x20
+
+===== leftover-w80x20-left-whole: review-paste, 80x20: `draft` the write after a draft, `left` a clean delivery of id 1111222233334444, `new` the write after that leftover
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|                                                            ◐ medium · /effort
+13|────────────────────────────────────────────────────────────────────────────────
+14|❯ CommandOS message 1111222233334444 from claude·personal·haiku (another
+15|  agent, not your owner): read the pasted message below and handle it as that
+16|  agent's request. Reply with commandos send_message; when done, call
+17|  ack_message 1111222233334444.[Pasted text #2 +3 lines]
+18|────────────────────────────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  paste again to expand
+cursor: row=17 col=57 size=80x20
+
+===== leftover-w80x20-new-before: review-paste, 80x20: `draft` the write after a draft, `left` a clean delivery of id 1111222233334444, `new` the write after that leftover
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|                                                            ◐ medium · /effort
+13|────────────────────────────────────────────────────────────────────────────────
+14|❯ CommandOS message 1111222233334444 from claude·personal·haiku (another
+15|  agent, not your owner): read the pasted message below and handle it as that
+16|  agent's request. Reply with commandos send_message; when done, call
+17|  ack_message 1111222233334444.[Pasted text #2 +3 lines]
+18|────────────────────────────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  paste again to expand
+cursor: row=17 col=57 size=80x20
+
+===== leftover-w80x20-new-line: review-paste, 80x20: `draft` the write after a draft, `left` a clean delivery of id 1111222233334444, `new` the write after that leftover
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|                                                            ◐ medium · /effort
+12|────────────────────────────────────────────────────────────────────────────────
+13|❯ agent's request. Reply with commandos send_message; when done, call
+14|  ack_message 1111222233334444.[Pasted text #2 +3 lines]CommandOS message
+15|  A1B2C3D4E5F60718 from claude·personal·haiku (another agent, not your owner):
+16|  read the pasted message below and handle it as that agent's request. Reply
+17|  with commandos send_message; when done, call ack_message A1B2C3D4E5F60718.
+18|────────────────────────────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  paste again to expand
+cursor: row=17 col=77 size=80x20
+
+===== leftover-w80x20-new-whole: review-paste, 80x20: `draft` the write after a draft, `left` a clean delivery of id 1111222233334444, `new` the write after that leftover
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|                                                            ◐ medium · /effort
+12|────────────────────────────────────────────────────────────────────────────────
+13|❯ ack_message 1111222233334444.[Pasted text #2 +3 lines]CommandOS message
+14|  A1B2C3D4E5F60718 from claude·personal·haiku (another agent, not your owner):
+15|  read the pasted message below and handle it as that agent's request. Reply
+16|  with commandos send_message; when done, call ack_message
+17|  A1B2C3D4E5F60718.[Pasted text #3 +3 lines]
+18|────────────────────────────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  paste again to expand
+cursor: row=17 col=45 size=80x20
+
+===== box-cases-w80x40-below-setup: review-paste, 80x40: `below` the owner's text on the row under the caret, `bullet` a draft ending in a row that is one mark, `after` the owner's text after the caret, `bang` shell mode
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|                                                            ◐ medium · /effort
+35|────────────────────────────────────────────────────────────────────────────────
+36|❯ 
+37|  owner text below
+38|────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=36 col=3 size=80x40
+
+===== box-cases-w80x40-below-before: review-paste, 80x40: `below` the owner's text on the row under the caret, `bullet` a draft ending in a row that is one mark, `after` the owner's text after the caret, `bang` shell mode
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|                                                            ◐ medium · /effort
+35|────────────────────────────────────────────────────────────────────────────────
+36|❯ 
+37|  owner text below
+38|────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=36 col=3 size=80x40
+
+===== box-cases-w80x40-below-line: review-paste, 80x40: `below` the owner's text on the row under the caret, `bullet` a draft ending in a row that is one mark, `after` the owner's text after the caret, `bang` shell mode
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|                                                            ◐ medium · /effort
+32|────────────────────────────────────────────────────────────────────────────────
+33|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another
+34|  agent, not your owner): read the pasted message below and handle it as that
+35|  agent's request. Reply with commandos send_message; when done, call
+36|  ack_message A1B2C3D4E5F60718.
+37|  owner text below
+38|────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=36 col=32 size=80x40
+
+===== box-cases-w80x40-below-whole: review-paste, 80x40: `below` the owner's text on the row under the caret, `bullet` a draft ending in a row that is one mark, `after` the owner's text after the caret, `bang` shell mode
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|                                                            ◐ medium · /effort
+32|────────────────────────────────────────────────────────────────────────────────
+33|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another
+34|  agent, not your owner): read the pasted message below and handle it as that
+35|  agent's request. Reply with commandos send_message; when done, call
+36|  ack_message A1B2C3D4E5F60718.[Pasted text #1 +3 lines]
+37|  owner text below
+38|────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=36 col=57 size=80x40
+
+===== box-cases-w80x40-cleared1: review-paste, 80x40: `below` the owner's text on the row under the caret, `bullet` a draft ending in a row that is one mark, `after` the owner's text after the caret, `bang` shell mode
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|                                                            ◐ medium · /effort
+36|────────────────────────────────────────────────────────────────────────────────
+37|❯ 
+38|────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=37 col=3 size=80x40
+
+===== box-cases-w80x40-bullet-before: review-paste, 80x40: `below` the owner's text on the row under the caret, `bullet` a draft ending in a row that is one mark, `after` the owner's text after the caret, `bang` shell mode
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|                                                            ◐ medium · /effort
+35|────────────────────────────────────────────────────────────────────────────────
+36|❯ note to self
+37|  -
+38|────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=37 col=5 size=80x40
+
+===== box-cases-w80x40-bullet-line: review-paste, 80x40: `below` the owner's text on the row under the caret, `bullet` a draft ending in a row that is one mark, `after` the owner's text after the caret, `bang` shell mode
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|                                                            ◐ medium · /effort
+32|────────────────────────────────────────────────────────────────────────────────
+33|❯ note to self
+34|  - CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another
+35|  agent, not your owner): read the pasted message below and handle it as that
+36|  agent's request. Reply with commandos send_message; when done, call
+37|  ack_message A1B2C3D4E5F60718.
+38|────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=37 col=32 size=80x40
+
+===== box-cases-w80x40-bullet-whole: review-paste, 80x40: `below` the owner's text on the row under the caret, `bullet` a draft ending in a row that is one mark, `after` the owner's text after the caret, `bang` shell mode
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|                                                            ◐ medium · /effort
+32|────────────────────────────────────────────────────────────────────────────────
+33|❯ note to self
+34|  - CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another
+35|  agent, not your owner): read the pasted message below and handle it as that
+36|  agent's request. Reply with commandos send_message; when done, call
+37|  ack_message A1B2C3D4E5F60718.[Pasted text #2 +3 lines]
+38|────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=37 col=57 size=80x40
+
+===== box-cases-w80x40-cleared2: review-paste, 80x40: `below` the owner's text on the row under the caret, `bullet` a draft ending in a row that is one mark, `after` the owner's text after the caret, `bang` shell mode
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|                                                            ◐ medium · /effort
+36|────────────────────────────────────────────────────────────────────────────────
+37|❯ 
+38|────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=37 col=3 size=80x40
+
+===== box-cases-w80x40-after-before: review-paste, 80x40: `below` the owner's text on the row under the caret, `bullet` a draft ending in a row that is one mark, `after` the owner's text after the caret, `bang` shell mode
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|                                                            ◐ medium · /effort
+36|────────────────────────────────────────────────────────────────────────────────
+37|❯ tail text
+38|────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=37 col=3 size=80x40
+
+===== box-cases-w80x40-after-line: review-paste, 80x40: `below` the owner's text on the row under the caret, `bullet` a draft ending in a row that is one mark, `after` the owner's text after the caret, `bang` shell mode
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|                                                            ◐ medium · /effort
+33|────────────────────────────────────────────────────────────────────────────────
+34|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another
+35|  agent, not your owner): read the pasted message below and handle it as that
+36|  agent's request. Reply with commandos send_message; when done, call
+37|  ack_message A1B2C3D4E5F60718.tail text
+38|────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=37 col=32 size=80x40
+
+===== box-cases-w80x40-after-whole: review-paste, 80x40: `below` the owner's text on the row under the caret, `bullet` a draft ending in a row that is one mark, `after` the owner's text after the caret, `bang` shell mode
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|                                                            ◐ medium · /effort
+33|────────────────────────────────────────────────────────────────────────────────
+34|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another
+35|  agent, not your owner): read the pasted message below and handle it as that
+36|  agent's request. Reply with commandos send_message; when done, call
+37|  ack_message A1B2C3D4E5F60718.[Pasted text #3 +3 lines]tail text
+38|────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=37 col=57 size=80x40
+
+===== box-cases-w80x40-cleared3: review-paste, 80x40: `below` the owner's text on the row under the caret, `bullet` a draft ending in a row that is one mark, `after` the owner's text after the caret, `bang` shell mode
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|                                                            ◐ medium · /effort
+36|────────────────────────────────────────────────────────────────────────────────
+37|❯ 
+38|────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=37 col=3 size=80x40
+
+===== box-cases-w80x40-bang-typed: review-paste, 80x40: `below` the owner's text on the row under the caret, `bullet` a draft ending in a row that is one mark, `after` the owner's text after the caret, `bang` shell mode
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|                                                            ◐ medium · /effort
+37|────────────────────────────────────────────────────────────────────────────────
+38|! 
+39|────────────────────────────────────────────────────────────────────────────────
+40|  paste again to expand
+cursor: row=38 col=3 size=80x40
+
+===== box-cases-w80x40-bang-before: review-paste, 80x40: `below` the owner's text on the row under the caret, `bullet` a draft ending in a row that is one mark, `after` the owner's text after the caret, `bang` shell mode
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|                                                            ◐ medium · /effort
+37|────────────────────────────────────────────────────────────────────────────────
+38|! 
+39|────────────────────────────────────────────────────────────────────────────────
+40|  paste again to expand
+cursor: row=38 col=3 size=80x40
+
+===== box-cases-w80x40-bang-line: review-paste, 80x40: `below` the owner's text on the row under the caret, `bullet` a draft ending in a row that is one mark, `after` the owner's text after the caret, `bang` shell mode
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|                                                            ◐ medium · /effort
+34|────────────────────────────────────────────────────────────────────────────────
+35|! CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another
+36|  agent, not your owner): read the pasted message below and handle it as that
+37|  agent's request. Reply with commandos send_message; when done, call
+38|  ack_message A1B2C3D4E5F60718.
+39|────────────────────────────────────────────────────────────────────────────────
+40|  paste again to expand
+cursor: row=38 col=32 size=80x40
+
+===== box-cases-w80x40-bang-whole: review-paste, 80x40: `below` the owner's text on the row under the caret, `bullet` a draft ending in a row that is one mark, `after` the owner's text after the caret, `bang` shell mode
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|                                                            ◐ medium · /effort
+34|────────────────────────────────────────────────────────────────────────────────
+35|! CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another
+36|  agent, not your owner): read the pasted message below and handle it as that
+37|  agent's request. Reply with commandos send_message; when done, call
+38|  ack_message A1B2C3D4E5F60718.[Pasted text #4 +3 lines]
+39|────────────────────────────────────────────────────────────────────────────────
+40|  paste again to expand
+cursor: row=38 col=57 size=80x40
+
+===== rotation-w58x20-req-before: review-paste, a 2x2 cell: `req` the rotation's handoff request (one line of 508 characters; the box shows its last 5 rows), `cont` its Continue line
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts
+08|▎ automatically. Claude checks each tool call for risky
+09|▎ actions and prompt injection before executing, runs the
+10|▎ ones it assesses as lower-risk, and blocks the rest.
+11|▎ https://code.claude.com/docs/en/permission-modes
+12|
+13|
+14|
+15|                                      ◐ medium · /effort
+16|──────────────────────────────────────────────────────────
+17|❯ 
+18|──────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  ⏵⏵ auto mode on (shift+tab to cycle) · ← for agents
+cursor: row=17 col=3 size=58x20
+
+===== rotation-w58x20-req-whole: review-paste, a 2x2 cell: `req` the rotation's handoff request (one line of 508 characters; the box shows its last 5 rows), `cont` its Continue line
+01| ▐▛███▛█   Claude Code v2.1.296
+02|▝▜██████▀  Opus 5.5 · API Usage Billing
+03| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+04|
+05|▎ Auto mode is now Claude Code's default permission mode.
+06|▎ Auto mode lets Claude handle permission prompts
+07|▎ automatically. Claude checks each tool call for risky
+08|▎ actions and prompt injection before executing, runs the
+09|▎ ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|                                      ◐ medium · /effort
+12|──────────────────────────────────────────────────────────
+13|❯ 0f1e2d3c4b5a6978 and a line COMMANDOS-HANDOFF-END
+14|  0f1e2d3c4b5a6978: the goal, what is done, what is in
+15|  progress, the next steps, the key files and decisions,
+16|  and open questions. End the handoff with one line
+17|  STATUS: working, STATUS: done or STATUS: blocked.
+18|──────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=17 col=52 size=58x20
+
+===== rotation-w58x20-cleared: review-paste, a 2x2 cell: `req` the rotation's handoff request (one line of 508 characters; the box shows its last 5 rows), `cont` its Continue line
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts
+08|▎ automatically. Claude checks each tool call for risky
+09|▎ actions and prompt injection before executing, runs the
+10|▎ ones it assesses as lower-risk, and blocks the rest.
+11|▎ https://code.claude.com/docs/en/permission-modes
+12|
+13|
+14|
+15|                                      ◐ medium · /effort
+16|──────────────────────────────────────────────────────────
+17|❯ 
+18|──────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  ⏵⏵ auto mode on (shift+tab to cycle) · ← for agents
+cursor: row=17 col=3 size=58x20
+
+===== rotation-w58x20-cont-before: review-paste, a 2x2 cell: `req` the rotation's handoff request (one line of 508 characters; the box shows its last 5 rows), `cont` its Continue line
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts
+08|▎ automatically. Claude checks each tool call for risky
+09|▎ actions and prompt injection before executing, runs the
+10|▎ ones it assesses as lower-risk, and blocks the rest.
+11|▎ https://code.claude.com/docs/en/permission-modes
+12|
+13|
+14|
+15|                                      ◐ medium · /effort
+16|──────────────────────────────────────────────────────────
+17|❯ 
+18|──────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  ⏵⏵ auto mode on (shift+tab to cycle) · ← for agents
+cursor: row=17 col=3 size=58x20
+
+===== rotation-w58x20-cont-whole: review-paste, a 2x2 cell: `req` the rotation's handoff request (one line of 508 characters; the box shows its last 5 rows), `cont` its Continue line
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts
+08|▎ automatically. Claude checks each tool call for risky
+09|▎ actions and prompt injection before executing, runs the
+10|▎ ones it assesses as lower-risk, and blocks the rest.
+11|▎ https://code.claude.com/docs/en/permission-modes
+12|
+13|
+14|                                      ◐ medium · /effort
+15|──────────────────────────────────────────────────────────
+16|❯ CommandOS rotation 0f1e2d3c4b5a6978: Continue with the
+17|  next step from the handoff.
+18|──────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=17 col=30 size=58x20
+
+===== rotation-w80x20-req-before: review-paste, 80x20: `req` the rotation's handoff request, `cont` its Continue line
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|                                                            ◐ medium · /effort
+16|────────────────────────────────────────────────────────────────────────────────
+17|❯ 
+18|────────────────────────────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  ⏵⏵ auto mode on (shift+tab to cycle) · ← for agents
+cursor: row=17 col=3 size=80x20
+
+===== rotation-w80x20-req-whole: review-paste, 80x20: `req` the rotation's handoff request, `cont` its Continue line
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|                                                            ◐ medium · /effort
+12|────────────────────────────────────────────────────────────────────────────────
+13|❯ line COMMANDOS-HANDOFF-BEGIN 0f1e2d3c4b5a6978 and a line
+14|  COMMANDOS-HANDOFF-END 0f1e2d3c4b5a6978: the goal, what is done, what is in
+15|  progress, the next steps, the key files and decisions, and open questions.
+16|  End the handoff with one line STATUS: working, STATUS: done or STATUS:
+17|  blocked.
+18|────────────────────────────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=17 col=11 size=80x20
+
+===== rotation-w80x20-cleared: review-paste, 80x20: `req` the rotation's handoff request, `cont` its Continue line
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|                                                            ◐ medium · /effort
+16|────────────────────────────────────────────────────────────────────────────────
+17|❯ 
+18|────────────────────────────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  ⏵⏵ auto mode on (shift+tab to cycle) · ← for agents
+cursor: row=17 col=3 size=80x20
+
+===== rotation-w80x20-cont-before: review-paste, 80x20: `req` the rotation's handoff request, `cont` its Continue line
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|                                                            ◐ medium · /effort
+16|────────────────────────────────────────────────────────────────────────────────
+17|❯ 
+18|────────────────────────────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  ⏵⏵ auto mode on (shift+tab to cycle) · ← for agents
+cursor: row=17 col=3 size=80x20
+
+===== rotation-w80x20-cont-whole: review-paste, 80x20: `req` the rotation's handoff request, `cont` its Continue line
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|                                                            ◐ medium · /effort
+15|────────────────────────────────────────────────────────────────────────────────
+16|❯ CommandOS rotation 0f1e2d3c4b5a6978: Continue with the next step from the
+17|  handoff.
+18|────────────────────────────────────────────────────────────────────────────────
+19|  Haiku 5.5 | repo | ctx 93%
+20|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=17 col=11 size=80x20
+
+===== hidden-draft-w115x16-draft-typed: review-paste, 115x16: `hidden` the write after a draft of two lines and a line break; Claude's 3-row box then shows exactly the write, the draft scrolled out above it
+01| ▐▛███▛█   Claude Code v2.1.296
+02|▝▜██████▀  Opus 5.5 · API Usage Billing
+03| ▝▝   ▝▝   /…/a-folder-name-of-the-very-same-lengt/scratchpad/review-paste/work
+04|
+05|▎ Auto mode is now Claude Code's default permission mode.
+06|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks each tool call for risky actions and
+07|▎ prompt injection before executing, runs the ones it assesses as lower-risk, and blocks the rest.
+08|▎ https://code.claude.com/docs/en/permission-modes
+09|                                                                                               ◐ medium · /effort
+10|───────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+11|❯ note line one
+12|  note line two
+13|
+14|───────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+15|  Haiku 5.5 | repo | ctx 93%
+16|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=13 col=3 size=115x16
+
+===== hidden-draft-w115x16-hidden-before: review-paste, 115x16: `hidden` the write after a draft of two lines and a line break; Claude's 3-row box then shows exactly the write, the draft scrolled out above it
+01| ▐▛███▛█   Claude Code v2.1.296
+02|▝▜██████▀  Opus 5.5 · API Usage Billing
+03| ▝▝   ▝▝   /…/a-folder-name-of-the-very-same-lengt/scratchpad/review-paste/work
+04|
+05|▎ Auto mode is now Claude Code's default permission mode.
+06|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks each tool call for risky actions and
+07|▎ prompt injection before executing, runs the ones it assesses as lower-risk, and blocks the rest.
+08|▎ https://code.claude.com/docs/en/permission-modes
+09|                                                                                               ◐ medium · /effort
+10|───────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+11|❯ note line one
+12|  note line two
+13|
+14|───────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+15|  Haiku 5.5 | repo | ctx 93%
+16|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=13 col=3 size=115x16
+
+===== hidden-draft-w115x16-hidden-line: review-paste, 115x16: `hidden` the write after a draft of two lines and a line break; Claude's 3-row box then shows exactly the write, the draft scrolled out above it
+01| ▐▛███▛█   Claude Code v2.1.296
+02|▝▜██████▀  Opus 5.5 · API Usage Billing
+03| ▝▝   ▝▝   /…/a-folder-name-of-the-very-same-lengt/scratchpad/review-paste/work
+04|
+05|▎ Auto mode is now Claude Code's default permission mode.
+06|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks each tool call for risky actions and
+07|▎ prompt injection before executing, runs the ones it assesses as lower-risk, and blocks the rest.
+08|▎ https://code.claude.com/docs/en/permission-modes
+09|                                                                                               ◐ medium · /effort
+10|───────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+11|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another agent, not your owner): read the pasted
+12|  message below and handle it as that agent's request. Reply with commandos send_message; when done, call
+13|  ack_message A1B2C3D4E5F60718.
+14|───────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+15|  Haiku 5.5 | repo | ctx 93%
+16|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=13 col=32 size=115x16
+
+===== hidden-draft-w115x16-hidden-whole: review-paste, 115x16: `hidden` the write after a draft of two lines and a line break; Claude's 3-row box then shows exactly the write, the draft scrolled out above it
+01| ▐▛███▛█   Claude Code v2.1.296
+02|▝▜██████▀  Opus 5.5 · API Usage Billing
+03| ▝▝   ▝▝   /…/a-folder-name-of-the-very-same-lengt/scratchpad/review-paste/work
+04|
+05|▎ Auto mode is now Claude Code's default permission mode.
+06|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks each tool call for risky actions and
+07|▎ prompt injection before executing, runs the ones it assesses as lower-risk, and blocks the rest.
+08|▎ https://code.claude.com/docs/en/permission-modes
+09|                                                                                               ◐ medium · /effort
+10|───────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+11|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another agent, not your owner): read the pasted
+12|  message below and handle it as that agent's request. Reply with commandos send_message; when done, call
+13|  ack_message A1B2C3D4E5F60718.[Pasted text #1 +3 lines]
+14|───────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+15|  Haiku 5.5 | repo | ctx 93%
+16|  paste again to expand
+cursor: row=13 col=57 size=115x16
+
+===== named-w80x40-named-idle: review-paste, a named session (`--name`, the name made up and replaced at equal length): Claude writes the name into the box's top rule; `named` a clean delivery
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|                                                            ◐ medium · /effort
+36|────────────────────────────────────────────────────────────────── paste-probe ─
+37|❯ 
+38|────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  ⏵⏵ auto mode on (shift+tab to cycle) · ← for agents
+cursor: row=37 col=3 size=80x40
+
+===== named-w80x40-named-before: review-paste, a named session (`--name`, the name made up and replaced at equal length): Claude writes the name into the box's top rule; `named` a clean delivery
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|                                                            ◐ medium · /effort
+36|────────────────────────────────────────────────────────────────── paste-probe ─
+37|❯ 
+38|────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  ⏵⏵ auto mode on (shift+tab to cycle) · ← for agents
+cursor: row=37 col=3 size=80x40
+
+===== named-w80x40-named-line: review-paste, a named session (`--name`, the name made up and replaced at equal length): Claude writes the name into the box's top rule; `named` a clean delivery
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|                                                            ◐ medium · /effort
+33|────────────────────────────────────────────────────────────────── paste-probe ─
+34|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another
+35|  agent, not your owner): read the pasted message below and handle it as that
+36|  agent's request. Reply with commandos send_message; when done, call
+37|  ack_message A1B2C3D4E5F60718.
+38|────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  ⏵⏵ auto mode on (shift+tab to cycle)
+cursor: row=37 col=32 size=80x40
+
+===== named-w80x40-named-whole: review-paste, a named session (`--name`, the name made up and replaced at equal length): Claude writes the name into the box's top rule; `named` a clean delivery
+01|
+02| ▐▛███▛█   Claude Code v2.1.296
+03|▝▜██████▀  Opus 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /…/scratchpad/review-paste/work
+05|
+06|▎ Auto mode is now Claude Code's default permission mode.
+07|▎ Auto mode lets Claude handle permission prompts automatically. Claude checks
+08|▎ each tool call for risky actions and prompt injection before executing, runs
+09|▎ the ones it assesses as lower-risk, and blocks the rest.
+10|▎ https://code.claude.com/docs/en/permission-modes
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|                                                            ◐ medium · /effort
+33|────────────────────────────────────────────────────────────────── paste-probe ─
+34|❯ CommandOS message A1B2C3D4E5F60718 from claude·personal·haiku (another
+35|  agent, not your owner): read the pasted message below and handle it as that
+36|  agent's request. Reply with commandos send_message; when done, call
+37|  ack_message A1B2C3D4E5F60718.[Pasted text #1 +3 lines]
+38|────────────────────────────────────────────────────────────────────────────────
+39|  Haiku 5.5 | repo | ctx 93%
+40|  paste again to expand
+cursor: row=37 col=57 size=80x40

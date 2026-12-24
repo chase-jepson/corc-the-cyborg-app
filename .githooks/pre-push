@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Pre-push gate: runs the same checks CI used to, locally.
+# Enable once per clone:  git config core.hooksPath .githooks
+set -euo pipefail
+exec "$(git rev-parse --show-toplevel)/Scripts/gate.sh"

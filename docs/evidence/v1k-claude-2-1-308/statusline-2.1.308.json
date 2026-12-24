@@ -1,0 +1,266 @@
+{
+ "note": "Every status-line stdin of every run (mock model and isolated): key paths and value types, against the committed 2.1.303 key types (statusline-2.1.303.json). The real projection: main 8f398e3b's StatusLineProjection.line → SignalSpoolReader on every sample.",
+ "key_types": {
+  "context_window": [
+   "dict"
+  ],
+  "context_window.context_window_size": [
+   "int"
+  ],
+  "context_window.current_usage": [
+   "dict",
+   "null"
+  ],
+  "context_window.current_usage.cache_creation_input_tokens": [
+   "int"
+  ],
+  "context_window.current_usage.cache_read_input_tokens": [
+   "int"
+  ],
+  "context_window.current_usage.input_tokens": [
+   "int"
+  ],
+  "context_window.current_usage.output_tokens": [
+   "int"
+  ],
+  "context_window.remaining_percentage": [
+   "int",
+   "null"
+  ],
+  "context_window.total_input_tokens": [
+   "int"
+  ],
+  "context_window.total_output_tokens": [
+   "int"
+  ],
+  "context_window.used_percentage": [
+   "int",
+   "null"
+  ],
+  "cost": [
+   "dict"
+  ],
+  "cost.total_api_duration_ms": [
+   "int"
+  ],
+  "cost.total_cost_usd": [
+   "float",
+   "int"
+  ],
+  "cost.total_duration_ms": [
+   "int"
+  ],
+  "cost.total_lines_added": [
+   "int"
+  ],
+  "cost.total_lines_removed": [
+   "int"
+  ],
+  "cwd": [
+   "str"
+  ],
+  "effort": [
+   "dict"
+  ],
+  "effort.level": [
+   "str"
+  ],
+  "exceeds_200k_tokens": [
+   "bool"
+  ],
+  "fast_mode": [
+   "bool"
+  ],
+  "model": [
+   "dict"
+  ],
+  "model.display_name": [
+   "str"
+  ],
+  "model.id": [
+   "str"
+  ],
+  "output_style": [
+   "dict"
+  ],
+  "output_style.name": [
+   "str"
+  ],
+  "prompt_cache": [
+   "dict"
+  ],
+  "prompt_cache.cache_write_tokens": [
+   "int"
+  ],
+  "prompt_cache.caching_observed": [
+   "bool"
+  ],
+  "prompt_cache.expected_rebuilds": [
+   "int"
+  ],
+  "prompt_cache.expires_at": [
+   "int"
+  ],
+  "prompt_cache.hit_ratio": [
+   "float"
+  ],
+  "prompt_cache.last_miss_at": [
+   "null"
+  ],
+  "prompt_cache.last_miss_cause": [
+   "null"
+  ],
+  "prompt_cache.miss_causes": [
+   "dict"
+  ],
+  "prompt_cache.miss_recache_tokens": [
+   "int"
+  ],
+  "prompt_cache.misses": [
+   "int"
+  ],
+  "prompt_cache.recache_tokens_if_cold": [
+   "int",
+   "null"
+  ],
+  "prompt_cache.requests": [
+   "int"
+  ],
+  "prompt_cache.ttl": [
+   "str"
+  ],
+  "prompt_cache.warm": [
+   "bool"
+  ],
+  "prompt_id": [
+   "str"
+  ],
+  "session_id": [
+   "str"
+  ],
+  "thinking": [
+   "dict"
+  ],
+  "thinking.enabled": [
+   "bool"
+  ],
+  "transcript_path": [
+   "str"
+  ],
+  "version": [
+   "str"
+  ],
+  "workspace": [
+   "dict"
+  ],
+  "workspace.added_dirs": [
+   "list"
+  ],
+  "workspace.current_dir": [
+   "str"
+  ],
+  "workspace.project_dir": [
+   "str"
+  ]
+ },
+ "paths_2_1_303": 52,
+ "paths_2_1_308": 52,
+ "added_vs_2_1_303": [],
+ "removed_vs_2_1_303": [],
+ "type_changes": {},
+ "used_percentage_mock_2_1_303": [
+  null,
+  7,
+  7,
+  7,
+  0,
+  null
+ ],
+ "used_percentage_mock_2_1_308": [
+  null,
+  7,
+  7,
+  7,
+  0,
+  null
+ ],
+ "used_percentage_over_mock_session": [
+  {
+   "t": 0.2,
+   "session_id": "00000000-0000-4000-8000-000000000003",
+   "used_percentage": null,
+   "real_projection": {
+    "used": null,
+    "window": 1000000,
+    "context": null,
+    "missing": []
+   }
+  },
+  {
+   "t": 0.9,
+   "session_id": "00000000-0000-4000-8000-000000000003",
+   "used_percentage": 7,
+   "real_projection": {
+    "used": 7,
+    "window": 1000000,
+    "context": 69578,
+    "missing": []
+   }
+  },
+  {
+   "t": 1.4,
+   "session_id": "00000000-0000-4000-8000-000000000003",
+   "used_percentage": 7,
+   "real_projection": {
+    "used": 7,
+    "window": 1000000,
+    "context": 72578,
+    "missing": []
+   }
+  },
+  {
+   "t": 13.5,
+   "session_id": "00000000-0000-4000-8000-000000000003",
+   "used_percentage": 7,
+   "real_projection": {
+    "used": 7,
+    "window": 1000000,
+    "context": 74578,
+    "missing": []
+   }
+  },
+  {
+   "t": 33.6,
+   "session_id": "00000000-0000-4000-8000-000000000003",
+   "used_percentage": 0,
+   "real_projection": {
+    "used": 0,
+    "window": 1000000,
+    "context": 0,
+    "missing": []
+   }
+  },
+  {
+   "t": 38.2,
+   "session_id": "00000000-0000-4000-8000-000000000012",
+   "used_percentage": null,
+   "real_projection": {
+    "used": null,
+    "window": 1000000,
+    "context": null,
+    "missing": []
+   }
+  }
+ ],
+ "real_projection_all_runs": {
+  "samples": 170,
+  "with_missing_fields": 0,
+  "unreadable": 0,
+  "windows": [
+   1000000
+  ],
+  "versions": [
+   "2.1.308"
+  ]
+ }
+}

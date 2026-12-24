@@ -1,0 +1,52 @@
+{
+  "artifactHashes" : {
+    "messaging-canary-records" : "b66b9529bdc6408f10dd9c66991a6a2192c4024bac2aa6850908e4e5314b9f84",
+    "usage-plan-sha256" : "de3ee54d183f8510be2bb6392fe7c7173ef1da5e90aa0af5a0900fc0b187c5ad"
+  },
+  "result" : {
+    "assertions" : [
+      {
+        "evidenceSHA256" : "16374b30a5229a1e4958374a0b71ddd3ac848c7c91b43979df8415e2e2c6d9c4",
+        "name" : "claude-work->codex-personal[idle]",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "03650bc978b33de7d9e922ec4d8a7fa864753f795827e76d8db22c5567f106fd",
+        "name" : "claude-work->codex-work[idle]",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "b1f99b81864ee6cffca2f1e946131f9c4178f8bb14697acef355854d673fd894",
+        "name" : "codex-personal->codex-work[idle]",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "aeaa06dabc077911778a0869440dbd08d43729a335de1c4d1c1e99dee23742cb",
+        "name" : "codex-work->codex-personal[idle]",
+        "passed" : true
+      }
+    ],
+    "constraints" : [
+
+    ],
+    "finishedAt" : "2026-08-23T01:09:10Z",
+    "negativeControl" : {
+      "evidenceSHA256" : "3dfeab2123ad1903daa7868bcff185bbc650f87e0c4d0fd3f66833bc1e32ca2f",
+      "name" : "negative-control-gate-off-blocks-every-cell",
+      "passed" : true
+    },
+    "proofID" : "messaging",
+    "requirementIDs" : [
+      "messaging-live-canary-self-pairs"
+    ],
+    "revision" : "1",
+    "sourceRevision" : "8bb1c9b93f68e77377ad31fd2e4c7e5443b05ab8",
+    "startedAt" : "2026-08-23T01:07:00Z",
+    "toolVersions" : {
+      "claude" : "2.1.238",
+      "codex" : "0.148.0",
+      "proof" : "messaging"
+    },
+    "verdict" : "accepted"
+  }
+}

@@ -1,0 +1,6644 @@
+{
+ "note": "K12 (new on 2.1.310, after the 2.1.309 changelog's ctrl+enter fix): the owner's send-now key (chat:sendNow: ctrl+enter, sent by a CommandOS pane as CSI 13;5u once Claude pushed kitty flags 5, and ctrl+x ctrl+s, CSI 120;5u CSI 115;5u) and Enter as the control, pressed while the turn's sleep 12 tool runs (busy), before the turn's first response (early: the stand-in holds it 5 s) and while the prompt's UserPromptSubmit hook runs (hooks: a one-shot 3 s hook), on the K6 stand-in session. hooks and records: prompt ids as P1, P2, … in order of first use. pane: main 1a031635's AgentPaneSignals fed the run's timeline (the owner's keys as PaneInputClassifier reads them, the hook lines, the transcript lines at their arrival times), drained after each event; final = 15 s after the last event, with a message write's holds, also with ClaudeBoxLook seeing the box empty.",
+ "runs": {
+  "k12-enter-busy": {
+   "probe": {
+    "when": "busy",
+    "key": "\r",
+    "files": {}
+   },
+   "hooks": [
+    {
+     "t": 0.2,
+     "event": "SessionStart",
+     "prompt": null
+    },
+    {
+     "t": 0.24,
+     "event": "UserPromptSubmit",
+     "prompt": "P1",
+     "prompt_head": "CommandOS probe: do these steps in order. 1) Cal"
+    },
+    {
+     "t": 0.35,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "ToolSearch",
+     "command": null
+    },
+    {
+     "t": 0.37,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "ToolSearch",
+     "command": null
+    },
+    {
+     "t": 0.41,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "mcp__v1probe__ping",
+     "command": null
+    },
+    {
+     "t": 0.48,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "mcp__v1probe__ping",
+     "command": null
+    },
+    {
+     "t": 0.52,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 3"
+    },
+    {
+     "t": 0.52,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 30"
+    },
+    {
+     "t": 0.93,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 3"
+    },
+    {
+     "t": 0.93,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 30"
+    },
+    {
+     "t": 0.96,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 12"
+    },
+    {
+     "t": 3.36,
+     "event": "UserPromptSubmit",
+     "prompt": "P1",
+     "prompt_head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "t": 13.02,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 12"
+    },
+    {
+     "t": 13.05,
+     "event": "UserPromptSubmit",
+     "prompt": "P1",
+     "prompt_head": "<task-notification>\n<task-id>taskFAKE10</task-id>"
+    },
+    {
+     "t": 13.09,
+     "event": "Stop",
+     "prompt": "P1",
+     "reply": "owner-ok",
+     "background_tasks": 1
+    },
+    {
+     "t": 35.36,
+     "event": "SessionEnd",
+     "prompt": "P2"
+    }
+   ],
+   "records": [
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": "typed",
+     "origin": "human",
+     "head": "CommandOS probe: do these steps in order. 1) Cal"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use ToolSearch>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use mcp__v1probe__ping>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<task-notification>\n<task-id>taskFAKE10</task-id>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "remove",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "type": "queue-operation",
+     "sub": "remove",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<task-notification>\n<task-id>taskFAKE10</task-id>"
+    },
+    {
+     "type": "attachment",
+     "sub": "queued_command",
+     "prompt": null,
+     "promptSource": null,
+     "origin": "human",
+     "head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "type": "attachment",
+     "sub": "queued_command",
+     "prompt": null,
+     "promptSource": null,
+     "origin": "task-notification",
+     "head": "<task-notification>\n<task-id>taskFAKE10</task-id>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "owner-ok"
+    },
+    {
+     "type": "system",
+     "sub": "turn_duration",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": ""
+    },
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<task-notification>\n<task-id>taskFAKE15</task-id>"
+    }
+   ],
+   "pane": {
+    "steps": [
+     {
+      "t": 0.2,
+      "event": "hook SessionStart ",
+      "state": "atPrompt",
+      "settle": "settled",
+      "turn_open": false,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.24,
+      "event": "hook UserPromptSubmit P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.28,
+      "event": "tx mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.28,
+      "event": "tx permission-mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.35,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.37,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx file-history-snapshot/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx file-history-snapshot/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx atis-latch/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx api-request-shape/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx last-prompt/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx permission-mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx atis-latch/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.41,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.48,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.5,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.5,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.5,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.5,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.5,
+      "event": "tx api-request-shape/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.5,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.5,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.5,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.5,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.5,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.5,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.5,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.5,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.5,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.5,
+      "event": "tx last-prompt/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.5,
+      "event": "tx mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.5,
+      "event": "tx permission-mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.5,
+      "event": "tx atis-latch/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.52,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.52,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.61,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.61,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.61,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.93,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.93,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.96,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 1.09,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 1.09,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 1.09,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 1.09,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 1.09,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 1.09,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.34,
+      "event": "input enter",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.36,
+      "event": "hook UserPromptSubmit P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 1
+     },
+     {
+      "t": 3.49,
+      "event": "tx queue-operation/enqueue",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 4.03,
+      "event": "tx queue-operation/enqueue",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 13.02,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 13.05,
+      "event": "hook UserPromptSubmit P1",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 13.09,
+      "event": "hook Stop P1",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 13.15,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 13.15,
+      "event": "tx queue-operation/remove",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 13.15,
+      "event": "tx queue-operation/remove",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 13.15,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 13.15,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 13.15,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 13.15,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 13.15,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 13.15,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 13.15,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 13.15,
+      "event": "tx system/stop_hook_summary",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 13.15,
+      "event": "tx system/turn_duration",
+      "state": "atPrompt",
+      "settle": "settled",
+      "turn_open": false,
+      "owner_proven_prompts": 0
+     }
+    ],
+    "final": {
+     "message_holds": "[]",
+     "settle": "settled",
+     "state": "atPrompt",
+     "t": 28.1515,
+     "turn_open": false,
+     "unsent_input": "nil"
+    },
+    "final_with_empty_box_look": {
+     "message_holds": "[]",
+     "unsent_input": "nil"
+    }
+   }
+  },
+  "k12-ctrlenter-busy": {
+   "probe": {
+    "when": "busy",
+    "key": "\u001b[13;5u",
+    "files": {}
+   },
+   "hooks": [
+    {
+     "t": 0.2,
+     "event": "SessionStart",
+     "prompt": null
+    },
+    {
+     "t": 0.24,
+     "event": "UserPromptSubmit",
+     "prompt": "P1",
+     "prompt_head": "CommandOS probe: do these steps in order. 1) Cal"
+    },
+    {
+     "t": 0.34,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "ToolSearch",
+     "command": null
+    },
+    {
+     "t": 0.37,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "ToolSearch",
+     "command": null
+    },
+    {
+     "t": 0.4,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "mcp__v1probe__ping",
+     "command": null
+    },
+    {
+     "t": 0.44,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "mcp__v1probe__ping",
+     "command": null
+    },
+    {
+     "t": 0.49,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 30"
+    },
+    {
+     "t": 0.49,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 3"
+    },
+    {
+     "t": 0.85,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 30"
+    },
+    {
+     "t": 0.85,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 3"
+    },
+    {
+     "t": 0.88,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 12"
+    },
+    {
+     "t": 3.31,
+     "event": "UserPromptSubmit",
+     "prompt": "P1",
+     "prompt_head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "t": 4.96,
+     "event": "Stop",
+     "prompt": "P2",
+     "reply": "owner-ok",
+     "background_tasks": 2
+    },
+    {
+     "t": 5.0,
+     "event": "UserPromptSubmit",
+     "prompt": "P3",
+     "prompt_head": "<task-notification>\n<task-id>taskFAKE11</task-id>"
+    },
+    {
+     "t": 5.04,
+     "event": "Stop",
+     "prompt": "P3",
+     "reply": "owner-ok",
+     "background_tasks": 2
+    },
+    {
+     "t": 27.24,
+     "event": "SessionEnd",
+     "prompt": "P4"
+    }
+   ],
+   "records": [
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": "typed",
+     "origin": "human",
+     "head": "CommandOS probe: do these steps in order. 1) Cal"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use ToolSearch>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use mcp__v1probe__ping>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<task-notification>\n<task-id>taskFAKE11</task-id>"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "dequeue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": ""
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P2",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P2",
+     "promptSource": "queued",
+     "origin": "human",
+     "head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "owner-ok"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "dequeue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": ""
+    },
+    {
+     "type": "system",
+     "sub": "turn_duration",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": ""
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P3",
+     "promptSource": "system",
+     "origin": "task-notification",
+     "head": "<task-notification>\n<task-id>taskFAKE11</task-id>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "owner-ok"
+    },
+    {
+     "type": "system",
+     "sub": "turn_duration",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": ""
+    },
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<task-notification>\n<task-id>taskFAKE8</task-id>"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<task-notification>\n<task-id>taskFAKE3</task-id>"
+    }
+   ],
+   "pane": {
+    "steps": [
+     {
+      "t": 0.2,
+      "event": "hook SessionStart ",
+      "state": "atPrompt",
+      "settle": "settled",
+      "turn_open": false,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.24,
+      "event": "hook UserPromptSubmit P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.28,
+      "event": "tx mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.28,
+      "event": "tx permission-mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.34,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.37,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx file-history-snapshot/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx file-history-snapshot/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx atis-latch/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx api-request-shape/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx last-prompt/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx permission-mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx atis-latch/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.4,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.44,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx api-request-shape/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx last-prompt/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx permission-mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.49,
+      "event": "tx atis-latch/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.85,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.85,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.89,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.98,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.98,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.98,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.98,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.98,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.98,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.28,
+      "event": "input key",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.31,
+      "event": "hook UserPromptSubmit P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx queue-operation/enqueue",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.97,
+      "event": "tx queue-operation/enqueue",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 4.96,
+      "event": "hook Stop P2",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.0,
+      "event": "hook UserPromptSubmit P3",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.04,
+      "event": "hook Stop P3",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.04,
+      "event": "tx queue-operation/dequeue",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.04,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.04,
+      "event": "tx file-history-snapshot/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.04,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.04,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.04,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.04,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.04,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.04,
+      "event": "tx queue-operation/dequeue",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.04,
+      "event": "tx system/stop_hook_summary",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.04,
+      "event": "tx system/turn_duration",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.04,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.04,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.04,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.15,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.15,
+      "event": "tx system/stop_hook_summary",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.15,
+      "event": "tx system/turn_duration",
+      "state": "userDrafting",
+      "settle": "settled",
+      "turn_open": false,
+      "owner_proven_prompts": 0
+     }
+    ],
+    "final": {
+     "message_holds": "[AgentSignalsCore.InjectionHold.userDraft]",
+     "settle": "settled",
+     "state": "userDrafting",
+     "t": 20.1503,
+     "turn_open": false,
+     "unsent_input": "Optional(AgentSignalsCore.UnsentInput.draft)"
+    },
+    "final_with_empty_box_look": {
+     "message_holds": "[AgentSignalsCore.InjectionHold.userDraft]",
+     "unsent_input": "Optional(AgentSignalsCore.UnsentInput.draft)"
+    }
+   }
+  },
+  "k12-ctrlxs-busy": {
+   "probe": {
+    "when": "busy",
+    "key": "\u001b[120;5u\u001b[115;5u",
+    "files": {}
+   },
+   "hooks": [
+    {
+     "t": 0.21,
+     "event": "SessionStart",
+     "prompt": null
+    },
+    {
+     "t": 0.24,
+     "event": "UserPromptSubmit",
+     "prompt": "P1",
+     "prompt_head": "CommandOS probe: do these steps in order. 1) Cal"
+    },
+    {
+     "t": 0.35,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "ToolSearch",
+     "command": null
+    },
+    {
+     "t": 0.38,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "ToolSearch",
+     "command": null
+    },
+    {
+     "t": 0.42,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "mcp__v1probe__ping",
+     "command": null
+    },
+    {
+     "t": 0.45,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "mcp__v1probe__ping",
+     "command": null
+    },
+    {
+     "t": 0.51,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 3"
+    },
+    {
+     "t": 0.51,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 30"
+    },
+    {
+     "t": 0.9,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 30"
+    },
+    {
+     "t": 0.91,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 3"
+    },
+    {
+     "t": 0.94,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 12"
+    },
+    {
+     "t": 3.37,
+     "event": "UserPromptSubmit",
+     "prompt": "P1",
+     "prompt_head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "t": 5.01,
+     "event": "Stop",
+     "prompt": "P2",
+     "reply": "owner-ok",
+     "background_tasks": 2
+    },
+    {
+     "t": 5.05,
+     "event": "UserPromptSubmit",
+     "prompt": "P3",
+     "prompt_head": "<task-notification>\n<task-id>taskFAKE7</task-id>"
+    },
+    {
+     "t": 5.08,
+     "event": "Stop",
+     "prompt": "P3",
+     "reply": "owner-ok",
+     "background_tasks": 2
+    },
+    {
+     "t": 27.28,
+     "event": "SessionEnd",
+     "prompt": "P4"
+    }
+   ],
+   "records": [
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": "typed",
+     "origin": "human",
+     "head": "CommandOS probe: do these steps in order. 1) Cal"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use ToolSearch>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use mcp__v1probe__ping>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<task-notification>\n<task-id>taskFAKE7</task-id>"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "dequeue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": ""
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P2",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P2",
+     "promptSource": "queued",
+     "origin": "human",
+     "head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "owner-ok"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "dequeue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": ""
+    },
+    {
+     "type": "system",
+     "sub": "turn_duration",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": ""
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P3",
+     "promptSource": "system",
+     "origin": "task-notification",
+     "head": "<task-notification>\n<task-id>taskFAKE7</task-id>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "owner-ok"
+    },
+    {
+     "type": "system",
+     "sub": "turn_duration",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": ""
+    },
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<task-notification>\n<task-id>taskFAKE12</task-id>"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<task-notification>\n<task-id>taskFAKE5</task-id>"
+    }
+   ],
+   "pane": {
+    "steps": [
+     {
+      "t": 0.21,
+      "event": "hook SessionStart ",
+      "state": "atPrompt",
+      "settle": "settled",
+      "turn_open": false,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.24,
+      "event": "hook UserPromptSubmit P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.27,
+      "event": "tx mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.27,
+      "event": "tx permission-mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.35,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx file-history-snapshot/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx file-history-snapshot/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx atis-latch/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx api-request-shape/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx last-prompt/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx permission-mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx atis-latch/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.42,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.45,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.51,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.51,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx api-request-shape/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx last-prompt/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx permission-mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.54,
+      "event": "tx atis-latch/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.9,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.91,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.94,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 1.03,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 1.03,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 1.03,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 1.03,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 1.03,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 1.03,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.32,
+      "event": "input key",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.37,
+      "event": "hook UserPromptSubmit P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.52,
+      "event": "tx queue-operation/enqueue",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 4.02,
+      "event": "tx queue-operation/enqueue",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.01,
+      "event": "hook Stop P2",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.05,
+      "event": "hook UserPromptSubmit P3",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.08,
+      "event": "hook Stop P3",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.1,
+      "event": "tx queue-operation/dequeue",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.1,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.1,
+      "event": "tx file-history-snapshot/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.1,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.1,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.1,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.1,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.1,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.1,
+      "event": "tx queue-operation/dequeue",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.1,
+      "event": "tx system/stop_hook_summary",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.1,
+      "event": "tx system/turn_duration",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.1,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.1,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.1,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.1,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.21,
+      "event": "tx system/stop_hook_summary",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.21,
+      "event": "tx system/turn_duration",
+      "state": "userDrafting",
+      "settle": "settled",
+      "turn_open": false,
+      "owner_proven_prompts": 0
+     }
+    ],
+    "final": {
+     "message_holds": "[AgentSignalsCore.InjectionHold.userDraft]",
+     "settle": "settled",
+     "state": "userDrafting",
+     "t": 20.2125,
+     "turn_open": false,
+     "unsent_input": "Optional(AgentSignalsCore.UnsentInput.draft)"
+    },
+    "final_with_empty_box_look": {
+     "message_holds": "[AgentSignalsCore.InjectionHold.userDraft]",
+     "unsent_input": "Optional(AgentSignalsCore.UnsentInput.draft)"
+    }
+   }
+  },
+  "k12-enter-early": {
+   "probe": {
+    "when": "early",
+    "key": "\r",
+    "files": {
+     "first-main-delay": "5"
+    }
+   },
+   "hooks": [
+    {
+     "t": 0.2,
+     "event": "SessionStart",
+     "prompt": null
+    },
+    {
+     "t": 0.24,
+     "event": "UserPromptSubmit",
+     "prompt": "P1",
+     "prompt_head": "CommandOS probe: do these steps in order. 1) Cal"
+    },
+    {
+     "t": 2.15,
+     "event": "UserPromptSubmit",
+     "prompt": "P1",
+     "prompt_head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "t": 5.37,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "ToolSearch",
+     "command": null
+    },
+    {
+     "t": 5.4,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "ToolSearch",
+     "command": null
+    },
+    {
+     "t": 5.44,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "mcp__v1probe__ping",
+     "command": null
+    },
+    {
+     "t": 5.47,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "mcp__v1probe__ping",
+     "command": null
+    },
+    {
+     "t": 5.5,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 30"
+    },
+    {
+     "t": 5.5,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 3"
+    },
+    {
+     "t": 5.84,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 30"
+    },
+    {
+     "t": 5.85,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 3"
+    },
+    {
+     "t": 5.88,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 12"
+    },
+    {
+     "t": 17.94,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 12"
+    },
+    {
+     "t": 17.97,
+     "event": "UserPromptSubmit",
+     "prompt": "P1",
+     "prompt_head": "<task-notification>\n<task-id>taskFAKE6</task-id>"
+    },
+    {
+     "t": 18.01,
+     "event": "Stop",
+     "prompt": "P1",
+     "reply": "owner-ok",
+     "background_tasks": 1
+    },
+    {
+     "t": 40.17,
+     "event": "SessionEnd",
+     "prompt": "P2"
+    }
+   ],
+   "records": [
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": "typed",
+     "origin": "human",
+     "head": "CommandOS probe: do these steps in order. 1) Cal"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use ToolSearch>"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "remove",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "attachment",
+     "sub": "queued_command",
+     "prompt": null,
+     "promptSource": null,
+     "origin": "human",
+     "head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use mcp__v1probe__ping>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<task-notification>\n<task-id>taskFAKE6</task-id>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "remove",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<task-notification>\n<task-id>taskFAKE6</task-id>"
+    },
+    {
+     "type": "attachment",
+     "sub": "queued_command",
+     "prompt": null,
+     "promptSource": null,
+     "origin": "task-notification",
+     "head": "<task-notification>\n<task-id>taskFAKE6</task-id>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "owner-ok"
+    },
+    {
+     "type": "system",
+     "sub": "turn_duration",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": ""
+    },
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<task-notification>\n<task-id>taskFAKE4</task-id>"
+    }
+   ],
+   "pane": {
+    "steps": [
+     {
+      "t": 0.2,
+      "event": "hook SessionStart ",
+      "state": "atPrompt",
+      "settle": "settled",
+      "turn_open": false,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.24,
+      "event": "hook UserPromptSubmit P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.28,
+      "event": "tx mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.28,
+      "event": "tx permission-mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx file-history-snapshot/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx file-history-snapshot/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx atis-latch/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx api-request-shape/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx last-prompt/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx permission-mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.39,
+      "event": "tx atis-latch/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.13,
+      "event": "input enter",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.15,
+      "event": "hook UserPromptSubmit P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 1
+     },
+     {
+      "t": 2.28,
+      "event": "tx queue-operation/enqueue",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.37,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.4,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.44,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.47,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.47,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.47,
+      "event": "tx queue-operation/remove",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.47,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.47,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.47,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.47,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.47,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.47,
+      "event": "tx api-request-shape/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.47,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.47,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.47,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.47,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.47,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.47,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.47,
+      "event": "tx last-prompt/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.47,
+      "event": "tx mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.47,
+      "event": "tx permission-mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.47,
+      "event": "tx atis-latch/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.5,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.5,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.58,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.58,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.58,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.58,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.58,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.58,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.84,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.85,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.88,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.96,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.96,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.96,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.96,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.96,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.96,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 8.96,
+      "event": "tx queue-operation/enqueue",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 17.94,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 17.97,
+      "event": "hook UserPromptSubmit P1",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 18.01,
+      "event": "hook Stop P1",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 18.1,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 18.1,
+      "event": "tx queue-operation/remove",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 18.1,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 18.1,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 18.1,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 18.1,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 18.1,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 18.1,
+      "event": "tx system/stop_hook_summary",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 18.1,
+      "event": "tx system/turn_duration",
+      "state": "atPrompt",
+      "settle": "settled",
+      "turn_open": false,
+      "owner_proven_prompts": 0
+     }
+    ],
+    "final": {
+     "message_holds": "[]",
+     "settle": "settled",
+     "state": "atPrompt",
+     "t": 33.0974,
+     "turn_open": false,
+     "unsent_input": "nil"
+    },
+    "final_with_empty_box_look": {
+     "message_holds": "[]",
+     "unsent_input": "nil"
+    }
+   }
+  },
+  "k12-ctrlenter-early": {
+   "probe": {
+    "when": "early",
+    "key": "\u001b[13;5u",
+    "files": {
+     "first-main-delay": "5"
+    }
+   },
+   "hooks": [
+    {
+     "t": 0.2,
+     "event": "SessionStart",
+     "prompt": null
+    },
+    {
+     "t": 0.24,
+     "event": "UserPromptSubmit",
+     "prompt": "P1",
+     "prompt_head": "CommandOS probe: do these steps in order. 1) Cal"
+    },
+    {
+     "t": 2.16,
+     "event": "UserPromptSubmit",
+     "prompt": "P1",
+     "prompt_head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "t": 2.22,
+     "event": "PreToolUse",
+     "prompt": "P2",
+     "tool": "ToolSearch",
+     "command": null
+    },
+    {
+     "t": 2.25,
+     "event": "PostToolUse",
+     "prompt": "P2",
+     "tool": "ToolSearch",
+     "command": null
+    },
+    {
+     "t": 2.28,
+     "event": "PreToolUse",
+     "prompt": "P2",
+     "tool": "mcp__v1probe__ping",
+     "command": null
+    },
+    {
+     "t": 2.31,
+     "event": "PostToolUse",
+     "prompt": "P2",
+     "tool": "mcp__v1probe__ping",
+     "command": null
+    },
+    {
+     "t": 2.35,
+     "event": "PreToolUse",
+     "prompt": "P2",
+     "tool": "Bash",
+     "command": "sleep 30"
+    },
+    {
+     "t": 2.35,
+     "event": "PreToolUse",
+     "prompt": "P2",
+     "tool": "Bash",
+     "command": "sleep 3"
+    },
+    {
+     "t": 2.71,
+     "event": "PostToolUse",
+     "prompt": "P2",
+     "tool": "Bash",
+     "command": "sleep 30"
+    },
+    {
+     "t": 2.71,
+     "event": "PostToolUse",
+     "prompt": "P2",
+     "tool": "Bash",
+     "command": "sleep 3"
+    },
+    {
+     "t": 2.74,
+     "event": "PreToolUse",
+     "prompt": "P2",
+     "tool": "Bash",
+     "command": "sleep 12"
+    },
+    {
+     "t": 14.8,
+     "event": "PostToolUse",
+     "prompt": "P2",
+     "tool": "Bash",
+     "command": "sleep 12"
+    },
+    {
+     "t": 14.83,
+     "event": "UserPromptSubmit",
+     "prompt": "P2",
+     "prompt_head": "<task-notification>\n<task-id>taskFAKE14</task-id>"
+    },
+    {
+     "t": 14.87,
+     "event": "Stop",
+     "prompt": "P2",
+     "reply": "owner-ok",
+     "background_tasks": 1
+    },
+    {
+     "t": 37.16,
+     "event": "SessionEnd",
+     "prompt": "P3"
+    }
+   ],
+   "records": [
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": "typed",
+     "origin": "human",
+     "head": "CommandOS probe: do these steps in order. 1) Cal"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "type": "queue-operation",
+     "sub": "dequeue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": ""
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P2",
+     "promptSource": "queued",
+     "origin": "human",
+     "head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use ToolSearch>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P2",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use mcp__v1probe__ping>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P2",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P2",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P2",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<task-notification>\n<task-id>taskFAKE14</task-id>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P2",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "remove",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<task-notification>\n<task-id>taskFAKE14</task-id>"
+    },
+    {
+     "type": "attachment",
+     "sub": "queued_command",
+     "prompt": null,
+     "promptSource": null,
+     "origin": "task-notification",
+     "head": "<task-notification>\n<task-id>taskFAKE14</task-id>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "owner-ok"
+    },
+    {
+     "type": "system",
+     "sub": "turn_duration",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": ""
+    },
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<task-notification>\n<task-id>taskFAKE13</task-id>"
+    }
+   ],
+   "pane": {
+    "steps": [
+     {
+      "t": 0.2,
+      "event": "hook SessionStart ",
+      "state": "atPrompt",
+      "settle": "settled",
+      "turn_open": false,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.24,
+      "event": "hook UserPromptSubmit P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.28,
+      "event": "tx mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.28,
+      "event": "tx permission-mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx file-history-snapshot/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx file-history-snapshot/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx api-request-shape/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx atis-latch/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx last-prompt/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx permission-mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.38,
+      "event": "tx atis-latch/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.14,
+      "event": "input key",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.16,
+      "event": "hook UserPromptSubmit P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.22,
+      "event": "hook PreToolUse P2",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.25,
+      "event": "hook PostToolUse P2",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.28,
+      "event": "hook PreToolUse P2",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx queue-operation/enqueue",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx queue-operation/dequeue",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx file-history-snapshot/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx api-request-shape/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx last-prompt/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx permission-mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.3,
+      "event": "tx atis-latch/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.31,
+      "event": "hook PostToolUse P2",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.35,
+      "event": "hook PreToolUse P2",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.35,
+      "event": "hook PreToolUse P2",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.46,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.46,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.46,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.46,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.46,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.46,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.71,
+      "event": "hook PostToolUse P2",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.71,
+      "event": "hook PostToolUse P2",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.74,
+      "event": "hook PreToolUse P2",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.84,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.84,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.84,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.84,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.84,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 2.84,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 5.84,
+      "event": "tx queue-operation/enqueue",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 14.8,
+      "event": "hook PostToolUse P2",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 14.83,
+      "event": "hook UserPromptSubmit P2",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 14.87,
+      "event": "hook Stop P2",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 14.95,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 14.95,
+      "event": "tx queue-operation/remove",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 14.95,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 14.95,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 14.95,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 14.95,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 14.95,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 14.95,
+      "event": "tx system/stop_hook_summary",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 14.95,
+      "event": "tx system/turn_duration",
+      "state": "userDrafting",
+      "settle": "settled",
+      "turn_open": false,
+      "owner_proven_prompts": 0
+     }
+    ],
+    "final": {
+     "message_holds": "[AgentSignalsCore.InjectionHold.userDraft]",
+     "settle": "settled",
+     "state": "userDrafting",
+     "t": 29.9524,
+     "turn_open": false,
+     "unsent_input": "Optional(AgentSignalsCore.UnsentInput.draft)"
+    },
+    "final_with_empty_box_look": {
+     "message_holds": "[AgentSignalsCore.InjectionHold.userDraft]",
+     "unsent_input": "Optional(AgentSignalsCore.UnsentInput.draft)"
+    }
+   }
+  },
+  "k12-enter-hooks": {
+   "probe": {
+    "when": "hooks",
+    "key": "\r",
+    "files": {
+     "ups-sleep-once": ""
+    }
+   },
+   "hooks": [
+    {
+     "t": 0.2,
+     "event": "SessionStart",
+     "prompt": null
+    },
+    {
+     "t": 0.24,
+     "event": "UserPromptSubmit",
+     "prompt": "P1",
+     "prompt_head": "CommandOS probe: do these steps in order. 1) Cal"
+    },
+    {
+     "t": 3.3,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "ToolSearch",
+     "command": null
+    },
+    {
+     "t": 3.33,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "ToolSearch",
+     "command": null
+    },
+    {
+     "t": 3.36,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "mcp__v1probe__ping",
+     "command": null
+    },
+    {
+     "t": 3.39,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "mcp__v1probe__ping",
+     "command": null
+    },
+    {
+     "t": 3.43,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 30"
+    },
+    {
+     "t": 3.43,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 3"
+    },
+    {
+     "t": 3.77,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 3"
+    },
+    {
+     "t": 3.78,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 30"
+    },
+    {
+     "t": 3.81,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 12"
+    },
+    {
+     "t": 15.86,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 12"
+    },
+    {
+     "t": 15.89,
+     "event": "UserPromptSubmit",
+     "prompt": "P1",
+     "prompt_head": "<task-notification>\n<task-id>taskFAKE9</task-id>"
+    },
+    {
+     "t": 15.93,
+     "event": "Stop",
+     "prompt": "P1",
+     "reply": "done",
+     "background_tasks": 1
+    },
+    {
+     "t": 15.97,
+     "event": "UserPromptSubmit",
+     "prompt": "P2",
+     "prompt_head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "t": 16.0,
+     "event": "Stop",
+     "prompt": "P2",
+     "reply": "owner-ok",
+     "background_tasks": 1
+    },
+    {
+     "t": 37.96,
+     "event": "SessionEnd",
+     "prompt": "P3"
+    }
+   ],
+   "records": [
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": ""
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": "typed",
+     "origin": "human",
+     "head": "CommandOS probe: do these steps in order. 1) Cal"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use ToolSearch>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use mcp__v1probe__ping>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<task-notification>\n<task-id>taskFAKE9</task-id>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "remove",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<task-notification>\n<task-id>taskFAKE9</task-id>"
+    },
+    {
+     "type": "attachment",
+     "sub": "queued_command",
+     "prompt": null,
+     "promptSource": null,
+     "origin": "task-notification",
+     "head": "<task-notification>\n<task-id>taskFAKE9</task-id>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "done"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "dequeue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": ""
+    },
+    {
+     "type": "system",
+     "sub": "turn_duration",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": ""
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P2",
+     "promptSource": "queued",
+     "origin": "human",
+     "head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "owner-ok"
+    },
+    {
+     "type": "system",
+     "sub": "turn_duration",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": ""
+    },
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<task-notification>\n<task-id>taskFAKE16</task-id>"
+    }
+   ],
+   "pane": {
+    "steps": [
+     {
+      "t": 0.2,
+      "event": "hook SessionStart ",
+      "state": "atPrompt",
+      "settle": "settled",
+      "turn_open": false,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.24,
+      "event": "hook UserPromptSubmit P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 1.92,
+      "event": "input enter",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.3,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.32,
+      "event": "tx mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.32,
+      "event": "tx permission-mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.32,
+      "event": "tx atis-latch/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.33,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.36,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.39,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx file-history-snapshot/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx queue-operation/enqueue",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx file-history-snapshot/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx api-request-shape/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx api-request-shape/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx last-prompt/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx permission-mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "tx atis-latch/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.43,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.54,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.54,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.54,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.54,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.54,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.54,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.77,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.78,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.81,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.91,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.91,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.91,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.91,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.91,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.91,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 6.87,
+      "event": "tx queue-operation/enqueue",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 15.86,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 15.89,
+      "event": "hook UserPromptSubmit P1",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 15.93,
+      "event": "hook Stop P1",
+      "state": "working",
+      "settle": "backgroundTaskTurnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 15.97,
+      "event": "hook UserPromptSubmit P2",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 15.99,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 15.99,
+      "event": "tx queue-operation/remove",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 15.99,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 15.99,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 15.99,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 15.99,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 15.99,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 15.99,
+      "event": "tx queue-operation/dequeue",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 15.99,
+      "event": "tx system/stop_hook_summary",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 15.99,
+      "event": "tx system/turn_duration",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 15.99,
+      "event": "tx file-history-snapshot/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 16.0,
+      "event": "hook Stop P2",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 16.1,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 2
+     },
+     {
+      "t": 16.1,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 16.1,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 16.1,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 16.1,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 16.1,
+      "event": "tx system/stop_hook_summary",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 16.1,
+      "event": "tx system/turn_duration",
+      "state": "atPrompt",
+      "settle": "settled",
+      "turn_open": false,
+      "owner_proven_prompts": 0
+     }
+    ],
+    "final": {
+     "message_holds": "[]",
+     "settle": "settled",
+     "state": "atPrompt",
+     "t": 31.1001,
+     "turn_open": false,
+     "unsent_input": "nil"
+    },
+    "final_with_empty_box_look": {
+     "message_holds": "[]",
+     "unsent_input": "nil"
+    }
+   }
+  },
+  "k12-ctrlenter-hooks": {
+   "probe": {
+    "when": "hooks",
+    "key": "\u001b[13;5u",
+    "files": {
+     "ups-sleep-once": ""
+    }
+   },
+   "hooks": [
+    {
+     "t": 0.2,
+     "event": "SessionStart",
+     "prompt": null
+    },
+    {
+     "t": 0.25,
+     "event": "UserPromptSubmit",
+     "prompt": "P1",
+     "prompt_head": "CommandOS probe: do these steps in order. 1) Cal"
+    },
+    {
+     "t": 3.32,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "ToolSearch",
+     "command": null
+    },
+    {
+     "t": 3.35,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "ToolSearch",
+     "command": null
+    },
+    {
+     "t": 3.38,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "mcp__v1probe__ping",
+     "command": null
+    },
+    {
+     "t": 3.41,
+     "event": "PostToolUse",
+     "prompt": "P1",
+     "tool": "mcp__v1probe__ping",
+     "command": null
+    },
+    {
+     "t": 3.45,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 30"
+    },
+    {
+     "t": 3.45,
+     "event": "PreToolUse",
+     "prompt": "P1",
+     "tool": "Bash",
+     "command": "sleep 3"
+    },
+    {
+     "t": 3.8,
+     "event": "UserPromptSubmit",
+     "prompt": "P2",
+     "prompt_head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "t": 3.83,
+     "event": "PreToolUse",
+     "prompt": "P2",
+     "tool": "Bash",
+     "command": "sleep 12"
+    },
+    {
+     "t": 15.89,
+     "event": "PostToolUse",
+     "prompt": "P2",
+     "tool": "Bash",
+     "command": "sleep 12"
+    },
+    {
+     "t": 15.93,
+     "event": "Stop",
+     "prompt": "P2",
+     "reply": "owner-ok",
+     "background_tasks": 0
+    },
+    {
+     "t": 22.95,
+     "event": "SessionEnd",
+     "prompt": "P3"
+    }
+   ],
+   "records": [
+    {
+     "type": "queue-operation",
+     "sub": "enqueue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": ""
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": "typed",
+     "origin": "human",
+     "head": "CommandOS probe: do these steps in order. 1) Cal"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use ToolSearch>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use mcp__v1probe__ping>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P1",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "queue-operation",
+     "sub": "dequeue",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": ""
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P2",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P2",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P2",
+     "promptSource": "queued",
+     "origin": "human",
+     "head": "Reply with the single word owner-ok instead."
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_use Bash>"
+    },
+    {
+     "type": "user",
+     "sub": "",
+     "prompt": "P2",
+     "promptSource": null,
+     "origin": null,
+     "head": "<tool_result>"
+    },
+    {
+     "type": "assistant",
+     "sub": "",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": "owner-ok"
+    },
+    {
+     "type": "system",
+     "sub": "turn_duration",
+     "prompt": null,
+     "promptSource": null,
+     "origin": null,
+     "head": ""
+    }
+   ],
+   "pane": {
+    "steps": [
+     {
+      "t": 0.2,
+      "event": "hook SessionStart ",
+      "state": "atPrompt",
+      "settle": "settled",
+      "turn_open": false,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 0.25,
+      "event": "hook UserPromptSubmit P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 1.93,
+      "event": "input key",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.31,
+      "event": "tx mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.31,
+      "event": "tx permission-mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.31,
+      "event": "tx atis-latch/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.32,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.35,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.38,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.41,
+      "event": "hook PostToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx file-history-snapshot/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx queue-operation/enqueue",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx file-history-snapshot/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx api-request-shape/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx api-request-shape/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx api-request-blob/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx attachment/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx last-prompt/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx permission-mode/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.42,
+      "event": "tx atis-latch/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.45,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.45,
+      "event": "hook PreToolUse P1",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.52,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.52,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.52,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.52,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.8,
+      "event": "hook UserPromptSubmit P2",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.83,
+      "event": "hook PreToolUse P2",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.9,
+      "event": "tx queue-operation/dequeue",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.9,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.9,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.9,
+      "event": "tx file-history-snapshot/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.9,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.9,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 3.9,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 15.89,
+      "event": "hook PostToolUse P2",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 15.93,
+      "event": "hook Stop P2",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 16.01,
+      "event": "tx user/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 16.01,
+      "event": "tx api-request/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 16.01,
+      "event": "tx assistant/",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 16.01,
+      "event": "tx system/stop_hook_summary",
+      "state": "working",
+      "settle": "turnRunning",
+      "turn_open": true,
+      "owner_proven_prompts": 0
+     },
+     {
+      "t": 16.01,
+      "event": "tx system/turn_duration",
+      "state": "userDrafting",
+      "settle": "settled",
+      "turn_open": false,
+      "owner_proven_prompts": 0
+     }
+    ],
+    "final": {
+     "message_holds": "[AgentSignalsCore.InjectionHold.userDraft]",
+     "settle": "settled",
+     "state": "userDrafting",
+     "t": 31.0082,
+     "turn_open": false,
+     "unsent_input": "Optional(AgentSignalsCore.UnsentInput.draft)"
+    },
+    "final_with_empty_box_look": {
+     "message_holds": "[AgentSignalsCore.InjectionHold.userDraft]",
+     "unsent_input": "Optional(AgentSignalsCore.UnsentInput.draft)"
+    }
+   }
+  }
+ }
+}

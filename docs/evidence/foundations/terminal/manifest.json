@@ -1,0 +1,182 @@
+{
+  "artifactHashes" : {
+    "terminal-fidelity-records" : "7b0af95d35040dc2750d4a9302b500674fefbf40d9c20c1777b8d71df9577a80"
+  },
+  "result" : {
+    "assertions" : [
+      {
+        "evidenceSHA256" : "935ebe62513753d46e0020bf6f0f924704354381c2806dca7bb03b58298436d8",
+        "name" : "utf8-split-lossless-nonvacuous",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "c1e10420642efcc711c7ad893db9620e3571a58e2ae742f6d2a3450c9c6cd89c",
+        "name" : "combining-marks-byte-exact",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "293fec7fe054742882922cb93d6b4f3bb292d3b0163e09521500bfff3719f219",
+        "name" : "zwj-emoji-byte-exact",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "a3beed22b6477ec3f88f21b8169f180731d700d8fc0b55006c154723795e145f",
+        "name" : "ansi-control-verbatim",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "edd5f59b71cf5b7a11158e2a748832d4b43e9d3fd96b50411f117a53eb056f18",
+        "name" : "bracketed-paste-preserved",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "dc86aa2ef6c5bfc4f5f0fab93adea35517c0c6a358970873f992152b52c74af9",
+        "name" : "default-discipline-onlcr-translation-aware",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "5a0b850411b82abbff0ec58c5d0fc2d699f8cdd71d310b3ff160c74f940702c3",
+        "name" : "raw-mode-100mb-zero-byte-loss",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "0cae194b8e1494158e4682149045b87f4069169ce27fd5679bbfafe39aa57cce",
+        "name" : "sigwinch-observed-with-output-continuity",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "ba9de76ffccd324af439227eab6079d93107b0bafe4368b8b7d599e600565183",
+        "name" : "forkpty-establishes-controlling-terminal",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "decc96629d58ef7ec26a7cda1d61a12ee28f08da53c28da9cb36efa6b3348976",
+        "name" : "frame-carries-sessionid-and-monotonic-clock",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "c5c55f47adef1259137e12cddb52b67678444f1d1fb37970f98ffb4e782a7d2c",
+        "name" : "identity-binding-triple-fail-closed",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "245b55c7e0a2137b6cab00bacc38d20501bdb0f54a05d14d077e27f96e2bcbbc",
+        "name" : "pgid-divergence-is-escape-detection",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "32957c3f2a288197b64a3f5fecbc44f8fda23ad3216dccca5639382f9243077e",
+        "name" : "owned-tree-group-union-ppid-walk",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "68dcbee097ba7e2cbddac4b1eb0023e5a714225e7dd22318457af09c62be6189",
+        "name" : "setsid-escapee-terminated-via-tree-walk",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "8cbc2799ff1ad795abdf764de3e18c9ad84e34a413fe09cd113e1c362b3caebc",
+        "name" : "unrelated-control-never-signaled",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "f4bafe959838a0ee8eb1b7409965f27f83b781e3bcbc102de523111fbb5adfd5",
+        "name" : "staged-escalation-hup-term-kill",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "4cb3e8001d8821ba16efd8494f3a0c8f8fe0722997de760553548e3a469acaf8",
+        "name" : "teardown-report-stages-survivors-refusals",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "fc5e8bf180af99e919eaafbb25e723ea31ed05bdd2447c389231ab5cd8f0ae07",
+        "name" : "walk-discovered-stranger-refused",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "8a37deaec479e505fe2ac064215a2e38012f043e54372b67cbe34c7d2a1a2f37",
+        "name" : "read-errno-taxonomy-eof-vs-error",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "ad741028efee6ec8cf0f6e1b944f5d7992acbf6f16c938c5a14a67c2cd6b0260",
+        "name" : "cross-thread-terminate-and-synchronized-resize",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "36e194f9b1660cc696c3feadbedc2e50c5bdac9916e1f28947fd4fc175acfdde",
+        "name" : "harness-fails-loudly-on-report-write-error",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "82dbeb5df860e3b1b9968ccc5cd6de8fb5f0af77249d0c9e50445808e5943822",
+        "name" : "terminate-fails-closed-no-fabricated-exit",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "26f2565429e3eb386cd861787ee83bb62f64685c6690b5524f3aa1e014d73d1f",
+        "name" : "terminate-bounded-not-lock-blocked",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "a0382471a3b08db970574ed8ea23f0dc03970fd97fabc8dc16441618d8ef4101",
+        "name" : "terminate-validates-identity-before-signal",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "7801384cd06df58189e2594e4ef4647b79b5ce34d10b1bea2dcf7796ac12dd46",
+        "name" : "escalation-sends-correct-signal-per-stage",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "75587d535a4385537a1eb1dedefe8b97c075e434d86ea66a52a0725d6bf947a1",
+        "name" : "reattach-replays-gap-byte-for-byte-continuous",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "10e5eed1e0b13954b65cb8a3828d427f1693d702aa48bc05122c9b172b75ed20",
+        "name" : "non-vacuous-detach-window-only-via-replay",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "8ce9ce585d8fd1233961e6341c7d3a292d14089013143394e9c25e41802ac112",
+        "name" : "backpressure-child-progress-during-detach",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "714b9ff15700704f97b4d4a578440ca2af7ab6434ec13f8f4c0bd247688f2823",
+        "name" : "lock-sleep-honesty-r2-env-gated",
+        "passed" : true
+      }
+    ],
+    "constraints" : [
+
+    ],
+    "finishedAt" : "2026-08-21T07:59:46Z",
+    "negativeControl" : {
+      "evidenceSHA256" : "67699091b403c339fe6078f4c500299da79d4fae8e9cd35c926ce59123374efa",
+      "name" : "negative-control-posix-spawn-no-controlling-terminal",
+      "passed" : true
+    },
+    "proofID" : "terminal",
+    "requirementIDs" : [
+      "terminal-pty-fidelity",
+      "terminal-controlling-terminal",
+      "terminal-process-ownership",
+      "terminal-identity-validation",
+      "terminal-owned-tree-teardown",
+      "terminal-reattachment",
+      "terminal-environmental-honesty"
+    ],
+    "revision" : "1",
+    "sourceRevision" : "7148f7dca294f43787e45da5a704e24de9caa90e",
+    "startedAt" : "2026-08-21T07:59:46Z",
+    "toolVersions" : {
+      "macos" : "26.5.1",
+      "swift" : "Apple Swift version 6.3.3 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)",
+      "xcodebuild" : "Xcode 26.6"
+    },
+    "verdict" : "accepted"
+  }
+}

@@ -1,0 +1,637 @@
+{
+  "schema_version": 1,
+  "note": "Help evaluation set for Corc's answer ranker. See docs/corc/help-eval.md. Written blind: no Corc answer or ranker code was read. Do not edit to fit the ranker.",
+  "topic_ids": [
+    "agent-messages",
+    "agents-and-accounts",
+    "context-and-rotation",
+    "corc",
+    "data-locations",
+    "files-and-editor",
+    "getting-started",
+    "git",
+    "keyboard-shortcuts",
+    "notifications",
+    "own-copies-and-worktrees",
+    "playbooks",
+    "projects",
+    "sessions",
+    "settings",
+    "terminal-tips",
+    "troubleshooting",
+    "usage-and-launch-advice",
+    "usage-limits"
+  ],
+  "covered": [
+    {
+      "id": "c01",
+      "question": "how do i open a project",
+      "topics": [
+        "projects",
+        "getting-started"
+      ],
+      "match": "any",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c02",
+      "question": "just installed this. where do i start?",
+      "topics": [
+        "getting-started"
+      ],
+      "match": "any",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c03",
+      "question": "how do i start claude in a new tab",
+      "topics": [
+        "sessions",
+        "getting-started"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c04",
+      "question": "what do the green and orange dots on a pane mean",
+      "topics": [
+        "sessions"
+      ],
+      "match": "any",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c05",
+      "question": "why is my agent orange when it's still thinking",
+      "topics": [
+        "sessions"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c06",
+      "question": "can i see 4 terminals at once",
+      "topics": [
+        "sessions"
+      ],
+      "match": "any",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c07",
+      "question": "it says context 72%, what happens at 100",
+      "topics": [
+        "context-and-rotation"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c08",
+      "question": "what does rotate now do",
+      "topics": [
+        "context-and-rotation"
+      ],
+      "match": "any",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c09",
+      "question": "how do i hand off to a fresh chat when the old one gets too long",
+      "topics": [
+        "context-and-rotation"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c10",
+      "question": "claude hit its limit. will it keep going on its own?",
+      "topics": [
+        "usage-limits"
+      ],
+      "match": "any",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c11",
+      "question": "can it move my session to codex when claude runs out",
+      "topics": [
+        "usage-limits"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c12",
+      "question": "how many messages can one agent send per hour",
+      "topics": [
+        "agent-messages"
+      ],
+      "match": "any",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c13",
+      "question": "one agent asked another for something and it never showed up",
+      "topics": [
+        "agent-messages",
+        "troubleshooting"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c14",
+      "question": "what's the little envelope thing on the pane header",
+      "topics": [
+        "agent-messages",
+        "sessions"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c15",
+      "question": "where do my handoffs get saved",
+      "topics": [
+        "data-locations",
+        "context-and-rotation"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c16",
+      "question": "how do i commit my changes",
+      "topics": [
+        "git"
+      ],
+      "match": "any",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c17",
+      "question": "can i undo edits to a file i haven't committed",
+      "topics": [
+        "git"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c18",
+      "question": "does pull make a merge commit",
+      "topics": [
+        "git"
+      ],
+      "match": "any",
+      "difficulty": "hard"
+    },
+    {
+      "id": "c19",
+      "question": "how do i make the agent work on its own copy of the repo so it doesn't trash my files",
+      "topics": [
+        "own-copies-and-worktrees",
+        "sessions"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c20",
+      "question": "how do i clean up the extra branches agents made",
+      "topics": [
+        "own-copies-and-worktrees"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c21",
+      "question": "my playbook did nothing last night",
+      "topics": [
+        "playbooks",
+        "troubleshooting"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c22",
+      "question": "what are the starter playbooks",
+      "topics": [
+        "playbooks"
+      ],
+      "match": "any",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c23",
+      "question": "how do i set up a weekly security review",
+      "topics": [
+        "playbooks"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c24",
+      "question": "will a playbook change my code",
+      "topics": [
+        "playbooks"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c25",
+      "question": "why do scheduled runs skip",
+      "topics": [
+        "playbooks",
+        "usage-and-launch-advice"
+      ],
+      "match": "any",
+      "difficulty": "hard"
+    },
+    {
+      "id": "c26",
+      "question": "how do i see how much of my plan i've used",
+      "topics": [
+        "usage-and-launch-advice"
+      ],
+      "match": "any",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c27",
+      "question": "how often does usage refresh",
+      "topics": [
+        "usage-and-launch-advice"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c28",
+      "question": "my usage bars are grey with an old time",
+      "topics": [
+        "usage-and-launch-advice",
+        "troubleshooting"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c29",
+      "question": "how do i make the terminal text bigger",
+      "topics": [
+        "settings",
+        "terminal-tips"
+      ],
+      "match": "any",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c30",
+      "question": "can i make the whole app light",
+      "topics": [
+        "settings"
+      ],
+      "match": "any",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c31",
+      "question": "how do i stop the pings when an agent is waiting",
+      "topics": [
+        "notifications",
+        "settings"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c32",
+      "question": "i never get a banner when my agent finishes",
+      "topics": [
+        "troubleshooting",
+        "notifications"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c33",
+      "question": "can i click a notification to jump to the pane",
+      "topics": [
+        "notifications"
+      ],
+      "match": "any",
+      "difficulty": "hard"
+    },
+    {
+      "id": "c34",
+      "question": "what are all the shortcuts",
+      "topics": [
+        "keyboard-shortcuts"
+      ],
+      "match": "any",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c35",
+      "question": "how do i jump to a file fast",
+      "topics": [
+        "files-and-editor",
+        "keyboard-shortcuts"
+      ],
+      "match": "any",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c36",
+      "question": "search for a word across the whole repo",
+      "topics": [
+        "files-and-editor"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c37",
+      "question": "the file changed on disk while i was editing it",
+      "topics": [
+        "files-and-editor"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c38",
+      "question": "i deleted a file, can i get it back from the trash",
+      "topics": [
+        "files-and-editor"
+      ],
+      "match": "any",
+      "difficulty": "hard"
+    },
+    {
+      "id": "c39",
+      "question": "where does this app keep its stuff",
+      "topics": [
+        "data-locations"
+      ],
+      "match": "any",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c40",
+      "question": "option key won't type accents",
+      "topics": [
+        "terminal-tips"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c41",
+      "question": "can i click links in the terminal",
+      "topics": [
+        "terminal-tips"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c42",
+      "question": "it says it can't find claude on my mac",
+      "topics": [
+        "troubleshooting",
+        "agents-and-accounts"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c43",
+      "question": "new session keeps asking me to log in",
+      "topics": [
+        "troubleshooting",
+        "agents-and-accounts"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c44",
+      "question": "i have work and personal claude. how does it pick one",
+      "topics": [
+        "agents-and-accounts",
+        "usage-and-launch-advice"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c45",
+      "question": "which model does an agent start on by default",
+      "topics": [
+        "settings",
+        "agents-and-accounts"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c46",
+      "question": "how do i switch between my projects",
+      "topics": [
+        "projects"
+      ],
+      "match": "any",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c47",
+      "question": "my project says folder not found",
+      "topics": [
+        "projects",
+        "troubleshooting"
+      ],
+      "match": "any",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c48",
+      "question": "what happens to my agents if i close the window",
+      "topics": [
+        "sessions"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c49",
+      "question": "can i get an old agent conversation back after closing the pane",
+      "topics": [
+        "sessions",
+        "context-and-rotation"
+      ],
+      "match": "any",
+      "difficulty": "hard"
+    },
+    {
+      "id": "c50",
+      "question": "where do i see everything the agents sent each other",
+      "topics": [
+        "agent-messages"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c51",
+      "question": "my agent is at its limit and rotation is off. why does it just sit there",
+      "topics": [
+        "usage-limits",
+        "context-and-rotation"
+      ],
+      "match": "all",
+      "difficulty": "hard"
+    },
+    {
+      "id": "c52",
+      "question": "do playbooks stop on their own when i'm near my usage limit",
+      "topics": [
+        "playbooks",
+        "usage-and-launch-advice"
+      ],
+      "match": "all",
+      "difficulty": "hard"
+    },
+    {
+      "id": "c53",
+      "question": "claude updated and now the app stopped typing into it",
+      "topics": [
+        "context-and-rotation",
+        "troubleshooting"
+      ],
+      "match": "any",
+      "difficulty": "hard"
+    },
+    {
+      "id": "c54",
+      "question": "what's the difference between my folder and an own copy when i launch",
+      "topics": [
+        "sessions",
+        "own-copies-and-worktrees"
+      ],
+      "match": "all",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c55",
+      "question": "i have unsaved edits and i switch projects. do i lose them",
+      "topics": [
+        "projects",
+        "files-and-editor"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c56",
+      "question": "how do i stop agents from messaging each other",
+      "topics": [
+        "settings",
+        "agent-messages"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c57",
+      "question": "codex asks if it should trust the folder",
+      "topics": [
+        "troubleshooting"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c58",
+      "question": "codex says the model isn't supported",
+      "topics": [
+        "troubleshooting",
+        "agents-and-accounts"
+      ],
+      "match": "any",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c59",
+      "question": "a rotation stopped and it says i typed something",
+      "topics": [
+        "context-and-rotation",
+        "troubleshooting"
+      ],
+      "match": "any",
+      "difficulty": "hard"
+    }
+  ],
+  "uncovered": [
+    {
+      "id": "u01",
+      "question": "can i run this on windows",
+      "expected": "don't know"
+    },
+    {
+      "id": "u02",
+      "question": "does it work with gemini",
+      "expected": "don't know"
+    },
+    {
+      "id": "u03",
+      "question": "how do i revert a commit",
+      "expected": "don't know"
+    },
+    {
+      "id": "u04",
+      "question": "how do i open a pull request from here",
+      "expected": "don't know"
+    },
+    {
+      "id": "u05",
+      "question": "can i talk to my agents with my voice",
+      "expected": "don't know"
+    },
+    {
+      "id": "u06",
+      "question": "how many dollars does one agent session cost",
+      "expected": "don't know"
+    },
+    {
+      "id": "u07",
+      "question": "can it send me a slack message when an agent is done",
+      "expected": "don't know"
+    },
+    {
+      "id": "u08",
+      "question": "how do i see who wrote a line of code, like git blame",
+      "expected": "don't know"
+    },
+    {
+      "id": "u09",
+      "question": "how do i set up docker for my project",
+      "expected": "don't know"
+    },
+    {
+      "id": "u10",
+      "question": "can i export a whole session as a pdf",
+      "expected": "don't know"
+    }
+  ]
+}

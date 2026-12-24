@@ -1,0 +1,109 @@
+{
+ "type": "system",
+ "subtype": "init",
+ "cwd": "/private/tmp/claude-501/pb0-scratch/repo.worktrees/playbook-probe",
+ "session_id": "00000000-0000-4000-8000-000000000003",
+ "tools": [
+  "Glob",
+  "Grep",
+  "Read"
+ ],
+ "mcp_servers": [],
+ "model": "claude-haiku-4-5-20251001",
+ "permissionMode": "dontAsk",
+ "slash_commands": {
+  "count": 477,
+  "first": [
+   "apple-dev",
+   "claude-api",
+   "context7-mcp",
+   "dispatching-parallel-agents",
+   "executing-plans",
+   "finishing-a-development-branch"
+  ]
+ },
+ "terminal_slash_commands": [
+  "doctor",
+  "color",
+  "focus",
+  "reload-plugins"
+ ],
+ "apiKeySource": "ANTHROPIC_API_KEY",
+ "claude_code_version": "2.1.286",
+ "output_style": "default",
+ "agents": {
+  "count": 75,
+  "first": [
+   "claude",
+   "code-reviewer",
+   "codex:codex-rescue",
+   "ecc:a11y-architect",
+   "ecc:agent-evaluator",
+   "ecc:architect"
+  ]
+ },
+ "skills": {
+  "count": 362,
+  "first": [
+   "apple-dev",
+   "claude-api",
+   "context7-mcp",
+   "dispatching-parallel-agents",
+   "executing-plans",
+   "finishing-a-development-branch"
+  ]
+ },
+ "plugins": [
+  {
+   "name": "codex",
+   "path": "~/.claude/plugins/cache/openai-codex/codex/1.0.6",
+   "source": "codex@openai-codex",
+   "version": "1.0.6"
+  },
+  {
+   "name": "superpowers",
+   "path": "~/.claude/plugins/cache/claude-plugins-official/superpowers/6.4.1",
+   "source": "superpowers@claude-plugins-official",
+   "version": "6.4.1"
+  },
+  {
+   "name": "swift-lsp",
+   "path": "~/.claude/plugins/cache/claude-plugins-official/swift-lsp/1.0.0",
+   "source": "swift-lsp@claude-plugins-official",
+   "version": "1.0.0"
+  },
+  {
+   "name": "ecc",
+   "path": "~/.claude/plugins/cache/ecc/ecc/2.2.2",
+   "source": "ecc@ecc",
+   "version": "2.2.2"
+  },
+  {
+   "name": "cc-plugin-agents-md",
+   "path": "builtin",
+   "source": "cc-plugin-agents-md@builtin"
+  },
+  {
+   "name": "cc-plugin-telemetry",
+   "path": "builtin",
+   "source": "cc-plugin-telemetry@builtin"
+  }
+ ],
+ "capabilities": [
+  "interrupt_receipt_v1",
+  "interrupt_cancel_queued_v1",
+  "msg_lifecycle_v1",
+  "sdk_mcp_tools_list_changed",
+  "sdk_mcp_manifests",
+  "mcp_read_resource_v1",
+  "mcp_tool_ui_meta_v1"
+ ],
+ "analytics_disabled": false,
+ "product_feedback_disabled": true,
+ "uuid": "00000000-0000-4000-8000-000000000004",
+ "messaging_socket_path": "/tmp/cc-socks/23128.sock",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "per_turn_effort_active": false,
+ "view_mode": "default"
+}

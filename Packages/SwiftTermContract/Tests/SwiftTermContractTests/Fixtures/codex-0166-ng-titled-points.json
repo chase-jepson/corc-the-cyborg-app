@@ -1,0 +1,91 @@
+{
+ "note": "Codex 0.166.0 PTY output of ng-titled-x-1794466799, the narrow-goal lane's zero-spend capture (2026-11-12), the real TUI and a local stand-in answering 429 for a goal. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/narrowgoal-0166-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "t-goal-120",
+   "offset": 17028
+  },
+  {
+   "screen": "t-goal-100",
+   "offset": 19701
+  },
+  {
+   "screen": "t-goal-90",
+   "offset": 22222
+  },
+  {
+   "screen": "t-goal-80",
+   "offset": 24746
+  },
+  {
+   "screen": "t-goal-75",
+   "offset": 27250
+  },
+  {
+   "screen": "t-goal-70",
+   "offset": 29711
+  },
+  {
+   "screen": "t-goal-65",
+   "offset": 32152
+  },
+  {
+   "screen": "t-goal-62",
+   "offset": 34558
+  },
+  {
+   "screen": "t-goal-60",
+   "offset": 36934
+  },
+  {
+   "screen": "t-goal-55",
+   "offset": 39250
+  },
+  {
+   "screen": "t-goal-50",
+   "offset": 41558
+  },
+  {
+   "screen": "t-goal-45",
+   "offset": 43822
+  },
+  {
+   "screen": "t-goal-42",
+   "offset": 46065
+  },
+  {
+   "screen": "t-goal-41",
+   "offset": 48282
+  },
+  {
+   "screen": "t-goal-40",
+   "offset": 50497
+  },
+  {
+   "screen": "t-pasted-65",
+   "offset": 55093
+  },
+  {
+   "screen": "t-erased-65",
+   "offset": 55848
+  },
+  {
+   "screen": "t-pasted-80",
+   "offset": 58345
+  },
+  {
+   "screen": "t-erased-80",
+   "offset": 59100
+  },
+  {
+   "screen": "t-draft-65",
+   "offset": 61701
+  },
+  {
+   "screen": "t-draft-erased-65",
+   "offset": 61927
+  }
+ ]
+}

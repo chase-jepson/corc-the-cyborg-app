@@ -1,0 +1,22 @@
+# CommandOS Codex proof home — SYNTHETIC TEMPLATE (Foundation Task 5, ruling O-5)
+#
+# Committed for hashing; the real seeded copy substitutes the <...> placeholders with scratch paths
+# outside the repo. No credential or real home path appears. These are the REAL, documented Codex
+# config keys, verified against the execution-date CLI with `codex doctor` ("config.toml parse ok";
+# "sandbox: restricted fs + restricted network · approval UnlessTrusted"). Earlier drafts used
+# invented table-style keys and an invented auto-approve flag that did NOT parse; they are dropped in
+# favor of the real top-level keys below.
+#
+# WHERE sandbox/approval config lives (O-5 decision): config.toml carries the SAFE STATIC BASELINE — a
+# workspace-write sandbox confined to the proof drop paths with network disabled. The DYNAMIC per-turn
+# sandbox/approval for UNATTENDED operation is delivered on the app-server path: the harness supplies
+# the turn/start RPC sandbox inputs and ANSWERS approval-request notifications programmatically. The
+# config is the default; the app-server RPC is authoritative per turn. The model is chosen at launch
+# (`-m`/`-c model=`, structural decision 6), not pinned here.
+
+approval_policy = "untrusted"
+sandbox_mode = "workspace-write"
+
+[sandbox_workspace_write]
+network_access = false
+writable_roots = ["<COMMANDOS_ACK_DROP>", "<COMMANDOS_OUTBOX>"]

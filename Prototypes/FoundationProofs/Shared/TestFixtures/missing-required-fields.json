@@ -1,0 +1,14 @@
+{
+  "result": {
+    "proofID": "foundation-harness",
+    "revision": "1",
+    "sourceRevision": "0000000000000000000000000000000000000000",
+    "startedAt": "2026-01-01T00:00:00Z",
+    "finishedAt": "2026-01-01T00:00:01Z",
+    "requirementIDs": [
+      "PB-1"
+    ],
+    "constraints": [],
+    "blockedReason": null
+  }
+}

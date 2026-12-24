@@ -1,0 +1,18 @@
+{
+  "token": "codex",
+  "full_token": "codex",
+  "old_tokens": [],
+  "tap": "homebrew/cask",
+  "name": [
+    "Codex"
+  ],
+  "desc": "OpenAI's coding agent that runs in your terminal",
+  "homepage": "https://github.com/openai/codex",
+  "url": "https://github.com/openai/codex/releases/download/rust-v0.160.0/codex-package-aarch64-apple-darwin.tar.gz",
+  "version": "0.160.0",
+  "autobump": true,
+  "auto_updates": null,
+  "deprecated": false,
+  "disabled": false,
+  "generated_date": "2026-10-02"
+}

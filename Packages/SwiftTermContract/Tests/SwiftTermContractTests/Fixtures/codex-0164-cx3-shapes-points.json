@@ -1,0 +1,107 @@
+{
+ "note": "Codex 0.164.0 PTY output of cx3-shapes-s-1793616840, 120x40 unless a screen says otherwise, lane-cx3 zero-spend capture (2026-11-02), the real TUI and a local stand-in. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/cx3-0164-overlay-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "x-exec-120",
+   "offset": 17689
+  },
+  {
+   "screen": "x-exec-after-noop-x",
+   "offset": 17785
+  },
+  {
+   "screen": "x-exec-moved-2",
+   "offset": 18160
+  },
+  {
+   "screen": "x-exec-moved-3",
+   "offset": 18615
+  },
+  {
+   "screen": "x-exec-moved-wrapped",
+   "offset": 19045
+  },
+  {
+   "screen": "x-exec-80",
+   "offset": 21845
+  },
+  {
+   "screen": "x-exec-60",
+   "offset": 24248
+  },
+  {
+   "screen": "x-exec-40",
+   "offset": 26648
+  },
+  {
+   "screen": "x-exec-after-esc",
+   "offset": 30333
+  },
+  {
+   "screen": "x-execlong-120",
+   "offset": 38566
+  },
+  {
+   "screen": "x-execlong-80",
+   "offset": 42701
+  },
+  {
+   "screen": "x-execlong-60",
+   "offset": 46495
+  },
+  {
+   "screen": "x-execlong-40",
+   "offset": 50130
+  },
+  {
+   "screen": "x-execlong-after-enter",
+   "offset": 57891
+  },
+  {
+   "screen": "x-patch-120",
+   "offset": 68642
+  },
+  {
+   "screen": "x-patch-80",
+   "offset": 71933
+  },
+  {
+   "screen": "x-patch-60",
+   "offset": 75016
+  },
+  {
+   "screen": "x-patch-40",
+   "offset": 77837
+  },
+  {
+   "screen": "x-patch-after-enter",
+   "offset": 89602
+  },
+  {
+   "screen": "x-mcp-120",
+   "offset": 103824
+  },
+  {
+   "screen": "x-mcp-moved-2",
+   "offset": 105257
+  },
+  {
+   "screen": "x-mcp-80",
+   "offset": 110761
+  },
+  {
+   "screen": "x-mcp-60",
+   "offset": 115596
+  },
+  {
+   "screen": "x-mcp-40",
+   "offset": 120525
+  },
+  {
+   "screen": "x-mcp-after-enter",
+   "offset": 130961
+  }
+ ]
+}

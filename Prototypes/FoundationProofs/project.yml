@@ -1,0 +1,485 @@
+name: FoundationProofs
+
+options:
+  bundleIdPrefix: dev.commandos.proofs
+  createIntermediateGroups: true
+  deploymentTarget:
+    macOS: "14.0"
+  xcodeVersion: "26.0"
+
+configs:
+  Debug: debug
+  Release: release
+
+configFiles:
+  Debug: Config/Foundation.xcconfig
+  Release: Config/Foundation.xcconfig
+
+packages:
+  Sparkle:
+    url: https://github.com/sparkle-project/Sparkle
+    exactVersion: 2.9.6
+  GRDB:
+    url: https://github.com/duckduckgo/GRDB.swift
+    exactVersion: 3.0.0
+  # Task 4d renderer-evaluation candidate. Pinned EXACTLY to the spec's named 1.18.0 (tech-stack
+  # line 12). This pin, PLUS its transitive swift-argument-parser (pulled by SwiftTerm's demo target,
+  # resolved but not linked), are the branch's two expected Package.resolved additions — the recorded
+  # two-pin baseline (structural decision 6, as amended). Adoption is NOT decided here — the verdict is
+  # recorded and locks at Task 9 (Ruling R3).
+  SwiftTerm:
+    url: https://github.com/migueldeicaza/SwiftTerm
+    exactVersion: 1.18.0
+  # Task 7a CommonMark/GFM AST parser. Pinned EXACTLY to the spec's named 0.8.0 (tech-stack line 12).
+  # This pin, PLUS its transitive swift-cmark, are the branch's expected Package.resolved additions for
+  # 7a — the recorded two-pin baseline (structural decision 4). The rendered-editor candidate
+  # swift-markdown-engine is a separate view dependency introduced at 7d, where a real target consumes
+  # it; adding it earlier would pin its own transitives (HighlighterSwift, SwiftMath) against no
+  # consuming 7a code. Adoption of any candidate is NOT decided here — the verdict locks at Task 9.
+  SwiftMarkdown:
+    url: https://github.com/apple/swift-markdown
+    exactVersion: 0.8.0
+  # Task 7d rendered-editor candidate. Pinned EXACTLY to the approved 0.12.0 candidate and
+  # consumed by the real AppKit/TextKit render path. Its package graph resolves HighlighterSwift
+  # and SwiftMath even though the proof links only the dependency-free MarkdownEngine core product;
+  # adoption remains deferred to Task 9.
+  SwiftMarkdownEngine:
+    url: https://github.com/nodes-app/swift-markdown-engine
+    exactVersion: 0.12.0
+
+targets:
+  ProofHarness:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Shared
+        excludes:
+          - Tests
+          - TestFixtures
+    settings:
+      base:
+        DEFINES_MODULE: true
+        GENERATE_INFOPLIST_FILE: true
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.proofs.harness
+        SKIP_INSTALL: true
+
+  ProofHarnessTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Shared/Tests
+      - path: Shared/TestFixtures
+        buildPhase: resources
+    dependencies:
+      - target: ProofHarness
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: true
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.proofs.harness-tests
+
+  LifecycleProtocol:
+    type: library.static
+    platform: macOS
+    sources:
+      - path: Lifecycle/Protocol
+    settings:
+      base:
+        MACH_O_TYPE: staticlib
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.proofs.lifecycle.protocol
+        SKIP_INSTALL: true
+        SWIFT_INSTALL_OBJC_HEADER: false
+
+  ProofEngine:
+    type: tool
+    platform: macOS
+    sources:
+      - path: Lifecycle/ProofEngine
+    dependencies:
+      - target: LifecycleProtocol
+    settings:
+      base:
+        PRODUCT_NAME: ProofEngine
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.proofs.lifecycle.engine
+        CODE_SIGNING_ALLOWED: true
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: Apple Development
+        DEVELOPMENT_TEAM: $(COMMANDOS_PROOF_DEVELOPMENT_TEAM)
+        ENABLE_HARDENED_RUNTIME: true
+        SWIFT_INSTALL_OBJC_HEADER: false
+        SKIP_INSTALL: true
+
+  ProofSessionHost:
+    type: tool
+    platform: macOS
+    sources:
+      - path: Lifecycle/ProofSessionHost
+      - path: Lifecycle/Shared/ProofProcessIdentity.swift
+    dependencies:
+      - target: LifecycleProtocol
+    settings:
+      base:
+        PRODUCT_NAME: ProofSessionHost
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.proofs.lifecycle.sessionhost
+        CODE_SIGNING_ALLOWED: true
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: Apple Development
+        DEVELOPMENT_TEAM: $(COMMANDOS_PROOF_DEVELOPMENT_TEAM)
+        ENABLE_HARDENED_RUNTIME: true
+        SWIFT_INSTALL_OBJC_HEADER: false
+        SKIP_INSTALL: true
+
+  ProofMacApp:
+    type: application
+    platform: macOS
+    sources:
+      - path: Lifecycle/ProofMacApp
+      - path: Lifecycle/Shared/ProofProcessIdentity.swift
+      - path: Lifecycle/UpdateHarness
+      - path: Lifecycle/Resources/com.commandos.proof.engine.plist
+        buildPhase:
+          copyFiles:
+            destination: wrapper
+            subpath: Contents/Library/LaunchAgents
+    dependencies:
+      - target: LifecycleProtocol
+      - target: ProofEngine
+        copy:
+          destination: executables
+          codeSign: true
+      - target: ProofSessionHost
+        copy:
+          destination: executables
+          codeSign: true
+      - package: Sparkle
+    info:
+      path: Lifecycle/ProofMacApp/Info.plist
+      properties:
+        CFBundleName: ProofMacApp
+        CFBundleDisplayName: CommandOS Lifecycle Proof
+        LSUIElement: true
+        LSMinimumSystemVersion: "14.0"
+        SUFeedURL: http://127.0.0.1:8377/appcast.xml
+        SUPublicEDKey: $(COMMANDOS_PROOF_SPARKLE_PUBLIC_ED_KEY)
+        SUEnableAutomaticChecks: false
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+    settings:
+      base:
+        PRODUCT_NAME: ProofMacApp
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.proofs.lifecycle.app
+        CODE_SIGNING_ALLOWED: true
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: Apple Development
+        DEVELOPMENT_TEAM: $(COMMANDOS_PROOF_DEVELOPMENT_TEAM)
+        ENABLE_HARDENED_RUNTIME: true
+
+  LifecycleProofTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Lifecycle/LifecycleTests
+      - path: Lifecycle/ProofSessionHost/HostRegistry.swift
+      - path: Lifecycle/Shared/ProofProcessIdentity.swift
+      - path: Lifecycle/UpdateHarness/ReleaseManifest.swift
+      - path: Lifecycle/UpdateHarness/UpdateHealthCheck.swift
+    dependencies:
+      - target: LifecycleProtocol
+      - target: ProofHarness
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: true
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.proofs.lifecycle.tests
+
+  PersistencePrototype:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Persistence/EncryptedJournalPrototype
+    dependencies:
+      - package: GRDB
+    settings:
+      base:
+        DEFINES_MODULE: true
+        GENERATE_INFOPLIST_FILE: true
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.proofs.persistence.prototype
+        SKIP_INSTALL: true
+
+  PersistenceProofTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Persistence/PersistenceProofTests
+    dependencies:
+      - target: PersistencePrototype
+      - target: ProofHarness
+      - package: GRDB
+      # Build-only dependency: the fault probe is spawned as a subprocess, never linked or embedded.
+      # It builds into the shared products directory so the recovery tests can locate the executable.
+      - target: PersistenceFaultProbe
+        link: false
+        embed: false
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: true
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.proofs.persistence.tests
+
+  PersistenceFaultProbe:
+    type: tool
+    platform: macOS
+    sources:
+      - path: Persistence/FaultProbe
+    dependencies:
+      - target: PersistencePrototype
+    settings:
+      base:
+        PRODUCT_NAME: PersistenceFaultProbe
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.proofs.persistence.faultprobe
+        SWIFT_INSTALL_OBJC_HEADER: false
+        SKIP_INSTALL: true
+
+  TerminalPrototype:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Terminal/PTYPrototype
+    settings:
+      base:
+        DEFINES_MODULE: true
+        GENERATE_INFOPLIST_FILE: true
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.proofs.terminal.prototype
+        SKIP_INSTALL: true
+
+  TerminalProofTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Terminal/TerminalProofTests
+    dependencies:
+      - target: TerminalPrototype
+      - target: ProofHarness
+      # Task 4d renderer-evaluation candidate — linked into the test target so the accessibility
+      # leg can render the recorded frame stream through SwiftTerm's AppKit TerminalView and inspect
+      # its NSAccessibility semantics in-process. Verdict only; adoption locks at Task 9 (Ruling R3).
+      - package: SwiftTerm
+      # Build-only dependency: the terminal harness is spawned onto the PTY slave, never linked or
+      # embedded. It builds into the shared products directory so the proof tests can locate the
+      # executable (the same pattern as PersistenceFaultProbe).
+      - target: TerminalHarness
+        link: false
+        embed: false
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: true
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.proofs.terminal.tests
+
+  TerminalHarness:
+    type: tool
+    platform: macOS
+    sources:
+      - path: Terminal/TerminalHarness
+    dependencies:
+      - target: TerminalPrototype
+    settings:
+      base:
+        PRODUCT_NAME: TerminalHarness
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.proofs.terminal.harness
+        SWIFT_INSTALL_OBJC_HEADER: false
+        SKIP_INSTALL: true
+
+  MessagingPrototype:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Messaging/DeliveryHarness
+      - path: Messaging/ProviderProbe
+      # O-11: the Messaging target consumes the Task-4 PTY sources by DIRECT source reference so the
+      # guarded launcher can spawn a live session and capture its process identity. Compile-in XOR
+      # framework dependency — this target NEVER links TerminalPrototype, so there is no duplicate type
+      # identity (the same pattern LifecycleProofTests uses for HostRegistry/ProofProcessIdentity).
+      # Minimal closed set: PTYSession references only ProcessIdentity + TerminalFrame.
+      - path: Terminal/PTYPrototype/PTYSession.swift
+      - path: Terminal/PTYPrototype/ProcessIdentity.swift
+      - path: Terminal/PTYPrototype/TerminalFrame.swift
+    dependencies:
+      - target: ProofHarness
+    settings:
+      base:
+        DEFINES_MODULE: true
+        GENERATE_INFOPLIST_FILE: true
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.proofs.messaging.prototype
+        SKIP_INSTALL: true
+
+  MessagingProofTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Messaging/MessagingProofTests
+    dependencies:
+      - target: MessagingPrototype
+      - target: ProofHarness
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: true
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.proofs.messaging.tests
+
+  RestrictedExecutionPrototype:
+    type: framework
+    platform: macOS
+    sources:
+      - path: RestrictedExecution/ActionBrokerPrototype
+    settings:
+      base:
+        DEFINES_MODULE: true
+        GENERATE_INFOPLIST_FILE: true
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.proofs.restrictedexecution.prototype
+        SKIP_INSTALL: true
+
+  EscapeAttemptHarness:
+    type: tool
+    platform: macOS
+    sources:
+      - path: RestrictedExecution/EscapeAttemptHarness
+    dependencies:
+      # Reuse Task 4's process-identity module by dependency; never compile-copy Terminal sources.
+      - target: TerminalPrototype
+        link: true
+        embed: false
+    settings:
+      base:
+        PRODUCT_NAME: EscapeAttemptHarness
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.proofs.restrictedexecution.escapeharness
+        SWIFT_INSTALL_OBJC_HEADER: false
+        SKIP_INSTALL: true
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path"
+
+  RestrictedExecutionProofTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: RestrictedExecution/RestrictedExecutionProofTests
+    dependencies:
+      - target: RestrictedExecutionPrototype
+      - target: ProofHarness
+      - target: TerminalPrototype
+      - target: EscapeAttemptHarness
+        link: false
+        embed: false
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: true
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.proofs.restrictedexecution.tests
+
+  MarkdownPrototype:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Markdown/RenderedEditorPrototype
+    dependencies:
+      - package: SwiftMarkdown
+        product: Markdown
+      - package: SwiftMarkdownEngine
+        product: MarkdownEngine
+    settings:
+      base:
+        DEFINES_MODULE: true
+        GENERATE_INFOPLIST_FILE: true
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.proofs.markdown.prototype
+        SKIP_INSTALL: true
+
+  MarkdownProofTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Markdown/MarkdownProofTests
+      - path: Markdown/Corpus
+        buildPhase: resources
+    dependencies:
+      - target: MarkdownPrototype
+      - target: ProofHarness
+      - package: SwiftMarkdown
+        product: Markdown
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: true
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.proofs.markdown.tests
+
+schemes:
+  ProofHarnessTests:
+    build:
+      targets:
+        ProofHarness: all
+        ProofHarnessTests:
+          - test
+    test:
+      targets:
+        - ProofHarnessTests
+
+  LifecycleProofTests:
+    build:
+      targets:
+        LifecycleProtocol: all
+        ProofHarness: all
+        ProofMacApp: all
+        LifecycleProofTests:
+          - test
+    test:
+      targets:
+        - LifecycleProofTests
+
+  PersistenceProofTests:
+    build:
+      targets:
+        PersistencePrototype: all
+        ProofHarness: all
+        PersistenceProofTests:
+          - test
+    test:
+      targets:
+        - PersistenceProofTests
+
+  TerminalProofTests:
+    build:
+      targets:
+        TerminalPrototype: all
+        TerminalHarness: all
+        ProofHarness: all
+        TerminalProofTests:
+          - test
+    test:
+      targets:
+        - TerminalProofTests
+
+  MessagingProofTests:
+    build:
+      targets:
+        MessagingPrototype: all
+        ProofHarness: all
+        MessagingProofTests:
+          - test
+    test:
+      targets:
+        - MessagingProofTests
+
+  RestrictedExecutionProofTests:
+    build:
+      targets:
+        EscapeAttemptHarness: all
+        RestrictedExecutionPrototype: all
+        TerminalPrototype: all
+        ProofHarness: all
+        RestrictedExecutionProofTests:
+          - test
+    test:
+      targets:
+        - RestrictedExecutionProofTests
+
+  MarkdownProofTests:
+    build:
+      targets:
+        MarkdownPrototype: all
+        ProofHarness: all
+        MarkdownProofTests:
+          - test
+    test:
+      targets:
+        - MarkdownProofTests

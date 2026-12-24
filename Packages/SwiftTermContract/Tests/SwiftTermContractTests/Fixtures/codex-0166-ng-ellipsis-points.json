@@ -1,0 +1,51 @@
+{
+ "note": "Codex 0.166.0 PTY output of ng-ellipsis-x-1794467090, the narrow-goal lane's zero-spend capture (2026-11-12), the real TUI and a local stand-in answering 429 for a goal. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/narrowgoal-0166-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "l-goal-120",
+   "offset": 17321
+  },
+  {
+   "screen": "l-goal-102",
+   "offset": 19959
+  },
+  {
+   "screen": "l-goal-101",
+   "offset": 22593
+  },
+  {
+   "screen": "l-goal-100",
+   "offset": 25265
+  },
+  {
+   "screen": "l-goal-98",
+   "offset": 27927
+  },
+  {
+   "screen": "l-goal-97",
+   "offset": 30542
+  },
+  {
+   "screen": "l-goal-96",
+   "offset": 33153
+  },
+  {
+   "screen": "l-goal-95",
+   "offset": 35718
+  },
+  {
+   "screen": "l-goal-94",
+   "offset": 38296
+  },
+  {
+   "screen": "l-goal-80",
+   "offset": 40776
+  },
+  {
+   "screen": "l-goal-65",
+   "offset": 43215
+  }
+ ]
+}

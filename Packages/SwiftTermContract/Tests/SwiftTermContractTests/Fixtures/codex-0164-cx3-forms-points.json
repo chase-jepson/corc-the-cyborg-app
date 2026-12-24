@@ -1,0 +1,79 @@
+{
+ "note": "Codex 0.164.0 PTY output of cx3-forms2-f-1793617154, 120x40 unless a screen says otherwise, lane-cx3 zero-spend capture (2026-11-02), the real TUI and a local stand-in. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/cx3-0164-overlay-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "g-opt-form",
+   "offset": 19434
+  },
+  {
+   "screen": "g-opt-after-enter1",
+   "offset": 21079
+  },
+  {
+   "screen": "g-opt-after-enter2",
+   "offset": 22877
+  },
+  {
+   "screen": "g-req-form",
+   "offset": 34862
+  },
+  {
+   "screen": "g-req-empty-enter",
+   "offset": 36468
+  },
+  {
+   "screen": "g-req-typed",
+   "offset": 38141
+  },
+  {
+   "screen": "g-two-120",
+   "offset": 56988
+  },
+  {
+   "screen": "g-two-80",
+   "offset": 62256
+  },
+  {
+   "screen": "g-two-60",
+   "offset": 67345
+  },
+  {
+   "screen": "g-two-40",
+   "offset": 72293
+  },
+  {
+   "screen": "g-fast-form-50ms",
+   "offset": 93816
+  },
+  {
+   "screen": "g-fast-form-done",
+   "offset": 93816
+  },
+  {
+   "screen": "g-fast-exec-50ms",
+   "offset": 114414
+  },
+  {
+   "screen": "g-fast-exec-done",
+   "offset": 114414
+  },
+  {
+   "screen": "g-under-form",
+   "offset": 136076
+  },
+  {
+   "screen": "g-under-form-after",
+   "offset": 142556
+  },
+  {
+   "screen": "g-under-exec",
+   "offset": 159300
+  },
+  {
+   "screen": "g-under-exec-after",
+   "offset": 162122
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+diff --git a/Sources/SwiftTerm/Terminal.swift b/Sources/SwiftTerm/Terminal.swift
+index c992dda4..3754603c 100644
+--- a/Sources/SwiftTerm/Terminal.swift
++++ b/Sources/SwiftTerm/Terminal.swift
+@@ -686,3 +686,3 @@ open class Terminal {
+         {
+-            self == .vt200 || self == .buttonEventTracking || self == .anyEvent
++            self != .off
+         }
+@@ -692,3 +692,3 @@ open class Terminal {
+         {
+-            self != .off
++            self == .vt200 || self == .buttonEventTracking || self == .anyEvent
+         }
+@@ -7249,63 +7249,155 @@ open class Terminal {
+
+-            let startOffset = lineMap.text.distance(from: lineMap.text.startIndex, to: textRange.lowerBound)
+-            let endOffset = lineMap.text.distance(from: lineMap.text.startIndex, to: textRange.upperBound)
+-            guard startOffset < lineMap.cells.count else {
+-                continue
+-            }
+-            let boundedEndOffset = min(endOffset, lineMap.cells.count)
+-            guard boundedEndOffset > startOffset else {
+-                continue
++            if let result = implicitLinkMatch(in: textRange, lineMap: lineMap) {
++                return result
+             }
++        }
++        if let filenameRange = implicitFilenameRange(in: lineMap) {
++            return implicitLinkMatch(in: filenameRange, lineMap: lineMap)
++        }
++        return nil
++    }
+
+-            var containsTarget = false
+-            var rowStart: Int?
+-            var rowEnd: Int?
+-            var rowBounds: [Int: (start: Int, end: Int)] = [:]
+-            for idx in startOffset..<boundedEndOffset {
+-                let cell = lineMap.cells[idx]
+-                let cellEnd = cell.col + max(1, cell.width)
++    private func implicitLinkMatch(in textRange: Range<String.Index>, lineMap: GhosttyImplicitLineMap) -> LinkMatch?
++    {
++        let startOffset = lineMap.text.distance(from: lineMap.text.startIndex, to: textRange.lowerBound)
++        let endOffset = lineMap.text.distance(from: lineMap.text.startIndex, to: textRange.upperBound)
++        guard startOffset < lineMap.cells.count else {
++            return nil
++        }
++        let boundedEndOffset = min(endOffset, lineMap.cells.count)
++        guard boundedEndOffset > startOffset else {
++            return nil
++        }
+
+-                if var bounds = rowBounds[cell.row] {
+-                    bounds.start = min(bounds.start, cell.col)
+-                    bounds.end = max(bounds.end, cellEnd)
+-                    rowBounds[cell.row] = bounds
+-                } else {
+-                    rowBounds[cell.row] = (start: cell.col, end: cellEnd)
+-                }
++        var containsTarget = false
++        var rowStart: Int?
++        var rowEnd: Int?
++        var rowBounds: [Int: (start: Int, end: Int)] = [:]
++        for idx in startOffset..<boundedEndOffset {
++            let cell = lineMap.cells[idx]
++            let cellEnd = cell.col + max(1, cell.width)
+
+-                if cell.row == lineMap.targetRow {
+-                    rowStart = min(rowStart ?? cell.col, cell.col)
+-                    rowEnd = max(rowEnd ?? cellEnd, cellEnd)
+-                    if lineMap.targetCol >= cell.col && lineMap.targetCol < cellEnd {
+-                        containsTarget = true
+-                    }
++            if var bounds = rowBounds[cell.row] {
++                bounds.start = min(bounds.start, cell.col)
++                bounds.end = max(bounds.end, cellEnd)
++                rowBounds[cell.row] = bounds
++            } else {
++                rowBounds[cell.row] = (start: cell.col, end: cellEnd)
++            }
++
++            if cell.row == lineMap.targetRow {
++                rowStart = min(rowStart ?? cell.col, cell.col)
++                rowEnd = max(rowEnd ?? cellEnd, cellEnd)
++                if lineMap.targetCol >= cell.col && lineMap.targetCol < cellEnd {
++                    containsTarget = true
+                 }
+             }
+-            guard containsTarget,
+-                  let rowStart,
+-                  let rowEnd,
+-                  rowStart < rowEnd
+-            else {
+-                continue
++        }
++        guard containsTarget,
++              let rowStart,
++              let rowEnd,
++              rowStart < rowEnd
++        else {
++            return nil
++        }
++
++        let rowRanges = rowBounds
++            .keys
++            .sorted()
++            .compactMap { row -> LinkMatch.RowRange? in
++                guard let bounds = rowBounds[row], bounds.start < bounds.end else {
++                    return nil
++                }
++                return .init(row: row, range: bounds.start..<bounds.end)
+             }
+
+-            let rowRanges = rowBounds
+-                .keys
+-                .sorted()
+-                .compactMap { row -> LinkMatch.RowRange? in
+-                    guard let bounds = rowBounds[row], bounds.start < bounds.end else {
+-                        return nil
+-                    }
+-                    return .init(row: row, range: bounds.start..<bounds.end)
++        return LinkMatch(
++            text: String(lineMap.text[textRange]),
++            row: lineMap.targetRow,
++            range: rowStart..<rowEnd,
++            isExplicit: false,
++            rowRanges: rowRanges
++        )
++    }
++
++    // This scanner only examines the clicked logical line. It deliberately is not part of
++    // ghosttyImplicitLinkRegex: that regex also decides whether two hard rows may be joined.
++    // A filename in each row must never make a link across their seam.
++    private func implicitFilenameRange(in lineMap: GhosttyImplicitLineMap) -> Range<String.Index>?
++    {
++        guard let target = lineMap.cells.firstIndex(where: {
++            $0.row == lineMap.targetRow && lineMap.targetCol >= $0.col && lineMap.targetCol < $0.col + $0.width
++        }) else { return nil }
++        let characters = Array(lineMap.text)
++        guard target < characters.count else { return nil }
++        let maximum = 2048
++        func isOuterBoundary(_ ch: Character) -> Bool {
++            ch.isWhitespace || "()[]{}<>\"`".contains(ch)
++        }
++        func isValid(_ start: Int, _ end: Int, quoted: Bool) -> Bool {
++            guard start <= target, target < end, end - start <= maximum else { return false }
++            let token = String(characters[start..<end])
++            let parts = token.split(separator: ":", omittingEmptySubsequences: false)
++            guard (1...3).contains(parts.count) else { return false }
++            if parts.count > 1 {
++                guard parts.dropFirst().allSatisfy({ $0.count >= 1 && $0.count <= 9 && $0.allSatisfy(\.isNumber) })
++                else { return false }
++            }
++            let name = String(parts[0])
++            guard !name.isEmpty, name != ".", name != "..",
++                  name.contains(".") || parts.count > 1,
++                  !name.contains("/"), !name.contains("@"), !name.contains("$"),
++                  !name.hasSuffix("."),
++                  name.allSatisfy({ $0.isLetter || $0.isNumber || "_-.\u{27}".contains($0) || (quoted && $0 == " ") })
++            else { return false }
++            return true
++        }
++        func range(_ start: Int, _ end: Int) -> Range<String.Index> {
++            let lower = lineMap.text.index(lineMap.text.startIndex, offsetBy: start)
++            let upper = lineMap.text.index(lower, offsetBy: end - start)
++            return lower..<upper
++        }
++
++        // A paired quote can contain spaces. A single quote inside a name is ordinary text
++        // unless it closes a quote at a token boundary (O'Brien.txt stays whole).
++        if target > 0 {
++            quotes: for opener in stride(from: target - 1, through: max(0, target - maximum), by: -1) {
++                let quote = characters[opener]
++                guard "\"'`".contains(quote),
++                      opener == 0 || characters[opener - 1].isWhitespace || "([{<".contains(characters[opener - 1])
++                else { continue }
++                let limit = min(characters.count, opener + maximum + 2)
++                for closer in (opener + 1)..<limit where characters[closer] == quote {
++                    guard closer + 1 == characters.count || characters[closer + 1].isWhitespace || ")]}>.,;:!?".contains(characters[closer + 1])
++                    else { continue }
++                    // This quoted token already ended. The click belongs to a later token.
++                    if closer <= target { break quotes }
++                    guard isValid(opener + 1, closer, quoted: true) else { return nil }
++                    return range(opener + 1, closer)
+                 }
++                return nil
++            }
++        }
+
+-            return LinkMatch(
+-                text: String(lineMap.text[textRange]),
+-                row: lineMap.targetRow,
+-                range: rowStart..<rowEnd,
+-                isExplicit: false,
+-                rowRanges: rowRanges
+-            )
++        var start = target
++        while start > 0 && target - start < maximum && !isOuterBoundary(characters[start - 1]) {
++            start -= 1
+         }
+-        return nil
++        if start > 0 && !isOuterBoundary(characters[start - 1]) { return nil }
++        if start > 0 {
++            let before = characters[start - 1]
++            guard before.isWhitespace || "([{<".contains(before) else { return nil }
++            if "([{<".contains(before), start > 1 {
++                let beforeWrapper = characters[start - 2]
++                guard beforeWrapper.isWhitespace || "([{<".contains(beforeWrapper) else { return nil }
++            }
++        }
++        var end = target + 1
++        while end < characters.count && end - start <= maximum && !isOuterBoundary(characters[end]) {
++            end += 1
++        }
++        if end < characters.count && !isOuterBoundary(characters[end]) { return nil }
++        while end > start && ".,;:!?".contains(characters[end - 1]) { end -= 1 }
++        guard isValid(start, end, quoted: false) else { return nil }
++        return range(start, end)
+     }
+diff --git a/Sources/SwiftTerm/Mac/MacTerminalView.swift b/Sources/SwiftTerm/Mac/MacTerminalView.swift
+index ee60ce69..062e6024 100644
+--- a/Sources/SwiftTerm/Mac/MacTerminalView.swift
++++ b/Sources/SwiftTerm/Mac/MacTerminalView.swift
+@@ -2562,2 +2562,7 @@ open class TerminalView: NSView, NSTextInputClient, NSUserInterfaceValidations,
+     private var pendingSemanticClick: DispatchWorkItem?
++    // Keep the terminal app's mouse gesture paired while still allowing the
++    // host to open a Cmd-clicked link after the release is delivered.
++    private var reportedLeftMousePress = false
++    private var reportedPressExpectsRelease = false
++    private var reportedPressDragged = false
+     var semanticClickCoalescingDelay: TimeInterval = NSEvent.doubleClickInterval
+@@ -2569,2 +2574,5 @@ open class TerminalView: NSView, NSTextInputClient, NSUserInterfaceValidations,
+     open override func mouseDown(with event: NSEvent) {
++        reportedLeftMousePress = false
++        reportedPressExpectsRelease = false
++        reportedPressDragged = false
+         pendingSemanticClick?.cancel()
+@@ -2578,2 +2586,4 @@ open class TerminalView: NSView, NSTextInputClient, NSUserInterfaceValidations,
+         if allowMouseReporting && !shiftBypassesMouseReporting(for: event) && terminal.mouseMode.sendButtonPress() {
++            reportedLeftMousePress = true
++            reportedPressExpectsRelease = terminal.mouseMode.sendButtonRelease()
+             sharedMouseEvent(with: event)
+@@ -2626,3 +2636,11 @@ open class TerminalView: NSView, NSTextInputClient, NSUserInterfaceValidations,
+         updateHoverLink(at: hit, commandOverride: commandActive || event.modifierFlags.contains(.command))
+-        if let result = linkForClick(at: hit, hasCommandModifier: event.modifierFlags.contains(.command)) {
++        let hadReportedPress = reportedLeftMousePress
++        let didDrag = didSelectionDrag || reportedPressDragged
++        reportedLeftMousePress = false
++        reportedPressDragged = false
++        if hadReportedPress && reportedPressExpectsRelease {
++            sharedMouseEvent(with: event)
++        }
++        reportedPressExpectsRelease = false
++        if !didDrag, let result = linkForClick(at: hit, hasCommandModifier: event.modifierFlags.contains(.command)) {
+             terminalDelegate?.requestOpenLink(source: self, link: result.link, params: result.params)
+@@ -2630,2 +2648,3 @@ open class TerminalView: NSView, NSTextInputClient, NSUserInterfaceValidations,
+         }
++        if hadReportedPress { return }
+         if allowMouseReporting && !shiftBypassesMouseReporting(for: event) && terminal.mouseMode.sendButtonRelease() {
+@@ -2682,2 +2701,3 @@ open class TerminalView: NSView, NSTextInputClient, NSUserInterfaceValidations,
+     open override func mouseDragged(with event: NSEvent) {
++        if reportedLeftMousePress { reportedPressDragged = true }
+         let displayBuffer = terminal.displayBuffer

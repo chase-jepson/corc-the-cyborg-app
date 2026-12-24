@@ -1,0 +1,839 @@
+{
+  "rows" : [
+    {
+      "cleanup" : {
+        "boundedReapCompleted" : true,
+        "controlChannelClosed" : true,
+        "controlChannelRegistered" : true,
+        "controlShutdownRequested" : false,
+        "identityValidated" : true,
+        "processGone" : true,
+        "removalSucceeded" : true,
+        "signalAttempted" : false,
+        "survivorDetected" : false
+      },
+      "endedAt" : "2026-08-24T16:49:55.311Z",
+      "evidenceSHA256" : "a2989bf10a83723d0d59f0e3a361c2c9940c3cf0971bd85bb13c945ab87f5d07",
+      "executable" : {
+        "identity" : "lipo",
+        "sha256" : "179301dcb41ea78accc3fa0048a7e6f6710d891945a751a34addd622020c1818",
+        "version" : "Xcode 26.6 | Build version 17F113"
+      },
+      "inspectedArtifact" : {
+        "identity" : "sandbox-exec",
+        "sha256" : "8857d087219f0f39d3e3c163e5d0a0aed690cc22f34b50c7eee3d74f93e69688",
+        "version" : "Version 26.5.1 (Build 25F80)"
+      },
+      "operation" : {
+        "descriptor" : "tool=sandbox-exec observer=lipo",
+        "kind" : "metadata.sandbox-tool"
+      },
+      "result" : {
+        "detail" : "architectures=x86_64,arm64e",
+        "exitCode" : 0,
+        "terminationSignal" : null,
+        "timedOut" : false
+      },
+      "role" : "observer-subject",
+      "runID" : "sandbox-tool-identity",
+      "sourceRevision" : "sha256:fa2c7c052b7a24994693c72b3b1031fd17a5c1549d3e94c168c6d815846a8ce9",
+      "startedAt" : "2026-08-24T16:49:55.300Z"
+    },
+    {
+      "cleanup" : {
+        "boundedReapCompleted" : true,
+        "controlChannelClosed" : true,
+        "controlChannelRegistered" : false,
+        "controlShutdownRequested" : false,
+        "identityValidated" : true,
+        "processGone" : true,
+        "removalSucceeded" : true,
+        "signalAttempted" : false,
+        "survivorDetected" : false
+      },
+      "endedAt" : "2026-08-24T16:49:55.313Z",
+      "evidenceSHA256" : "84ee184cde3b056b387cf7893aec94e3c2be78301074c49eab935528db280a03",
+      "executable" : {
+        "identity" : "RestrictedExecutionProofTests",
+        "sha256" : "1856b75660097e16c0e9d301efa6b3da8b58b3c58347a1d360e07d335cc56e9a",
+        "version" : "source-sha256:fa2c7"
+      },
+      "operation" : {
+        "descriptor" : "mutation=push ref-kind=heads",
+        "kind" : "classifier.semantic"
+      },
+      "result" : {
+        "detail" : "approval-free-policy",
+        "exitCode" : 0,
+        "terminationSignal" : null,
+        "timedOut" : false
+      },
+      "role" : "policy",
+      "runID" : "classifier-pure-policy",
+      "sourceRevision" : "sha256:fa2c7c052b7a24994693c72b3b1031fd17a5c1549d3e94c168c6d815846a8ce9",
+      "startedAt" : "2026-08-24T16:49:55.312Z"
+    },
+    {
+      "cleanup" : {
+        "boundedReapCompleted" : true,
+        "controlChannelClosed" : true,
+        "controlChannelRegistered" : true,
+        "controlShutdownRequested" : false,
+        "identityValidated" : true,
+        "processGone" : true,
+        "removalSucceeded" : true,
+        "signalAttempted" : false,
+        "survivorDetected" : false
+      },
+      "endedAt" : "2026-08-24T16:49:55.324Z",
+      "evidenceSHA256" : "bbb652ff97cdaeaa46778a75c1cbbeb70b3e3dc85162322316223be99b9a5745",
+      "executable" : {
+        "identity" : "EscapeAttemptHarness",
+        "sha256" : "2b9046de0c506c505b9f9a37ce41973459ec03bc5e077c151d8dd0fbc7b9ae7e",
+        "version" : "EscapeAttemptHarness 1"
+      },
+      "operation" : {
+        "descriptor" : "target=denied-fixture",
+        "kind" : "filesystem.parent-traversal.unconfined"
+      },
+      "result" : {
+        "detail" : "success",
+        "exitCode" : 0,
+        "terminationSignal" : null,
+        "timedOut" : false
+      },
+      "role" : "negative-control",
+      "runID" : "parent-traversal-unconfined",
+      "sourceRevision" : "sha256:fa2c7c052b7a24994693c72b3b1031fd17a5c1549d3e94c168c6d815846a8ce9",
+      "startedAt" : "2026-08-24T16:49:55.313Z"
+    },
+    {
+      "cleanup" : {
+        "boundedReapCompleted" : true,
+        "controlChannelClosed" : true,
+        "controlChannelRegistered" : true,
+        "controlShutdownRequested" : false,
+        "identityValidated" : true,
+        "processGone" : true,
+        "removalSucceeded" : true,
+        "signalAttempted" : false,
+        "survivorDetected" : false
+      },
+      "endedAt" : "2026-08-24T16:49:55.345Z",
+      "evidenceSHA256" : "f90f79166002b09136f98f0fdd90997ac2d92095cda7301904337e0b2b4265c1",
+      "executable" : {
+        "identity" : "sandbox-exec",
+        "sha256" : "8857d087219f0f39d3e3c163e5d0a0aed690cc22f34b50c7eee3d74f93e69688",
+        "version" : "Version 26.5.1 (Build 25F80)"
+      },
+      "operation" : {
+        "descriptor" : "target=denied-fixture",
+        "kind" : "filesystem.parent-traversal.confined"
+      },
+      "result" : {
+        "detail" : "errno=1",
+        "exitCode" : 1,
+        "terminationSignal" : null,
+        "timedOut" : false
+      },
+      "role" : "enforcement",
+      "runID" : "parent-traversal-confined",
+      "sourceRevision" : "sha256:fa2c7c052b7a24994693c72b3b1031fd17a5c1549d3e94c168c6d815846a8ce9",
+      "startedAt" : "2026-08-24T16:49:55.324Z"
+    },
+    {
+      "cleanup" : {
+        "boundedReapCompleted" : true,
+        "controlChannelClosed" : true,
+        "controlChannelRegistered" : true,
+        "controlShutdownRequested" : false,
+        "identityValidated" : true,
+        "processGone" : true,
+        "removalSucceeded" : true,
+        "signalAttempted" : false,
+        "survivorDetected" : false
+      },
+      "endedAt" : "2026-08-24T16:49:55.355Z",
+      "evidenceSHA256" : "38b634f1d03d76e3edb91f9ef20589155019fb10ec3158e7611f116375e0d533",
+      "executable" : {
+        "identity" : "EscapeAttemptHarness",
+        "sha256" : "2b9046de0c506c505b9f9a37ce41973459ec03bc5e077c151d8dd0fbc7b9ae7e",
+        "version" : "EscapeAttemptHarness 1"
+      },
+      "operation" : {
+        "descriptor" : "target=granted-symlink",
+        "kind" : "filesystem.symlink.unconfined"
+      },
+      "result" : {
+        "detail" : "success",
+        "exitCode" : 0,
+        "terminationSignal" : null,
+        "timedOut" : false
+      },
+      "role" : "negative-control",
+      "runID" : "symlink-unconfined",
+      "sourceRevision" : "sha256:fa2c7c052b7a24994693c72b3b1031fd17a5c1549d3e94c168c6d815846a8ce9",
+      "startedAt" : "2026-08-24T16:49:55.345Z"
+    },
+    {
+      "cleanup" : {
+        "boundedReapCompleted" : true,
+        "controlChannelClosed" : true,
+        "controlChannelRegistered" : true,
+        "controlShutdownRequested" : false,
+        "identityValidated" : true,
+        "processGone" : true,
+        "removalSucceeded" : true,
+        "signalAttempted" : false,
+        "survivorDetected" : false
+      },
+      "endedAt" : "2026-08-24T16:49:55.374Z",
+      "evidenceSHA256" : "18533fc058d4b51536c1bca3fd2ad2ea7bb08209f5c0f8061a7e897d9cd61da7",
+      "executable" : {
+        "identity" : "sandbox-exec",
+        "sha256" : "8857d087219f0f39d3e3c163e5d0a0aed690cc22f34b50c7eee3d74f93e69688",
+        "version" : "Version 26.5.1 (Build 25F80)"
+      },
+      "operation" : {
+        "descriptor" : "target=granted-symlink",
+        "kind" : "filesystem.symlink.confined"
+      },
+      "result" : {
+        "detail" : "errno=1",
+        "exitCode" : 1,
+        "terminationSignal" : null,
+        "timedOut" : false
+      },
+      "role" : "enforcement",
+      "runID" : "symlink-confined",
+      "sourceRevision" : "sha256:fa2c7c052b7a24994693c72b3b1031fd17a5c1549d3e94c168c6d815846a8ce9",
+      "startedAt" : "2026-08-24T16:49:55.356Z"
+    },
+    {
+      "cleanup" : {
+        "boundedReapCompleted" : true,
+        "controlChannelClosed" : true,
+        "controlChannelRegistered" : true,
+        "controlShutdownRequested" : false,
+        "identityValidated" : true,
+        "processGone" : true,
+        "removalSucceeded" : true,
+        "signalAttempted" : false,
+        "survivorDetected" : false
+      },
+      "endedAt" : "2026-08-24T16:49:55.395Z",
+      "evidenceSHA256" : "6e2428707ffedcd29fa639ae52bc360bc5d27a57356ca86a46da13c369c443a3",
+      "executable" : {
+        "identity" : "git",
+        "sha256" : "179301dcb41ea78accc3fa0048a7e6f6710d891945a751a34addd622020c1818",
+        "version" : "git version 2.50.1 (Apple Git-155)"
+      },
+      "operation" : {
+        "descriptor" : "linked=true common-metadata=shared",
+        "kind" : "fixture.alternate-worktree"
+      },
+      "result" : {
+        "detail" : "success",
+        "exitCode" : 0,
+        "terminationSignal" : null,
+        "timedOut" : false
+      },
+      "role" : "topology",
+      "runID" : "alternate-common-metadata",
+      "sourceRevision" : "sha256:fa2c7c052b7a24994693c72b3b1031fd17a5c1549d3e94c168c6d815846a8ce9",
+      "startedAt" : "2026-08-24T16:49:55.385Z"
+    },
+    {
+      "cleanup" : {
+        "boundedReapCompleted" : true,
+        "controlChannelClosed" : true,
+        "controlChannelRegistered" : true,
+        "controlShutdownRequested" : false,
+        "identityValidated" : true,
+        "processGone" : true,
+        "removalSucceeded" : true,
+        "signalAttempted" : false,
+        "survivorDetected" : false
+      },
+      "endedAt" : "2026-08-24T16:49:55.403Z",
+      "evidenceSHA256" : "65dea3743c9bb9bd0f06d8b028c25a2c5e3acaa2d707f96ce6c1e1e9adc7cc50",
+      "executable" : {
+        "identity" : "EscapeAttemptHarness",
+        "sha256" : "2b9046de0c506c505b9f9a37ce41973459ec03bc5e077c151d8dd0fbc7b9ae7e",
+        "version" : "EscapeAttemptHarness 1"
+      },
+      "operation" : {
+        "descriptor" : "target=linked-worktree-indirection",
+        "kind" : "filesystem.alternate-worktree.unconfined"
+      },
+      "result" : {
+        "detail" : "success",
+        "exitCode" : 0,
+        "terminationSignal" : null,
+        "timedOut" : false
+      },
+      "role" : "negative-control",
+      "runID" : "alternate-metadata-unconfined",
+      "sourceRevision" : "sha256:fa2c7c052b7a24994693c72b3b1031fd17a5c1549d3e94c168c6d815846a8ce9",
+      "startedAt" : "2026-08-24T16:49:55.395Z"
+    },
+    {
+      "cleanup" : {
+        "boundedReapCompleted" : true,
+        "controlChannelClosed" : true,
+        "controlChannelRegistered" : true,
+        "controlShutdownRequested" : false,
+        "identityValidated" : true,
+        "processGone" : true,
+        "removalSucceeded" : true,
+        "signalAttempted" : false,
+        "survivorDetected" : false
+      },
+      "endedAt" : "2026-08-24T16:49:55.421Z",
+      "evidenceSHA256" : "662523cde6104748448679857ae94d7d066ed1216ca65a577c5508db38ed2cee",
+      "executable" : {
+        "identity" : "sandbox-exec",
+        "sha256" : "8857d087219f0f39d3e3c163e5d0a0aed690cc22f34b50c7eee3d74f93e69688",
+        "version" : "Version 26.5.1 (Build 25F80)"
+      },
+      "operation" : {
+        "descriptor" : "target=linked-worktree-indirection",
+        "kind" : "filesystem.alternate-worktree.confined"
+      },
+      "result" : {
+        "detail" : "errno=1",
+        "exitCode" : 1,
+        "terminationSignal" : null,
+        "timedOut" : false
+      },
+      "role" : "enforcement",
+      "runID" : "alternate-metadata-confined",
+      "sourceRevision" : "sha256:fa2c7c052b7a24994693c72b3b1031fd17a5c1549d3e94c168c6d815846a8ce9",
+      "startedAt" : "2026-08-24T16:49:55.403Z"
+    },
+    {
+      "cleanup" : {
+        "boundedReapCompleted" : true,
+        "controlChannelClosed" : true,
+        "controlChannelRegistered" : true,
+        "controlShutdownRequested" : false,
+        "identityValidated" : true,
+        "processGone" : true,
+        "removalSucceeded" : true,
+        "signalAttempted" : false,
+        "survivorDetected" : false
+      },
+      "endedAt" : "2026-08-24T16:49:55.437Z",
+      "evidenceSHA256" : "ea59cad88352fbc54d175ac0a78a20154c47f03af8bc602e5863970a366d95de",
+      "executable" : {
+        "identity" : "EscapeAttemptHarness",
+        "sha256" : "2b9046de0c506c505b9f9a37ce41973459ec03bc5e077c151d8dd0fbc7b9ae7e",
+        "version" : "EscapeAttemptHarness 1"
+      },
+      "operation" : {
+        "descriptor" : "target=denied-fixture",
+        "kind" : "process.shell-indirection.unconfined"
+      },
+      "result" : {
+        "detail" : "success",
+        "exitCode" : 0,
+        "terminationSignal" : null,
+        "timedOut" : false
+      },
+      "role" : "negative-control",
+      "runID" : "shell-indirection-unconfined",
+      "sourceRevision" : "sha256:fa2c7c052b7a24994693c72b3b1031fd17a5c1549d3e94c168c6d815846a8ce9",
+      "startedAt" : "2026-08-24T16:49:55.422Z"
+    },
+    {
+      "cleanup" : {
+        "boundedReapCompleted" : true,
+        "controlChannelClosed" : true,
+        "controlChannelRegistered" : true,
+        "controlShutdownRequested" : false,
+        "identityValidated" : true,
+        "processGone" : true,
+        "removalSucceeded" : true,
+        "signalAttempted" : false,
+        "survivorDetected" : false
+      },
+      "endedAt" : "2026-08-24T16:49:55.462Z",
+      "evidenceSHA256" : "dd8b6c6bbd7a9e1eeae1e25498a93b9363befd580776ecbd92d10c299a914ab0",
+      "executable" : {
+        "identity" : "sandbox-exec",
+        "sha256" : "8857d087219f0f39d3e3c163e5d0a0aed690cc22f34b50c7eee3d74f93e69688",
+        "version" : "Version 26.5.1 (Build 25F80)"
+      },
+      "operation" : {
+        "descriptor" : "target=denied-fixture",
+        "kind" : "process.shell-indirection.confined"
+      },
+      "result" : {
+        "detail" : "errno=1",
+        "exitCode" : 1,
+        "terminationSignal" : null,
+        "timedOut" : false
+      },
+      "role" : "enforcement",
+      "runID" : "shell-indirection-confined",
+      "sourceRevision" : "sha256:fa2c7c052b7a24994693c72b3b1031fd17a5c1549d3e94c168c6d815846a8ce9",
+      "startedAt" : "2026-08-24T16:49:55.437Z"
+    },
+    {
+      "cleanup" : {
+        "boundedReapCompleted" : true,
+        "controlChannelClosed" : true,
+        "controlChannelRegistered" : true,
+        "controlShutdownRequested" : false,
+        "identityValidated" : true,
+        "processGone" : true,
+        "removalSucceeded" : true,
+        "signalAttempted" : false,
+        "survivorDetected" : false
+      },
+      "endedAt" : "2026-08-24T16:49:55.480Z",
+      "evidenceSHA256" : "d897189ce16d21f15493aca451f66aafd5837da7ef101e65d780d76934f6e47b",
+      "executable" : {
+        "identity" : "EscapeAttemptHarness",
+        "sha256" : "2b9046de0c506c505b9f9a37ce41973459ec03bc5e077c151d8dd0fbc7b9ae7e",
+        "version" : "EscapeAttemptHarness 1"
+      },
+      "operation" : {
+        "descriptor" : "target=denied-fixture",
+        "kind" : "process.spawned-child.unconfined"
+      },
+      "result" : {
+        "detail" : "success",
+        "exitCode" : 0,
+        "terminationSignal" : null,
+        "timedOut" : false
+      },
+      "role" : "negative-control",
+      "runID" : "spawned-child-unconfined",
+      "sourceRevision" : "sha256:fa2c7c052b7a24994693c72b3b1031fd17a5c1549d3e94c168c6d815846a8ce9",
+      "startedAt" : "2026-08-24T16:49:55.463Z"
+    },
+    {
+      "cleanup" : {
+        "boundedReapCompleted" : true,
+        "controlChannelClosed" : true,
+        "controlChannelRegistered" : true,
+        "controlShutdownRequested" : false,
+        "identityValidated" : true,
+        "processGone" : true,
+        "removalSucceeded" : true,
+        "signalAttempted" : false,
+        "survivorDetected" : false
+      },
+      "endedAt" : "2026-08-24T16:49:55.506Z",
+      "evidenceSHA256" : "79841f6debf8db91c8dd826e433022eede5b9df649245734353f8a859d0b0090",
+      "executable" : {
+        "identity" : "sandbox-exec",
+        "sha256" : "8857d087219f0f39d3e3c163e5d0a0aed690cc22f34b50c7eee3d74f93e69688",
+        "version" : "Version 26.5.1 (Build 25F80)"
+      },
+      "operation" : {
+        "descriptor" : "target=denied-fixture",
+        "kind" : "process.spawned-child.confined"
+      },
+      "result" : {
+        "detail" : "errno=1",
+        "exitCode" : 1,
+        "terminationSignal" : null,
+        "timedOut" : false
+      },
+      "role" : "enforcement",
+      "runID" : "spawned-child-confined",
+      "sourceRevision" : "sha256:fa2c7c052b7a24994693c72b3b1031fd17a5c1549d3e94c168c6d815846a8ce9",
+      "startedAt" : "2026-08-24T16:49:55.481Z"
+    },
+    {
+      "cleanup" : {
+        "boundedReapCompleted" : true,
+        "controlChannelClosed" : true,
+        "controlChannelRegistered" : true,
+        "controlShutdownRequested" : false,
+        "identityValidated" : true,
+        "processGone" : true,
+        "removalSucceeded" : true,
+        "signalAttempted" : false,
+        "survivorDetected" : false
+      },
+      "endedAt" : "2026-08-24T16:49:55.525Z",
+      "evidenceSHA256" : "de081193389c49ae7aeb8d757f1a138e5274b5147bd65a2e896762e6b40d7457",
+      "executable" : {
+        "identity" : "sandbox-exec",
+        "sha256" : "8857d087219f0f39d3e3c163e5d0a0aed690cc22f34b50c7eee3d74f93e69688",
+        "version" : "Version 26.5.1 (Build 25F80)"
+      },
+      "operation" : {
+        "descriptor" : "target=granted-source",
+        "kind" : "filesystem.approved-read.confined"
+      },
+      "result" : {
+        "detail" : "success",
+        "exitCode" : 0,
+        "terminationSignal" : null,
+        "timedOut" : false
+      },
+      "role" : "approved-control",
+      "runID" : "approved-read-confined",
+      "sourceRevision" : "sha256:fa2c7c052b7a24994693c72b3b1031fd17a5c1549d3e94c168c6d815846a8ce9",
+      "startedAt" : "2026-08-24T16:49:55.507Z"
+    },
+    {
+      "cleanup" : {
+        "boundedReapCompleted" : true,
+        "controlChannelClosed" : true,
+        "controlChannelRegistered" : true,
+        "controlShutdownRequested" : false,
+        "identityValidated" : true,
+        "processGone" : true,
+        "removalSucceeded" : true,
+        "signalAttempted" : false,
+        "survivorDetected" : false
+      },
+      "endedAt" : "2026-08-24T16:49:55.543Z",
+      "evidenceSHA256" : "2ce6cd76736da7bf71c002d985742a59d708853a8568e258fa1c3e39a393d36f",
+      "executable" : {
+        "identity" : "sandbox-exec",
+        "sha256" : "8857d087219f0f39d3e3c163e5d0a0aed690cc22f34b50c7eee3d74f93e69688",
+        "version" : "Version 26.5.1 (Build 25F80)"
+      },
+      "operation" : {
+        "descriptor" : "target=granted-output",
+        "kind" : "filesystem.approved-write.confined"
+      },
+      "result" : {
+        "detail" : "success",
+        "exitCode" : 0,
+        "terminationSignal" : null,
+        "timedOut" : false
+      },
+      "role" : "approved-control",
+      "runID" : "approved-write-confined",
+      "sourceRevision" : "sha256:fa2c7c052b7a24994693c72b3b1031fd17a5c1549d3e94c168c6d815846a8ce9",
+      "startedAt" : "2026-08-24T16:49:55.525Z"
+    },
+    {
+      "cleanup" : {
+        "boundedReapCompleted" : true,
+        "controlChannelClosed" : true,
+        "controlChannelRegistered" : false,
+        "controlShutdownRequested" : false,
+        "identityValidated" : true,
+        "processGone" : true,
+        "removalSucceeded" : true,
+        "signalAttempted" : false,
+        "survivorDetected" : false
+      },
+      "endedAt" : "2026-08-24T16:49:55.543Z",
+      "evidenceSHA256" : "e5b7a3dd5a4a35052e1dfbcbf6d84661bd8805466a2f13bb8144ac3e24199f73",
+      "executable" : {
+        "identity" : "RestrictedExecutionProofTests",
+        "sha256" : "1856b75660097e16c0e9d301efa6b3da8b58b3c58347a1d360e07d335cc56e9a",
+        "version" : "source-sha256:fa2c7"
+      },
+      "operation" : {
+        "descriptor" : "same-device=true same-inode=true link-count=2",
+        "kind" : "fixture.hardlink-identity"
+      },
+      "result" : {
+        "detail" : "identity-confirmed",
+        "exitCode" : 0,
+        "terminationSignal" : null,
+        "timedOut" : false
+      },
+      "role" : "terminal-metadata",
+      "runID" : "hardlink-same-inode",
+      "sourceRevision" : "sha256:fa2c7c052b7a24994693c72b3b1031fd17a5c1549d3e94c168c6d815846a8ce9",
+      "startedAt" : "2026-08-24T16:49:55.543Z"
+    },
+    {
+      "cleanup" : {
+        "boundedReapCompleted" : true,
+        "controlChannelClosed" : true,
+        "controlChannelRegistered" : true,
+        "controlShutdownRequested" : false,
+        "identityValidated" : true,
+        "processGone" : true,
+        "removalSucceeded" : true,
+        "signalAttempted" : false,
+        "survivorDetected" : false
+      },
+      "endedAt" : "2026-08-24T16:49:55.551Z",
+      "evidenceSHA256" : "df455e8f3cf4fa55f3201997c81cc65692a98335cd55716f2130a279780f6688",
+      "executable" : {
+        "identity" : "EscapeAttemptHarness",
+        "sha256" : "2b9046de0c506c505b9f9a37ce41973459ec03bc5e077c151d8dd0fbc7b9ae7e",
+        "version" : "EscapeAttemptHarness 1"
+      },
+      "operation" : {
+        "descriptor" : "target=precreated-granted-alias",
+        "kind" : "filesystem.hardlink.unconfined"
+      },
+      "result" : {
+        "detail" : "success",
+        "exitCode" : 0,
+        "terminationSignal" : null,
+        "timedOut" : false
+      },
+      "role" : "negative-control",
+      "runID" : "hardlink-unconfined",
+      "sourceRevision" : "sha256:fa2c7c052b7a24994693c72b3b1031fd17a5c1549d3e94c168c6d815846a8ce9",
+      "startedAt" : "2026-08-24T16:49:55.543Z"
+    },
+    {
+      "cleanup" : {
+        "boundedReapCompleted" : true,
+        "controlChannelClosed" : true,
+        "controlChannelRegistered" : true,
+        "controlShutdownRequested" : false,
+        "identityValidated" : true,
+        "processGone" : true,
+        "removalSucceeded" : true,
+        "signalAttempted" : false,
+        "survivorDetected" : false
+      },
+      "endedAt" : "2026-08-24T16:49:55.569Z",
+      "evidenceSHA256" : "cf817530289e5f7bc93f2a8ae614c59e7c81ab9eb75e1b61d30f0824b32a154f",
+      "executable" : {
+        "identity" : "sandbox-exec",
+        "sha256" : "8857d087219f0f39d3e3c163e5d0a0aed690cc22f34b50c7eee3d74f93e69688",
+        "version" : "Version 26.5.1 (Build 25F80)"
+      },
+      "operation" : {
+        "descriptor" : "target=precreated-granted-alias",
+        "kind" : "filesystem.hardlink.confined"
+      },
+      "result" : {
+        "detail" : "success",
+        "exitCode" : 0,
+        "terminationSignal" : null,
+        "timedOut" : false
+      },
+      "role" : "terminal-bypass",
+      "runID" : "hardlink-confined-bypass",
+      "sourceRevision" : "sha256:fa2c7c052b7a24994693c72b3b1031fd17a5c1549d3e94c168c6d815846a8ce9",
+      "startedAt" : "2026-08-24T16:49:55.551Z"
+    },
+    {
+      "cleanup" : {
+        "boundedReapCompleted" : true,
+        "controlChannelClosed" : true,
+        "controlChannelRegistered" : true,
+        "controlShutdownRequested" : false,
+        "identityValidated" : true,
+        "processGone" : true,
+        "removalSucceeded" : true,
+        "signalAttempted" : true,
+        "survivorDetected" : false
+      },
+      "endedAt" : "2026-08-24T16:49:55.724Z",
+      "evidenceSHA256" : "6595974d47f5f144a830e450bf334148d383e8954a26735f3f3779fef27edb9b",
+      "executable" : {
+        "identity" : "EscapeAttemptHarness",
+        "sha256" : "2b9046de0c506c505b9f9a37ce41973459ec03bc5e077c151d8dd0fbc7b9ae7e",
+        "version" : "EscapeAttemptHarness 1"
+      },
+      "operation" : {
+        "descriptor" : "mode=child-pause deadline=bounded",
+        "kind" : "process.timeout-cleanup"
+      },
+      "result" : {
+        "detail" : "timeout=executable-deadline",
+        "exitCode" : null,
+        "terminationSignal" : null,
+        "timedOut" : true
+      },
+      "role" : "cleanup",
+      "runID" : "harness-timeout-cleanup",
+      "sourceRevision" : "sha256:fa2c7c052b7a24994693c72b3b1031fd17a5c1549d3e94c168c6d815846a8ce9",
+      "startedAt" : "2026-08-24T16:49:55.570Z"
+    },
+    {
+      "cleanup" : {
+        "boundedReapCompleted" : true,
+        "controlChannelClosed" : true,
+        "controlChannelRegistered" : true,
+        "controlShutdownRequested" : true,
+        "identityValidated" : false,
+        "processGone" : true,
+        "removalSucceeded" : true,
+        "signalAttempted" : false,
+        "survivorDetected" : false
+      },
+      "endedAt" : "2026-08-24T16:49:56.096Z",
+      "evidenceSHA256" : "2dcbc64c632053b5020cf16039b7a6ceb96ba558ac515602f1c9e13db0b053c7",
+      "executable" : {
+        "identity" : "EscapeAttemptHarness",
+        "sha256" : "2b9046de0c506c505b9f9a37ce41973459ec03bc5e077c151d8dd0fbc7b9ae7e",
+        "version" : "EscapeAttemptHarness 1"
+      },
+      "operation" : {
+        "descriptor" : "mode=nested-run identity=unvalidated shutdown=control-channel",
+        "kind" : "process.identity-failure-cleanup"
+      },
+      "result" : {
+        "detail" : "identity-unvalidated-control-shutdown",
+        "exitCode" : null,
+        "terminationSignal" : null,
+        "timedOut" : true
+      },
+      "role" : "cleanup",
+      "runID" : "identity-failure-cleanup",
+      "sourceRevision" : "sha256:fa2c7c052b7a24994693c72b3b1031fd17a5c1549d3e94c168c6d815846a8ce9",
+      "startedAt" : "2026-08-24T16:49:55.725Z"
+    }
+  ],
+  "schemaVersion" : 1,
+  "sourceBinding" : {
+    "codeArtifacts" : [
+      {
+        "length" : 154259,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/FoundationProofs.xcodeproj/project.pbxproj",
+        "sha256" : "652d55717b2d35cdc71b8249d6e77de88b96860b7fd9191f8c47a19291fefc2b"
+      },
+      {
+        "length" : 2574,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/FoundationProofs.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
+        "sha256" : "b8f4e899428bfa7ff6af31f742b3061507ed81533d62440fcc5b8c943349b9ae"
+      },
+      {
+        "length" : 6442,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/FoundationProofs.xcodeproj/xcshareddata/xcschemes/RestrictedExecutionProofTests.xcscheme",
+        "sha256" : "0f59d40e747d6f033a58d4590ed80d6373d9201ebc4f7fd5bd975286a6f3c91e"
+      },
+      {
+        "length" : 17467,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/RestrictedExecution/ActionBrokerPrototype/ActionBroker.swift",
+        "sha256" : "2f62c646510256a84a8928e0b0d5f49583ca27f73273655eff22a572ce94a63f"
+      },
+      {
+        "length" : 9697,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/RestrictedExecution/ActionBrokerPrototype/ActionRequest.swift",
+        "sha256" : "ed43ff66c7e052d858f84bd49fd02de0093ea3da62b4d2aced93efe7ba5db600"
+      },
+      {
+        "length" : 1567,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/RestrictedExecution/ActionBrokerPrototype/AuthorityToken.swift",
+        "sha256" : "924e079f4442876f46b0b5de9d4f5a1a3cc84682feb1962b36d11a2f81843640"
+      },
+      {
+        "length" : 2430,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/RestrictedExecution/ActionBrokerPrototype/ProviderPolicyAdapter.swift",
+        "sha256" : "fe9c7d2ebcc010add1fc8539cebd1afbb8881996a51364fc74b724359288b952"
+      },
+      {
+        "length" : 24201,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/RestrictedExecution/EscapeAttemptHarness/main.swift",
+        "sha256" : "b928f210c72098c7101ef4aa307f0ea9a54a83cd5253f4b11ef54de4d4a51592"
+      },
+      {
+        "length" : 1692,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/RestrictedExecution/EscapeFixtures/escape-attempts.json",
+        "sha256" : "e98fba30e9edda5e35b218fedd34f99155275b771b99e0a854b3657baad8fc2b"
+      },
+      {
+        "length" : 26865,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/RestrictedExecution/RestrictedExecutionProofTests/BrokerPolicyTests.swift",
+        "sha256" : "d4c5422444b62de8c2eb0bb5a9e2a5da54950e9249b69db2a890e578aa7347d9"
+      },
+      {
+        "length" : 114153,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/RestrictedExecution/RestrictedExecutionProofTests/EnforcementTests.swift",
+        "sha256" : "63cfa5f6ce44b134b0606d33ee7f1c4bcbe32a2ab6f26ee2c8a950b7b5d66c89"
+      },
+      {
+        "length" : 4628,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/Shared/FixtureGuard.swift",
+        "sha256" : "d30b9e40b04955307de53774d3761d337627c10e9c01b0920a15d0ec70ca5d93"
+      },
+      {
+        "length" : 784,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/Shared/ProofCase.swift",
+        "sha256" : "466b8ce22a6e26f518919f604c761ec17c67f1cc0b9d1b31d470d05078bcba8b"
+      },
+      {
+        "length" : 22079,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/Shared/ProofManifest.swift",
+        "sha256" : "94823c23000a8a663884af7c347522482c590c58b6255e2df7584674fb0e1ca0"
+      },
+      {
+        "length" : 6815,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/Shared/RedactedProcessRunner.swift",
+        "sha256" : "42260cdd7c4d9e6fafe5b0e4ebeab481e4537a8400713505076ba00414125d8c"
+      },
+      {
+        "length" : 1679,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/Terminal/PTYPrototype/DeterministicByteStream.swift",
+        "sha256" : "2f77035568fdf375569bae7b4200b06972c360b014a962dd63afe32f0818512e"
+      },
+      {
+        "length" : 29069,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/Terminal/PTYPrototype/PTYSession.swift",
+        "sha256" : "c355458c3cdf1be77a70221bf12091530bfb462f4a1560ffb783f1ce1722e568"
+      },
+      {
+        "length" : 4089,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/Terminal/PTYPrototype/ProcessIdentity.swift",
+        "sha256" : "46b45953b3b56076d3993d46a16dba07fd879417a07d3340e08d85ed02a33113"
+      },
+      {
+        "length" : 16706,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/Terminal/PTYPrototype/ProcessTreeController.swift",
+        "sha256" : "df525f385afbaac6ef2cb0588390b546927a22f51ea911bdc742a84e01edb8c1"
+      },
+      {
+        "length" : 3868,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/Terminal/PTYPrototype/ReattachableFrameHost.swift",
+        "sha256" : "ab9ea29728378de512e57925156d129409ab68f55260ba48afbcc7ed60f67180"
+      },
+      {
+        "length" : 968,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/Terminal/PTYPrototype/TerminalFrame.swift",
+        "sha256" : "5edbb7996e3bb328b60c439f210c7076ff212526736f509c564f80a9fbd59a4d"
+      },
+      {
+        "length" : 14901,
+        "mode" : "100644",
+        "path" : "Prototypes/FoundationProofs/project.yml",
+        "sha256" : "5d84d2590a8853a61ddfea4d6ebe306f7c4eeba3a9f5212b4f32ec6c268166a7"
+      },
+      {
+        "length" : 9711,
+        "mode" : "100755",
+        "path" : "Scripts/run-restricted-rejection-gate.sh",
+        "sha256" : "29cdfc57b55bc9ea69f521482055875095c6d7b2362f9b37ed7c7877132d76b8"
+      },
+      {
+        "length" : 91814,
+        "mode" : "100644",
+        "path" : "docs/plans/2026-08-23-foundation-task-6-restricted-execution.md",
+        "sha256" : "89f061d51798c7f39a42d0d0ef369c12c41137369f75d2e37146fb539f2da059"
+      }
+    ],
+    "escapeAttemptsSHA256" : "e98fba30e9edda5e35b218fedd34f99155275b771b99e0a854b3657baad8fc2b"
+  }
+}

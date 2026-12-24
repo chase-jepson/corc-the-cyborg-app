@@ -1,0 +1,48 @@
+{
+  "source": "~/projects/use-ai: frontend/style.css (:root) and frontend/main.js (THEMES)",
+  "commit": "5b5789cb4aa82e1514aa7854031e0fffb6f614e4",
+  "themes": {
+    "aurora-dark": {
+      "bg": "#0d0f17",
+      "card": "#21242c",
+      "card-border": "rgba(255,255,255,0.09)",
+      "text": "#f1f3f8",
+      "muted": "#8890a5",
+      "accent": "#ff7a1a",
+      "ok": "#4dffbb",
+      "warning": "#f5a124",
+      "critical": "#ef4444",
+      "track": "#2a2e38",
+      "overlay": "rgba(13,15,23,0.92)",
+      "accent-contrast": "#0d0f17"
+    },
+    "claude-dark": {
+      "bg": "#16161a",
+      "card": "#1f1f24",
+      "card-border": "#2c2c33",
+      "text": "#e8e6e3",
+      "muted": "#8b8b93",
+      "accent": "#d97757",
+      "ok": "#5b8def",
+      "warning": "#e5a63c",
+      "critical": "#e05252",
+      "track": "#33333b",
+      "overlay": "rgba(10, 10, 12, 0.92)",
+      "accent-contrast": "#1b1b1f"
+    },
+    "harbor-light": {
+      "bg": "#f7f8fb",
+      "card": "#eef1f6",
+      "card-border": "rgba(16,28,56,0.12)",
+      "text": "#0f1a33",
+      "muted": "#4b5875",
+      "accent": "#1e3a8a",
+      "ok": "#1f5d3a",
+      "warning": "#9a5210",
+      "critical": "#b91c1c",
+      "track": "#d5dbe6",
+      "overlay": "rgba(255,255,255,0.9)",
+      "accent-contrast": "#ffffff"
+    }
+  }
+}

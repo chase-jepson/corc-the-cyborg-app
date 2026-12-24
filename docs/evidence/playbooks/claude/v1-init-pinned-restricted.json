@@ -1,0 +1,84 @@
+{
+ "type": "system",
+ "subtype": "init",
+ "cwd": "/private/tmp/claude-501/pb0-scratch/repo.worktrees/playbook-probe",
+ "session_id": "00000000-0000-4000-8000-000000000001",
+ "tools": [
+  "Glob",
+  "Grep",
+  "Read"
+ ],
+ "mcp_servers": [],
+ "model": "claude-haiku-4-5-20251001",
+ "permissionMode": "dontAsk",
+ "slash_commands": {
+  "count": 54,
+  "first": [
+   "deep-research",
+   "design",
+   "design-sync",
+   "dataviz",
+   "update-config",
+   "verify"
+  ]
+ },
+ "terminal_slash_commands": [
+  "doctor",
+  "color",
+  "focus",
+  "reload-plugins"
+ ],
+ "apiKeySource": "none",
+ "claude_code_version": "2.1.286",
+ "output_style": "default",
+ "agents": {
+  "count": 5,
+  "first": [
+   "claude",
+   "Explore",
+   "general-purpose",
+   "Plan",
+   "statusline-setup"
+  ]
+ },
+ "skills": {
+  "count": 18,
+  "first": [
+   "deep-research",
+   "design",
+   "design-sync",
+   "dataviz",
+   "update-config",
+   "verify"
+  ]
+ },
+ "plugins": [
+  {
+   "name": "cc-plugin-agents-md",
+   "path": "builtin",
+   "source": "cc-plugin-agents-md@builtin"
+  },
+  {
+   "name": "cc-plugin-telemetry",
+   "path": "builtin",
+   "source": "cc-plugin-telemetry@builtin"
+  }
+ ],
+ "capabilities": [
+  "interrupt_receipt_v1",
+  "interrupt_cancel_queued_v1",
+  "msg_lifecycle_v1",
+  "sdk_mcp_tools_list_changed",
+  "sdk_mcp_manifests",
+  "mcp_read_resource_v1",
+  "mcp_tool_ui_meta_v1"
+ ],
+ "analytics_disabled": false,
+ "product_feedback_disabled": false,
+ "uuid": "00000000-0000-4000-8000-000000000002",
+ "messaging_socket_path": "/tmp/cc-socks/24394.sock",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "per_turn_effort_active": false,
+ "view_mode": "default"
+}

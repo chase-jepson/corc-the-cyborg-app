@@ -1,0 +1,19 @@
+{
+ "note": "Codex 0.164.0 PTY output of limit-l-1793603682, 120x40 unless a screen says otherwise, lane-cx1 zero-spend capture (2026-11-02), the real TUI and a local stand-in. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/cx1-0164-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "l-L0-after",
+   "offset": 14603
+  },
+  {
+   "screen": "l-L1-after-reset",
+   "offset": 16523
+  },
+  {
+   "screen": "l-L1-limit",
+   "offset": 16523
+  }
+ ]
+}

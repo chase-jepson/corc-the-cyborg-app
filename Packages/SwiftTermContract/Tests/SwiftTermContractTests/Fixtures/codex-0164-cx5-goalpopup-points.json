@@ -1,0 +1,75 @@
+{
+ "note": "Codex 0.164.0 PTY output of cx5-goalp-p-1793653927, zero-spend capture (2026-11-02), the real TUI and a local stand-in answering 429. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/cx5-0164-limit-screens.txt. Ids are fake, the same length.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "gp-goal-at-limit",
+   "offset": 15098
+  },
+  {
+   "screen": "gp-goal-at-limit-80",
+   "offset": 17384
+  },
+  {
+   "screen": "gp-goal-at-limit-60",
+   "offset": 19629
+  },
+  {
+   "screen": "gp-goal-at-limit-40",
+   "offset": 21708
+  },
+  {
+   "screen": "gp-goal-at-limit-30",
+   "offset": 23715
+  },
+  {
+   "screen": "gp-typed-goal",
+   "offset": 26071
+  },
+  {
+   "screen": "gp-typed-slash",
+   "offset": 26071
+  },
+  {
+   "screen": "gp-typed-goal-resume",
+   "offset": 26851
+  },
+  {
+   "screen": "gp-pasted-goal",
+   "offset": 27606
+  },
+  {
+   "screen": "gp-typed-erased",
+   "offset": 27606
+  },
+  {
+   "screen": "gp-pasted-goal-erased",
+   "offset": 27649
+  },
+  {
+   "screen": "gp-pasted-goal-resume",
+   "offset": 27649
+  },
+  {
+   "screen": "gp-pasted-whole-erased",
+   "offset": 28532
+  },
+  {
+   "screen": "gp-goal-paused",
+   "offset": 29340
+  },
+  {
+   "screen": "gp-goal-paused-80",
+   "offset": 31702
+  },
+  {
+   "screen": "gp-paused-pasted",
+   "offset": 33894
+  },
+  {
+   "screen": "gp-paused-resumed",
+   "offset": 34965
+  }
+ ]
+}

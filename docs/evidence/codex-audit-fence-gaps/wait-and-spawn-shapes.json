@@ -1,0 +1,23 @@
+{
+ "probe": "Live-shaped drive of code-mode wait and the collaboration tools, headless via a localhost stand-in that PLAYS the model (no sign-in, no real model); shipped audit argv at 3b7c0a97",
+ "projection_note": "The jsonl lines below are lossy PROJECTIONS of the CLI's --json lines, not raw lines; no raw lines were kept. Each item's id is dropped, the run's thread.started line is not recorded, sender_thread_id is not marked as the root or a sub-agent thread, and the arguments the stand-in played are not recorded. The projection also printed a prompt key on agent_message lines; a real agent_message item has id, type and text only (PP9 c4-2-events.jsonl line 3), so that key is removed here. Whether the shipped CodexStreamWatcher passes these items is INFERRED from the projections, not observed.",
+ "code_mode_wait": {
+  "how": "an exec cell yields early (Script running with cell ID N), then the model calls functions.wait on it",
+  "jsonl_items": [
+   "{\"event\": \"item.completed\", \"type\": \"agent_message\"}"
+  ],
+  "note": "code mode's functions.wait on its own running cell printed NO collab_tool_call against the stand-in; the cell completed. So the only known source of the D2 shape (the watcher's collab wait exception, CodexStreamWatcher.swift:79-82) is multi-agent v2's wait_agent; PP9 C4-2's item_2 was most likely wait_agent (inferred; PP9 records the cause as uncertain)."
+ },
+ "spawn_agent": {
+  "how": "the root calls collaboration.spawn_agent then collaboration.wait_agent; the sub-agent runs a sandboxed shell command",
+  "wait_agent_item": [
+   "{\"event\": \"item.started\", \"type\": \"collab_tool_call\", \"tool\": \"wait\", \"status\": \"in_progress\", \"receiver_thread_ids\": [], \"prompt\": null, \"agents_states\": {}, \"sender_thread_id\": \"<uuid>\"}",
+   "{\"event\": \"item.completed\", \"type\": \"collab_tool_call\", \"tool\": \"wait\", \"status\": \"completed\", \"receiver_thread_ids\": [], \"prompt\": null, \"agents_states\": {}, \"sender_thread_id\": \"<uuid>\"}",
+   "{\"event\": \"item.completed\", \"type\": \"agent_message\"}"
+  ],
+  "sub_agent_command_sandboxed": "the spawned sub-agent's exec_command ran under sandbox-exec; its read of an outside marker was denied (Operation not permitted); only the in-copy read worked",
+  "note": "spawn_agent/wait_agent WORK under the shipped argv despite --disable multi_agent. The sub-agent's shell is sandboxed the same way. Because spawn_agent prints no stream item, the CodexStreamWatcher cannot see or stop the spawn. This contradicts both premises of the D2 exception (CodexStreamWatcher.swift:79-82: code mode's wait prints as collab_tool_call; spawn_agent kills first): D2 passes a wait_agent that follows a spawn the watcher never sees. The match is INFERRED: the watcher passes only an exact field set that includes id, with a sender equal to the thread.started id, and these projections hold neither. The sub-agent stays sandboxed, so this is a watcher gap, not a fence breach. PP10 follow-up: re-decide D2 (keep it, or kill every collab item); live runs 1 and 3 decide it.",
+  "stream_items_observed": "spawn_agent printed NO stream item; only wait_agent surfaced, as a collab_tool_call with tool='wait' (empty receiver_thread_ids, prompt null, empty agents_states). send_message is not recorded: the 'how' above lists only spawn_agent and wait_agent."
+ },
+ "finding": "Code mode's wait printed no collab_tool_call against the stand-in. spawn_agent is offered, works, and printed NO stream item, so the watcher cannot catch the spawn (the sub-agent's commands are still sandboxed), and the D2 exception's premises do not hold (inferred from projections). A pinned model catalog with the audit model's tool_mode=null and multi_agent_version=null (the two fields were not isolated) drops the collaboration tools entirely (see code-mode-and-collab-off.json)."
+}

@@ -1,0 +1,36 @@
+{
+  "artifactHashes" : {
+    "update-archive" : "2470c032f42183d6bbcd76d32193a8c7b1dca444e2f54ca90ad84c6188c2cede"
+  },
+  "result" : {
+    "assertions" : [
+      {
+        "evidenceSHA256" : "2d40dd7d29302f997293eb167d56e47ecb4a54fdfc9d6e9e82978ac0b2243c35",
+        "name" : "staged-update-installed-live-over-loopback",
+        "passed" : true
+      }
+    ],
+    "constraints" : [
+      "Update staged over a 127.0.0.1 loopback appcast; no external host contacted.",
+      "The driver performs the bundle swap while the stage-update process exits (v1 bundle replaced by the verified v2); Sparkle's runtime downloader\/installer UI is not exercised.",
+      "v2 produced by re-signing v1 (a separate-DerivedData xcodebuild of v2 hits the SPM artifact-download hang)."
+    ],
+    "finishedAt" : "2026-08-20T03:31:48Z",
+    "negativeControl" : {
+      "evidenceSHA256" : "349819f9932c24b5e57e3549a93eeae95c25d919724cc36892f50109c6e549f7",
+      "name" : "tampered-appcast-rejected-over-loopback",
+      "passed" : true
+    },
+    "proofID" : "lifecycle",
+    "requirementIDs" : [
+      "lifecycle-update-live"
+    ],
+    "revision" : "1",
+    "sourceRevision" : "e82d5278598ab4875111596dca669f54e75fe51b",
+    "startedAt" : "2026-08-20T03:31:48Z",
+    "toolVersions" : {
+      "sparkle" : "2.9.6"
+    },
+    "verdict" : "accepted-with-constraint"
+  }
+}

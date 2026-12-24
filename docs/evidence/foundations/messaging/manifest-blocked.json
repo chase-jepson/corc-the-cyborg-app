@@ -1,0 +1,298 @@
+{
+  "cells" : [
+    {
+      "key" : {
+        "recipient" : "claude-personal",
+        "scenario" : "idle",
+        "sender" : "claude-personal"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "claude-personal",
+        "scenario" : "busy",
+        "sender" : "claude-personal"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "claude-work",
+        "scenario" : "idle",
+        "sender" : "claude-personal"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "claude-work",
+        "scenario" : "busy",
+        "sender" : "claude-personal"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "codex-personal",
+        "scenario" : "idle",
+        "sender" : "claude-personal"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "codex-personal",
+        "scenario" : "busy",
+        "sender" : "claude-personal"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "codex-work",
+        "scenario" : "idle",
+        "sender" : "claude-personal"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "codex-work",
+        "scenario" : "busy",
+        "sender" : "claude-personal"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "claude-personal",
+        "scenario" : "idle",
+        "sender" : "claude-work"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "claude-personal",
+        "scenario" : "busy",
+        "sender" : "claude-work"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "claude-work",
+        "scenario" : "idle",
+        "sender" : "claude-work"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "claude-work",
+        "scenario" : "busy",
+        "sender" : "claude-work"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "codex-personal",
+        "scenario" : "idle",
+        "sender" : "claude-work"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "codex-personal",
+        "scenario" : "busy",
+        "sender" : "claude-work"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "codex-work",
+        "scenario" : "idle",
+        "sender" : "claude-work"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "codex-work",
+        "scenario" : "busy",
+        "sender" : "claude-work"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "claude-personal",
+        "scenario" : "idle",
+        "sender" : "codex-personal"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "claude-personal",
+        "scenario" : "busy",
+        "sender" : "codex-personal"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "claude-work",
+        "scenario" : "idle",
+        "sender" : "codex-personal"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "claude-work",
+        "scenario" : "busy",
+        "sender" : "codex-personal"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "codex-personal",
+        "scenario" : "idle",
+        "sender" : "codex-personal"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "codex-personal",
+        "scenario" : "busy",
+        "sender" : "codex-personal"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "codex-work",
+        "scenario" : "idle",
+        "sender" : "codex-personal"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "codex-work",
+        "scenario" : "busy",
+        "sender" : "codex-personal"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "claude-personal",
+        "scenario" : "idle",
+        "sender" : "codex-work"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "claude-personal",
+        "scenario" : "busy",
+        "sender" : "codex-work"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "claude-work",
+        "scenario" : "idle",
+        "sender" : "codex-work"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "claude-work",
+        "scenario" : "busy",
+        "sender" : "codex-work"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "codex-personal",
+        "scenario" : "idle",
+        "sender" : "codex-work"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "codex-personal",
+        "scenario" : "busy",
+        "sender" : "codex-work"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "codex-work",
+        "scenario" : "idle",
+        "sender" : "codex-work"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    },
+    {
+      "key" : {
+        "recipient" : "codex-work",
+        "scenario" : "busy",
+        "sender" : "codex-work"
+      },
+      "note" : "live gate off (COMMANDOS_MESSAGING_LIVE unset)",
+      "verdict" : "blocked"
+    }
+  ],
+  "gate" : {
+    "claudeCLIAvailable" : false,
+    "codexCLIAvailable" : false,
+    "matrixPresent" : false,
+    "messagingLiveEnabled" : false
+  }
+}

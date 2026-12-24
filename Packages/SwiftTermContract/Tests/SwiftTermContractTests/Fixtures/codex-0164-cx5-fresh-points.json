@@ -1,0 +1,11 @@
+{
+ "note": "Codex 0.164.0 PTY output of cx5-fresh-f-1793638813, lane-cx5's zero-spend capture (2026-11-02), the real TUI and a local stand-in answering 429. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/cx5-0164-limit-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 80,
+ "rows": 24,
+ "points": [
+  {
+   "screen": "r-fresh-80x24",
+   "offset": 5120
+  }
+ ]
+}

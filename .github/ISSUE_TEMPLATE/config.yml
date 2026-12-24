@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Private security report
+    url: https://github.com/chase-jepson/corc-the-cyborg-app/security/advisories/new
+    about: Report credentials, unsafe automation, or other sensitive vulnerabilities privately.

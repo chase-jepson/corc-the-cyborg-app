@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "sourceCommit": "98079a0a047abf867e03adc0fad20acf2786320f",
+  "sourceFilesDifferFromCommit": false,
+  "copiedOn": "2026-10-26",
+  "files": [
+    {
+      "name": "corc-vector.svg",
+      "sourceSha256": "512227133e9a82b2395e064ca55e3016cb081173a3e98b29d96744a59daa2516",
+      "vendoredSha256": "512227133e9a82b2395e064ca55e3016cb081173a3e98b29d96744a59daa2516",
+      "bytes": 1297894
+    },
+    {
+      "name": "corc-arm-3d.js",
+      "sourceSha256": "5c13bb261e084f731f437c7b14984c2af80a68f11d4261fc85537d68f303f1aa",
+      "vendoredSha256": "5c13bb261e084f731f437c7b14984c2af80a68f11d4261fc85537d68f303f1aa",
+      "bytes": 12120
+    },
+    {
+      "name": "corc-renderer.js",
+      "sourceSha256": "7701215e6f5256dba815ded158bbb0c4b413b2fc94b6379414a04c5199402e46",
+      "vendoredSha256": "7701215e6f5256dba815ded158bbb0c4b413b2fc94b6379414a04c5199402e46",
+      "bytes": 15887
+    },
+    {
+      "name": "corc-animations.js",
+      "sourceSha256": "9e0e2268de134cd4c2615c6c4df917b24caddc80ac65adcb5cb0d82db57873e8",
+      "vendoredSha256": "9e0e2268de134cd4c2615c6c4df917b24caddc80ac65adcb5cb0d82db57873e8",
+      "bytes": 6877
+    },
+    {
+      "name": "corc-controller.js",
+      "sourceSha256": "c692b9153459072db20630d47212887371d5a6e23d62c8c194b4dbbdebff26a9",
+      "vendoredSha256": "c692b9153459072db20630d47212887371d5a6e23d62c8c194b4dbbdebff26a9",
+      "bytes": 3634
+    }
+  ],
+  "animations": [
+    {
+      "name": "talking",
+      "kind": "continuous",
+      "enabled": true
+    },
+    {
+      "name": "listening",
+      "kind": "continuous",
+      "enabled": true
+    },
+    {
+      "name": "thinking",
+      "kind": "continuous",
+      "enabled": true
+    },
+    {
+      "name": "reading-lens",
+      "kind": "continuous",
+      "enabled": true
+    },
+    {
+      "name": "processing",
+      "kind": "continuous",
+      "enabled": true
+    },
+    {
+      "name": "blink",
+      "kind": "one-shot",
+      "enabled": true
+    },
+    {
+      "name": "happy",
+      "kind": "one-shot",
+      "enabled": true
+    },
+    {
+      "name": "surprised",
+      "kind": "one-shot",
+      "enabled": true
+    },
+    {
+      "name": "confused",
+      "kind": "continuous",
+      "enabled": true
+    },
+    {
+      "name": "yawn",
+      "kind": "one-shot",
+      "enabled": true
+    },
+    {
+      "name": "idle",
+      "kind": "continuous",
+      "enabled": true
+    },
+    {
+      "name": "settle",
+      "kind": "one-shot",
+      "enabled": true
+    },
+    {
+      "name": "arm-stretch",
+      "kind": "one-shot",
+      "enabled": true
+    },
+    {
+      "name": "wave",
+      "kind": "one-shot",
+      "enabled": true
+    },
+    {
+      "name": "tiny-hop",
+      "kind": "one-shot",
+      "enabled": true
+    },
+    {
+      "name": "notification",
+      "kind": "one-shot",
+      "enabled": true
+    },
+    {
+      "name": "sleep",
+      "kind": "continuous",
+      "enabled": true
+    },
+    {
+      "name": "inflate-throat",
+      "kind": "one-shot",
+      "enabled": true
+    }
+  ]
+}

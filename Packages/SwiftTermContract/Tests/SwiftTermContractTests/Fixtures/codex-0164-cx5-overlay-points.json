@@ -1,0 +1,23 @@
+{
+ "note": "Codex 0.164.0 PTY output of cx5-overlay-o-1793638931, lane-cx5's zero-spend capture (2026-11-02), the real TUI and a local stand-in answering 429. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/cx5-0164-limit-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "o-overlay-limit",
+   "offset": 15482
+  },
+  {
+   "screen": "o-overlay-exec",
+   "offset": 17235
+  },
+  {
+   "screen": "o-overlay-esc",
+   "offset": 18571
+  },
+  {
+   "screen": "o-overlay-later",
+   "offset": 18571
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "ruling": "R29 (Chase, 2026-10-03): lock Codex's tool list for audits; remove code mode and the collaboration tools; accept a small list update per Codex version",
+ "codex_version": "codex-cli 0.157.1",
+ "source": {
+  "command": "codex debug models --bundled",
+  "how": "env -i with PATH=/usr/bin:/bin and a scratch HOME and CODEX_HOME (no sign-in, no config); no model, no network; exit 0, empty stderr",
+  "format": "one line of compact JSON, then a newline: {\"models\": [...]}, 11 models",
+  "bytes": 605341,
+  "sha256": "40613815a90ec48dd1ccef6cdf9ef3e0c94c8594812eccc1bd69afadea02ef14"
+ },
+ "pinned": {
+  "file": "Packages/PlaybookCore/Sources/PlaybookRunner/CodexToolLists/codex-cli-0.157.1.json",
+  "bytes": 605321,
+  "sha256": "9a1c0b23124d746e11c59b7f9d84bae6fee236eac6a66870c36eee608db8d1fc"
+ },
+ "transform": "Parse the source (key order kept), set tool_mode and multi_agent_version to null on every model, write it back the same way (compact, non-ASCII kept, one newline). An existing key keeps its place; a key the source left out (Codex leaves out a None field) is added at the end of that model. The same writer reproduces the source byte for byte. Nothing else changes.",
+ "models_before": [
+  {
+   "slug": "gpt-6-astra",
+   "tool_mode": "code_mode_only",
+   "multi_agent_version": "v2"
+  },
+  {
+   "slug": "gpt-6-sol",
+   "tool_mode": "code_mode_only",
+   "multi_agent_version": "v2"
+  },
+  {
+   "slug": "gpt-6-luna",
+   "tool_mode": "code_mode_only",
+   "multi_agent_version": "v2"
+  },
+  {
+   "slug": "gpt-5.6-sol",
+   "tool_mode": "code_mode_only",
+   "multi_agent_version": "v2"
+  },
+  {
+   "slug": "gpt-5.6-terra",
+   "tool_mode": "code_mode_only",
+   "multi_agent_version": "v2"
+  },
+  {
+   "slug": "gpt-5.6-luna",
+   "tool_mode": "code_mode_only",
+   "multi_agent_version": "v1"
+  },
+  {
+   "slug": "gpt-daybreak-blue-latest",
+   "tool_mode": "code_mode_only",
+   "multi_agent_version": "v2"
+  },
+  {
+   "slug": "gpt-daybreak-red-latest",
+   "tool_mode": "code_mode_only",
+   "multi_agent_version": "v2"
+  },
+  {
+   "slug": "gpt-5.5",
+   "tool_mode": "(absent)",
+   "multi_agent_version": "(absent)"
+  },
+  {
+   "slug": "gpt-5.4",
+   "tool_mode": "(absent)",
+   "multi_agent_version": "(absent)"
+  },
+  {
+   "slug": "codex-auto-review",
+   "tool_mode": "code_mode_only",
+   "multi_agent_version": "v1"
+  }
+ ],
+ "models_before_note": "Each model's two fields in the source, in file order. \"(absent)\" = the source left the key out (Codex reads that as None).",
+ "static_extract_cross_check": {
+  "file": "the catalog JSON extracted from the codex binary (lane-codex-live, scratch only)",
+  "bytes": 419246,
+  "sha256": "ba98a81da7640123a46527b3af49d64bc3fe90a90be1c05481fadc76fe59fa9e",
+  "result": "DIFFERS; the CLI output is pinned",
+  "same": "the 11 slugs in the same order, and the same tool_mode and multi_agent_version on every model",
+  "differences": [
+   "the extract carries fields 0.157.1 does not print (available_in_plans, guardian, minimal_client_version, prefer_websockets, supports_parallel_tool_calls and others)",
+   "the CLI output adds fields the extract does not have (base_instructions, effective_context_window_percent)",
+   "shell_type: the extract says shell_command on 10 models; the CLI says unified_exec on all 11",
+   "model_messages differs on all 11 models; upgrade on 4"
+  ],
+  "why_the_cli_output": "The extract is the raw catalog text in the binary. The CLI output is that catalog as Codex 0.157.1 reads it, in the shape model_catalog_json takes. PP9.1's headless catalog run used a catalog derived from this command, and the tools it saw (exec_command, write_stdin) are the unified_exec tools the CLI output names."
+ }
+}

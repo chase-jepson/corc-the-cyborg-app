@@ -1,0 +1,914 @@
+# Codex 0.161.0 effort-tier animation screens (review-cx9 DELTA 4). Zero-spend capture, lane-cx10,
+# 2026-10-10: the real codex-cli 0.161.0 TUI (`--no-daemon`) in a scratch HOME and CODEX_HOME, talking to a
+# local mock model server (it answered the turns and Codex's hidden thread-title turn, "Fix the login bug");
+# no sign-in, no model spend. pyte 0.8.2 renders of the PTY output at the end of a synchronized-output frame
+# (`ESC[?2026l`) or at a snapshot; every row as `NN|text` (1-based, trailing spaces trimmed); `cursor:` is
+# 1-based. The `-120` screens: `-m gpt-6-sol` (multi-agent V2), a titled session, Ultra picked in `/model`
+# (the SwiftTerm contract replays this run's bytes: SwiftTermContract `codex-0161-effort-animation.pty`).
+# `side-120` and the `-77` screens: a second run, the same way, then `/side`, ctrl+/ between the side and
+# main, Max picked for main. The `v1-` screens: `-m gpt-5.6-luna` (multi-agent V1), a sub-agent spawned at
+# reasoning effort max, GPT-6-Sol Ultra picked in `/model` while it shows. Redacted: the scratch work
+# folder carries a same-length placeholder, also where a row cuts it; thread ids carry fake ids.
+
+===== main-titled-120: main conversation of a titled session (one conversation), default effort, idle
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx10work
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|› Fix the login bug please
+15|
+16|
+17|• OK
+18|
+19|  Worked for <1s • 2:44 PM
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Sol default · /private/tmp/commandos-probe/cx10work · Fix the login bug
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== ultra-scroll-out-start-120: Ultra picked in /model: the animation's first frame, the previous status row not yet moved (0.004 s after the key)
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx10work
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|› Fix the login bug please
+15|
+16|
+17|• OK
+18|
+19|  Worked for <1s • 2:44 PM
+20|
+21|• Model changed to gpt-6-sol ultra for this conversation
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|» Ask Codex to do anything
+38|
+39|  GPT-6-Sol default · /private/tmp/commandos-probe/cx10work · Fix the login bug
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== ultra-scroll-out-shifted-120: Ultra: the previous status row sliding right (0.292 s after the key)
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx10work
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|› Fix the login bug please
+15|
+16|
+17|• OK
+18|
+19|  Worked for <1s • 2:44 PM
+20|
+21|• Model changed to gpt-6-sol ultra for this conversation
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|» Ask Codex to do anything
+38|
+39|              GPT-6-Sol default · /private/tmp/commandos-probe/cx10work · Fix the login bug
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== ultra-scroll-out-cut-120: Ultra: the previous status row slid past the edge, cut with no ellipsis (0.467 s after the key)
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx10work
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|› Fix the login bug please
+15|
+16|
+17|• OK
+18|
+19|  Worked for <1s • 2:44 PM
+20|
+21|• Model changed to gpt-6-sol ultra for this conversation
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|» Ask Codex to do anything
+38|
+39|                                                   GPT-6-Sol default · /private/tmp/commandos-probe/cx10work · Fix the l
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== ultra-label-spread-120: Ultra: the tier letters spread across the row (0.644 s after the key)
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx10work
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|› Fix the login bug please
+15|
+16|
+17|• OK
+18|
+19|  Worked for <1s • 2:44 PM
+20|
+21|• Model changed to gpt-6-sol ultra for this conversation
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|» Ask Codex to do anything
+38|
+39|       U                                  L                 T                 R                                  A
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== ultra-label-120: Ultra: the tier letters assembled (1.135 s after the key)
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx10work
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|› Fix the login bug please
+15|
+16|
+17|• OK
+18|
+19|  Worked for <1s • 2:44 PM
+20|
+21|• Model changed to gpt-6-sol ultra for this conversation
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|» Ask Codex to do anything
+38|
+39|                                                        U L T R A
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== ultra-fade-in-120: Ultra: the new status row fading in (it fits: the same text as the row after) (2.051 s after the key)
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx10work
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|› Fix the login bug please
+15|
+16|
+17|• OK
+18|
+19|  Worked for <1s • 2:44 PM
+20|
+21|• Model changed to gpt-6-sol ultra for this conversation
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|» Ask Codex to do anything
+38|
+39|  GPT-6-Sol ultra · /private/tmp/commandos-probe/cx10work · Fix the login bug
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== main-ultra-120: main at ultra, the animation over
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx10work
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|› Fix the login bug please
+15|
+16|
+17|• OK
+18|
+19|  Worked for <1s • 2:44 PM
+20|
+21|• Model changed to gpt-6-sol ultra for this conversation
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|» Ask Codex to do anything
+38|
+39|  GPT-6-Sol ultra · /private/tmp/commandos-probe/cx10work · Fix the login bug
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== side-120: /side: the side conversation at ultra, its label Agent after the inherited thread name
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|» Ask a follow-up question
+38|
+39|  GPT-6-Sol ultra · /private/tmp/commandos-probe/cx10work · Fix the login bug · Agent
+40|  ? for shortcuts                                                   Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== main-77: 77 columns: back on main (the session now has the side thread), its status row cut with an ellipsis
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx10work
+04|
+05|
+06|› Fix the login bug please
+07|
+08|
+09|• OK
+10|
+11|  Worked for <1s • 2:33 PM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|» Ask Codex to do anything
+38|
+39|  GPT-6-Sol ultra · /private/tmp/commandos-probe/cx10work · Fix the login bu…
+40|  ? for shortcuts                                               ⌃/ for side
+cursor: row=37 col=3 hidden=False size=77x40
+
+===== max-scroll-out-start-77: 77 columns: Max picked for main: the first frame, the previous row cut at the width with no ellipsis (0.002 s after the key)
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx10work
+04|
+05|
+06|› Fix the login bug please
+07|
+08|
+09|• OK
+10|
+11|  Worked for <1s • 2:33 PM
+12|
+13|• Model changed to gpt-6-sol max
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Sol ultra · /private/tmp/commandos-probe/cx10work · Fix the login bug
+40|  ? for shortcuts                                               ⌃/ for side
+cursor: row=37 col=3 hidden=False size=77x40
+
+===== max-fade-in-77: 77 columns: Max: the new row fading in, cut at the width with no ellipsis (2.040 s after the key)
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx10work
+04|
+05|
+06|› Fix the login bug please
+07|
+08|
+09|• OK
+10|
+11|  Worked for <1s • 2:33 PM
+12|
+13|• Model changed to gpt-6-sol max
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Sol max · /private/tmp/commandos-probe/cx10work · Fix the login bug ·
+40|  ? for shortcuts                                               ⌃/ for side
+cursor: row=37 col=3 hidden=False size=77x40
+
+===== max-done-77: 77 columns: Max: the animation over, the row cut with an ellipsis (2.529 s after the key)
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx10work
+04|
+05|
+06|› Fix the login bug please
+07|
+08|
+09|• OK
+10|
+11|  Worked for <1s • 2:33 PM
+12|
+13|• Model changed to gpt-6-sol max
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Sol max · /private/tmp/commandos-probe/cx10work · Fix the login bug …
+40|  ? for shortcuts                                               ⌃/ for side
+cursor: row=37 col=3 hidden=False size=77x40
+
+===== side-77: 77 columns: ctrl+/ from main (max) to the side (ultra): no animation
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|» Ask a follow-up question
+38|
+39|  GPT-6-Sol ultra · /private/tmp/commandos-probe/cx10work · Fix the login bu…
+40|  ? for shortcuts        Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=37 col=3 hidden=False size=77x40
+
+===== side-to-main-start-77: 77 columns: ctrl+/ from the side (ultra) to main (max): the first frame shows the SIDE's row, cut with no ellipsis (0.004 s after the key)
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Sol ultra · /private/tmp/commandos-probe/cx10work · Fix the login bug
+40|  ? for shortcuts                                               ⌃/ for side
+cursor: row=37 col=3 hidden=False size=77x40
+
+===== side-to-main-fade-in-77: 77 columns: side to main: main's row fading in, cut with no ellipsis (2.039 s after the key)
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx10work
+04|
+05|
+06|› Fix the login bug please
+07|
+08|
+09|• OK
+10|
+11|  Worked for <1s • 2:33 PM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Sol max · /private/tmp/commandos-probe/cx10work · Fix the login bug ·
+40|  ? for shortcuts                                               ⌃/ for side
+cursor: row=37 col=3 hidden=False size=77x40
+
+===== v1-main-120: multi-agent V1 (gpt-5.6-luna): main after a spawn at reasoning effort max, titled
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx10work2
+04|
+05|  To get started, describe a task or try one of these commands:
+06|
+07|  /init - create an AGENTS.md file with instructions for Codex
+08|  /status - show current session configuration
+09|  /permissions - choose what Codex is allowed to do
+10|  /model - choose what model and reasoning effort to use
+11|  /review - review any changes and find issues
+12|
+13|
+14|› spawn one sub-agent
+15|
+16|
+17|• Spawned 00000000-0000-4000-8000-00000000c001 (gpt-5.6-luna max)
+18|  └ CX9-SUBAGENT-TASK: reply with the single word SUBDONE
+19|
+20|• MAINDONE
+21|
+22|  Worked for <1s • 2:36 PM
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-5.6-Luna default · /private/tmp/commandos-probe/cx10work2 · Fix the login bug · Main [default]
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== v1-sub-120: V1: alt+right to the sub-agent (max): no animation
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx10work2
+04|
+05|
+06|› CX9-SUBAGENT-TASK: reply with the single word SUBDONE
+07|
+08|
+09|• SUBDONE
+10|
+11|  Worked for <1s • 2:36 PM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-5.6-Luna max · /private/tmp/commandos-probe/cx10work2 · Cicero
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40
+
+===== v1-ultra-scroll-out-start-58: 58 columns: GPT-6-Sol Ultra picked in /model while the V1 sub-agent shows: the first frame, cut with no ellipsis (0.004 s after the key)
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx10work2
+04|
+05|
+06|› CX9-SUBAGENT-TASK: reply with the single word SUBDONE
+07|
+08|
+09|• SUBDONE
+10|
+11|  Worked for <1s • 2:36 PM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|» Ask Codex to do anything
+38|
+39|  GPT-6-Sol max · /private/tmp/commandos-probe/cx10work2 ·
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=58x40
+
+===== v1-ultra-fade-in-58: 58 columns: the sub-agent's new row fading in, cut at the folder: its nickname hidden, no ellipsis (2.034 s after the key)
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx10work2
+04|
+05|
+06|› CX9-SUBAGENT-TASK: reply with the single word SUBDONE
+07|
+08|
+09|• SUBDONE
+10|
+11|  Worked for <1s • 2:36 PM
+12|
+13|• Model changed to gpt-6-sol ultra for this conversation
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|» Ask Codex to do anything
+38|
+39|  GPT-6-Sol ultra · /private/tmp/commandos-probe/cx10work2
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=58x40
+
+===== v1-ultra-done-58: 58 columns: the animation over, the row cut with an ellipsis (2.522 s after the key)
+01|
+02|  >_ OpenAI Codex (v0.161.0)
+03|     /private/tmp/commandos-probe/cx10work2
+04|
+05|
+06|› CX9-SUBAGENT-TASK: reply with the single word SUBDONE
+07|
+08|
+09|• SUBDONE
+10|
+11|  Worked for <1s • 2:36 PM
+12|
+13|• Model changed to gpt-6-sol ultra for this conversation
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|» Ask Codex to do anything
+38|
+39|  GPT-6-Sol ultra · /private/tmp/commandos-probe/cx10work…
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=58x40

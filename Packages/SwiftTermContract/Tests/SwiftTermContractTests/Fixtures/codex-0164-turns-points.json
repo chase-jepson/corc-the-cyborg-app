@@ -1,0 +1,47 @@
+{
+ "note": "Codex 0.164.0 PTY output of turn-a-1793602500, 120x40 unless a screen says otherwise, lane-cx1 zero-spend capture (2026-11-02), the real TUI and a local stand-in. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/cx1-0164-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "a-A-ready",
+   "offset": 12446
+  },
+  {
+   "screen": "a-T1-write-1a",
+   "offset": 13341
+  },
+  {
+   "screen": "a-T1-write-1b",
+   "offset": 13449
+  },
+  {
+   "screen": "a-T1-after",
+   "offset": 18233
+  },
+  {
+   "screen": "a-T2-streaming",
+   "offset": 23158
+  },
+  {
+   "screen": "a-T3-exec-approval",
+   "offset": 38374
+  },
+  {
+   "screen": "a-T3-after",
+   "offset": 45815
+  },
+  {
+   "screen": "a-T4-streaming",
+   "offset": 52702
+  },
+  {
+   "screen": "a-T4-aborted",
+   "offset": 56251
+  },
+  {
+   "screen": "a-T5-compacted",
+   "offset": 63336
+  }
+ ]
+}

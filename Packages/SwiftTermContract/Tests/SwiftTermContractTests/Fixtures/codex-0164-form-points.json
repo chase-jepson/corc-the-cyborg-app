@@ -1,0 +1,19 @@
+{
+ "note": "Codex 0.164.0 PTY output of overlay-e-1793603087, 120x40 unless a screen says otherwise, lane-cx1 zero-spend capture (2026-11-02), the real TUI and a local stand-in. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/cx1-0164-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "f-O4-elicit-form",
+   "offset": 19164
+  },
+  {
+   "screen": "f-O4-elicit-typed",
+   "offset": 20769
+  },
+  {
+   "screen": "f-O4-elicit-after-enter",
+   "offset": 22226
+  }
+ ]
+}

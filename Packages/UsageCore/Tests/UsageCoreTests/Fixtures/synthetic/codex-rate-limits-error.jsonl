@@ -1,0 +1,2 @@
+{"id":1,"result":{"userAgent":"redacted/0.0.0"}}
+{"id":2,"error":{"code":-32600,"message":"codex account authentication required to read rate limits"}}

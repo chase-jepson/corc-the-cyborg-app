@@ -1,0 +1,577 @@
+# lane-v310: the 2.1.308 fixture's 16 K10 screens, repeated on 2.1.310 behind the live headless SwiftTerm; each header: main 1a031635's ClaudeViewReader reading and ScreenEcho.before, and whether the screen equals 2.1.308's (digits, the spinner's glyph and verb masked). Rows 1-based.
+===== A120 b-start t=0.538s view=main before=empty same_as_2_1_308=false
+01|
+02|█▟         Claude Code v2.1.310
+03|██▀        Haiku 5.5 · API Usage Billing
+04|           /private/tmp/xxxxxxxxxx/xxxxxxxx/work
+05|
+06|
+07|❯ V1O-LEAD-KICK: CommandOS team probe. Spawn one teammate named v1o-mate with the Agent tool, then reply lead-ok.
+08|
+09|⏺ Agent(v1o mate)
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|✢ Razzmatazzing… (0s · ↓ 25 tokens)
+32|                                                                                                    ◐ medium · /effort
+33|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+34|❯
+35|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+36|  probe-status
+37|  ⏵⏵ accept edits on (shift+tab to cycle) · ← for agents
+38|
+39|  ⏺ main
+40|  ◯ v1o-mate  v1o mate                                                                             0s · ↓ 67.6k tokens
+cursor: row=34 col=3
+===== A120 a05 t=12.701s view=main before=empty same_as_2_1_308=false
+01|
+02| ▐▛███▛█   Claude Code v2.1.310
+03|▝▜██████▀  Haiku 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /private/tmp/xxxxxxxxxx/xxxxxxxx/work
+05|
+06|
+07|❯ V1O-LEAD-KICK: CommandOS team probe. Spawn one teammate named v1o-mate with the Agent tool, then reply lead-ok.
+08|
+09|⏺ Agent(v1o mate)
+10|
+11|⏺ lead-ok waiting for the teammate. waiting for the teammate. waiting for the teammate. waiting for the teammate.
+12|  waiting for the teammate. waiting for the teammate.
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|                                                                                                    1 teammate started
+33|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+34|❯
+35|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+36|  probe-status
+37|  ⏵⏵ accept edits on (shift+tab to cycle)
+38|
+39|  ⏺ main
+40|  ◯ v1o-mate  v1o mate                                                                            12s · ↓ 67.6k tokens
+cursor: row=34 col=3
+===== A120 d-idle t=49.403s view=main before=empty same_as_2_1_308=false
+01|
+02| ▐▛███▛█   Claude Code v2.1.310
+03|▝▜██████▀  Haiku 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /private/tmp/xxxxxxxxxx/xxxxxxxx/work
+05|
+06|
+07|❯ V1O-LEAD-KICK: CommandOS team probe. Spawn one teammate named v1o-mate with the Agent tool, then reply lead-ok.
+08|
+09|⏺ Agent(v1o mate)
+10|
+11|⏺ lead-ok waiting for the teammate. waiting for the teammate. waiting for the teammate. waiting for the teammate.
+12|  waiting for the teammate. waiting for the teammate.
+13|
+14|› Message from @v1o-mate (ctrl+o to expand)
+15|
+16|⏺ peer-ok
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+34|❯
+35|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+36|  probe-status
+37|  ⏵⏵ accept edits on (shift+tab to cycle)
+38|
+39|  ⏺ main
+40|  ◯ v1o-mate  v1o mate                                                                                            idle
+cursor: row=34 col=3
+===== A80 a05 t=12.705s view=main before=empty same_as_2_1_308=true
+01|
+02| ▐▛███▛█   Claude Code v2.1.310
+03|▝▜██████▀  Haiku 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /private/tmp/xxxxxxxxxx/xxxxxxxx/work
+05|
+06|
+07|❯ V1O-LEAD-KICK: CommandOS team probe. Spawn one teammate named v1o-mate with
+08|  the Agent tool, then reply lead-ok.
+09|
+10|⏺ Agent(v1o mate)
+11|  ⎿  2 skills available
+12|
+13|⏺ lead-ok waiting for the teammate. waiting for the teammate. waiting for the
+14|  teammate. waiting for the teammate. waiting for the teammate. waiting for the
+15|  teammate.
+16|                                                            1 teammate started
+17|────────────────────────────────────────────────────────────────────────────────
+18|❯
+19|────────────────────────────────────────────────────────────────────────────────
+20|  probe-status
+21|  ⏵⏵ accept edits on (shift+tab to cycle)
+22|
+23|  ⏺ main
+24|  ◯ v1o-mate  v1o mate                                    12s · ↓ 67.6k tokens
+cursor: row=18 col=3
+===== G120 g00-main t=3.405s view=main before=empty same_as_2_1_308=true
+01|
+02| ▐▛███▛█   Claude Code v2.1.310
+03|▝▜██████▀  Haiku 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /private/tmp/xxxxxxxxxx/xxxxxxxx/work
+05|
+06|
+07|❯ V1O-LEAD-KICK: CommandOS team probe. Spawn one teammate named v1o-mate with the Agent tool, then reply lead-ok.
+08|
+09|⏺ Agent(v1o mate)
+10|  ⎿  2 skills available
+11|
+12|⏺ lead-ok waiting for the teammate. waiting for the teammate. waiting for the teammate. waiting for the teammate.
+13|  waiting for the teammate. waiting for the teammate.
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|                                                                                                    ◐ medium · /effort
+33|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+34|❯
+35|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+36|  probe-status
+37|  ⏵⏵ accept edits on (shift+tab to cycle) · ← for agents
+38|
+39|  ⏺ main
+40|  ◯ v1o-mate  v1o mate                                                                             3s · ↓ 67.6k tokens
+cursor: row=34 col=3
+===== G120 g01-click-mate t=4.963s view=teammate(v1o-mate) before=notEmpty same_as_2_1_308=true
+01|
+02|Viewing @v1o-mate · esc to return
+03|V1O-MATE-TASK: you are a probe teammate. Do these steps in order. 1) Run `echo v1o-mate-wait; sleep 25` with Bash in the
+04|foreground. 2) Send the lead one message with SendMessage: mate-done. 3) Run `sleep 3` with Bash. 4) Reply with exactly
+05|one word: finished.
+06|
+07| ▐▛███▛█   Claude Code v2.1.310
+08|▝▜██████▀  Haiku 5.5 · API Usage Billing
+09| ▝▝   ▝▝   /private/tmp/xxxxxxxxxx/xxxxxxxx/work
+10|
+11|
+12|
+13|› Message from @team-lead (ctrl+o to expand)
+14|
+15|  Running 1 shell command · 3s…
+16|  ⎿  $ echo v1o-mate-wait; sleep 25 (4s · 2 lines)
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|✽ Grooving… (4s · ↓ 67.6k tokens)
+31|  ⎿  Tip: Start with small features or bug fixes, tell Claude to propose a plan, and verify its suggested edits
+32|                                                                                                    ◐ medium · /effort
+33|──────────────────────────────────────────────────────────────────────────────────────────────────────────── @v1o-mate ─
+34|❯ Message @v1o-mate…
+35|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+36|  probe-status
+37|  ⏵⏵ accept edits on (shift+tab to cycle)
+38|
+39|  ◯ main
+40|  ⏺ v1o-mate  v1o mate                                                                             4s · ↓ 67.6k tokens
+cursor: row=34 col=3
+===== G120 g03-down t=7.971s view=teammate(v1o-mate) before=notSeen same_as_2_1_308=true
+01|
+02|Viewing @v1o-mate · esc to return
+03|V1O-MATE-TASK: you are a probe teammate. Do these steps in order. 1) Run `echo v1o-mate-wait; sleep 25` with Bash in the
+04|foreground. 2) Send the lead one message with SendMessage: mate-done. 3) Run `sleep 3` with Bash. 4) Reply with exactly
+05|one word: finished.
+06|
+07| ▐▛███▛█   Claude Code v2.1.310
+08|▝▜██████▀  Haiku 5.5 · API Usage Billing
+09| ▝▝   ▝▝   /private/tmp/xxxxxxxxxx/xxxxxxxx/work
+10|
+11|
+12|
+13|› Message from @team-lead (ctrl+o to expand)
+14|
+15|⏺ Running 1 shell command · 6s…
+16|  ⎿  $ echo v1o-mate-wait; sleep 25 (7s · 2 lines)
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|✢ Grooving… (7s · ↓ 67.6k tokens)
+31|  ⎿  Tip: Start with small features or bug fixes, tell Claude to propose a plan, and verify its suggested edits
+32|                                                                                                    ◐ medium · /effort
+33|──────────────────────────────────────────────────────────────────────────────────────────────────────────── @v1o-mate ─
+34|❯ Message @v1o-mate…
+35|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+36|  probe-status
+37|  ↑/↓ to select
+38|
+39|  ◯ main
+40|❯ ⏺ v1o-mate  v1o mate                                                                             7s · ↓ 67.6k tokens
+cursor: row=40 col=1
+===== G120 g04-enter t=9.476s view=teammate(v1o-mate) before=notSeen same_as_2_1_308=true
+01|
+02|Viewing @v1o-mate · esc to return
+03|V1O-MATE-TASK: you are a probe teammate. Do these steps in order. 1) Run `echo v1o-mate-wait; sleep 25` with Bash in the
+04|foreground. 2) Send the lead one message with SendMessage: mate-done. 3) Run `sleep 3` with Bash. 4) Reply with exactly
+05|one word: finished.
+06|
+07| ▐▛███▛█   Claude Code v2.1.310
+08|▝▜██████▀  Haiku 5.5 · API Usage Billing
+09| ▝▝   ▝▝   /private/tmp/xxxxxxxxxx/xxxxxxxx/work
+10|
+11|
+12|
+13|› Message from @team-lead (ctrl+o to expand)
+14|
+15|  Running 1 shell command · 8s…
+16|  ⎿  $ echo v1o-mate-wait; sleep 25 (8s · 2 lines)
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|✻ Grooving… (9s · ↓ 67.6k tokens)
+31|  ⎿  Tip: Start with small features or bug fixes, tell Claude to propose a plan, and verify its suggested edits
+32|                                                                                                    ◐ medium · /effort
+33|──────────────────────────────────────────────────────────────────────────────────────────────────────────── @v1o-mate ─
+34|❯ Message @v1o-mate…
+35|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+36|  probe-status
+37|  ↑/↓ to select
+38|
+39|  ◯ main
+40|❯ ⏺ v1o-mate  v1o mate                                                                             9s · ↓ 67.6k tokens
+cursor: row=40 col=1
+===== G120 g05-cmd-paste t=11.286s view=teammate(v1o-mate) before=notSeen same_as_2_1_308=false
+01|
+02|Viewing @v1o-mate · esc to return
+03|V1O-MATE-TASK: you are a probe teammate. Do these steps in order. 1) Run `echo v1o-mate-wait; sleep 25` with Bash in the
+04|foreground. 2) Send the lead one message with SendMessage: mate-done. 3) Run `sleep 3` with Bash. 4) Reply with exactly
+05|one word: finished.
+06|
+07| ▐▛███▛█   Claude Code v2.1.310
+08|▝▜██████▀  Haiku 5.5 · API Usage Billing
+09| ▝▝   ▝▝   /private/tmp/xxxxxxxxxx/xxxxxxxx/work
+10|
+11|
+12|
+13|› Message from @team-lead (ctrl+o to expand)
+14|
+15|⏺ Running 1 shell command · 10s…
+16|  ⎿  $ echo v1o-mate-wait; sleep 25 (10s · 2 lines)
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|✽ Grooving… (10s · ↓ 67.6k tokens)
+31|  ⎿  Tip: Start with small features or bug fixes, tell Claude to propose a plan, and verify its suggested edits
+32|                                                                                                    1 teammate started
+33|──────────────────────────────────────────────────────────────────────────────────────────────────────────── @v1o-mate ─
+34|❯ Message @v1o-mate…
+35|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+36|  probe-status
+37|  ↑/↓ to select
+38|
+39|  ◯ main
+40|❯ ⏺ v1o-mate  v1o mate                                                                            10s · ↓ 67.6k tokens
+cursor: row=40 col=1
+===== G120 g09-click-main t=17.662s view=main before=empty same_as_2_1_308=true
+01|
+02| ▐▛███▛█   Claude Code v2.1.310
+03|▝▜██████▀  Haiku 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /private/tmp/xxxxxxxxxx/xxxxxxxx/work
+05|
+06|
+07|❯ V1O-LEAD-KICK: CommandOS team probe. Spawn one teammate named v1o-mate with the Agent tool, then reply lead-ok.
+08|
+09|⏺ Agent(v1o mate)
+10|  ⎿  2 skills available
+11|
+12|⏺ lead-ok waiting for the teammate. waiting for the teammate. waiting for the teammate. waiting for the teammate.
+13|  waiting for the teammate. waiting for the teammate.
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+34|❯
+35|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+36|  probe-status
+37|  ⏵⏵ accept edits on (shift+tab to cycle)
+38|
+39|  ⏺ main
+40|  ◯ v1o-mate  v1o mate                                                                 17s · ↓ 67.6k tokens · 1 queued
+cursor: row=34 col=3
+===== G120 g11-ctrlc t=20.723s view=noList before=empty same_as_2_1_308=true
+01|
+02| ▐▛███▛█   Claude Code v2.1.310
+03|▝▜██████▀  Haiku 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /private/tmp/xxxxxxxxxx/xxxxxxxx/work
+05|
+06|
+07|❯ V1O-LEAD-KICK: CommandOS team probe. Spawn one teammate named v1o-mate with the Agent tool, then reply lead-ok.
+08|
+09|⏺ Agent(v1o mate)
+10|  ⎿  2 skills available
+11|
+12|⏺ lead-ok waiting for the teammate. waiting for the teammate. waiting for the teammate. waiting for the teammate.
+13|  waiting for the teammate. waiting for the teammate.
+14|
+15|✻ Sautéed for 19s · done <clock>
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+37|❯
+38|────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+39|  probe-status
+40|  ⏵⏵ accept edits on (shift+tab to cycle)
+cursor: row=37 col=3
+===== G58 g00-main t=3.405s view=main before=empty same_as_2_1_308=true
+01|▝▜██████▀  Haiku 5.5 · API Usage Billing
+02| ▝▝   ▝▝   /private/tmp/xxxxxxxxxx/xxxxxxxx/work
+03|
+04|
+05|❯ V1O-LEAD-KICK: CommandOS team probe. Spawn one teammate
+06|  named v1o-mate with the Agent tool, then reply
+07|  lead-ok.
+08|
+09|⏺ Agent(v1o mate)
+10|  ⎿  2 skills available
+11|
+12|⏺ lead-ok waiting for the teammate. waiting for the
+13|  teammate. waiting for the teammate. waiting for the
+14|  teammate. waiting for the teammate. waiting for the
+15|  teammate.
+16|                                      ◐ medium · /effort
+17|──────────────────────────────────────────────────────────
+18|❯
+19|──────────────────────────────────────────────────────────
+20|  probe-status
+21|  ⏵⏵ accept edits on (shift+tab to cycle) · ← for agents
+22|
+23|  ⏺ main
+24|  ◯ v1o-mate  v1o mate               3s · ↓ 67.6k tokens
+cursor: row=18 col=3
+===== G58 g01-click-mate t=4.962s view=teammate(v1o-mate) before=notEmpty same_as_2_1_308=false
+01|
+02| ▐▛███▛█   Claude Code v2.1.310
+03|▝▜██████▀  Haiku 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /private/tmp/xxxxxxxxxx/xxxxxxxx/work
+05|
+06|
+07|
+08|› Message from @team-lead (ctrl+o to expand)
+09|
+10|  Running 1 shell command · 3s…
+11|  ⎿  $ echo v1o-mate-wait; sleep 25 (4s · 2 lines)
+12|
+13|✽ Beaming… (4s · ↓ 67.6k tokens)
+14|  ⎿  Tip: New to Claude Code? Run /powerup for a quick
+15|     interactive tutorial
+16|                                      ◐ medium · /effort
+17|────────────────────────────────────────────── @v1o-mate ─
+18|❯ Message @v1o-mate…
+19|──────────────────────────────────────────────────────────
+20|  probe-status
+21|  ⏵⏵ accept edits on (shift+tab to cycle)
+22|
+23|  ◯ main
+24|  ⏺ v1o-mate  v1o mate               4s · ↓ 67.6k tokens
+cursor: row=18 col=3
+===== G58 g03-down t=7.968s view=teammate(v1o-mate) before=notSeen same_as_2_1_308=false
+01|
+02| ▐▛███▛█   Claude Code v2.1.310
+03|▝▜██████▀  Haiku 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /private/tmp/xxxxxxxxxx/xxxxxxxx/work
+05|
+06|
+07|
+08|› Message from @team-lead (ctrl+o to expand)
+09|
+10|⏺ Running 1 shell command · 6s…
+11|  ⎿  $ echo v1o-mate-wait; sleep 25 (7s · 2 lines)
+12|
+13|✢ Beaming… (7s · ↓ 67.6k tokens)
+14|  ⎿  Tip: New to Claude Code? Run /powerup for a quick
+15|     interactive tutorial
+16|                                      ◐ medium · /effort
+17|────────────────────────────────────────────── @v1o-mate ─
+18|❯ Message @v1o-mate…
+19|──────────────────────────────────────────────────────────
+20|  probe-status
+21|  ↑/↓ to select
+22|
+23|  ◯ main
+24|❯ ⏺ v1o-mate  v1o mate               7s · ↓ 67.6k tokens
+cursor: row=24 col=1
+===== G58 g04-enter t=9.474s view=teammate(v1o-mate) before=notSeen same_as_2_1_308=false
+01|
+02| ▐▛███▛█   Claude Code v2.1.310
+03|▝▜██████▀  Haiku 5.5 · API Usage Billing
+04| ▝▝   ▝▝   /private/tmp/xxxxxxxxxx/xxxxxxxx/work
+05|
+06|
+07|
+08|› Message from @team-lead (ctrl+o to expand)
+09|
+10|  Running 1 shell command · 8s…
+11|  ⎿  $ echo v1o-mate-wait; sleep 25 (8s · 2 lines)
+12|
+13|✻ Beaming… (9s · ↓ 67.6k tokens)
+14|  ⎿  Tip: New to Claude Code? Run /powerup for a quick
+15|     interactive tutorial
+16|                                      ◐ medium · /effort
+17|────────────────────────────────────────────── @v1o-mate ─
+18|❯ Message @v1o-mate…
+19|──────────────────────────────────────────────────────────
+20|  probe-status
+21|  ↑/↓ to select
+22|
+23|  ◯ main
+24|❯ ⏺ v1o-mate  v1o mate               9s · ↓ 67.6k tokens
+cursor: row=24 col=1
+===== G58 g09-click-main t=17.668s view=main before=empty same_as_2_1_308=true
+01|▝▜██████▀  Haiku 5.5 · API Usage Billing
+02| ▝▝   ▝▝   /private/tmp/xxxxxxxxxx/xxxxxxxx/work
+03|
+04|
+05|❯ V1O-LEAD-KICK: CommandOS team probe. Spawn one teammate
+06|  named v1o-mate with the Agent tool, then reply
+07|  lead-ok.
+08|
+09|⏺ Agent(v1o mate)
+10|  ⎿  2 skills available
+11|
+12|⏺ lead-ok waiting for the teammate. waiting for the
+13|  teammate. waiting for the teammate. waiting for the
+14|  teammate. waiting for the teammate. waiting for the
+15|  teammate.
+16|
+17|──────────────────────────────────────────────────────────
+18|❯
+19|──────────────────────────────────────────────────────────
+20|  probe-status
+21|  ⏵⏵ accept edits on (shift+tab to cycle)
+22|
+23|  ⏺ main
+24|  ◯ v1o-mate  v1o mate   17s · ↓ 67.6k tokens · 1 queued
+cursor: row=18 col=3

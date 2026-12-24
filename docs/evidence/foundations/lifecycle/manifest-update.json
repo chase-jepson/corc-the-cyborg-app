@@ -1,0 +1,35 @@
+{
+  "artifactHashes" : {
+    "update-archive" : "6e2911b6c5012920baf0e26659507019707f77d942be43ccffc0e985a883632a"
+  },
+  "result" : {
+    "assertions" : [
+      {
+        "evidenceSHA256" : "aad3d54e37cbc92b7b2d628c166d59b695d00fd1506c575f87afccc3736e4a1c",
+        "name" : "staged-signed-update-verifies",
+        "passed" : true
+      }
+    ],
+    "constraints" : [
+      "Sparkle helper layout: Autoupdate, Updater.app.",
+      "v2 produced by re-signing v1 (separate-DerivedData build hits the SPM artifact-download hang)."
+    ],
+    "finishedAt" : "2026-08-20T03:31:39Z",
+    "negativeControl" : {
+      "evidenceSHA256" : "d121be3103007b41edf96f8262925f8c7d61894afe9a041843b631f69445bc57",
+      "name" : "tampered-signature-rejected",
+      "passed" : true
+    },
+    "proofID" : "lifecycle",
+    "requirementIDs" : [
+      "lifecycle-update"
+    ],
+    "revision" : "1",
+    "sourceRevision" : "e82d5278598ab4875111596dca669f54e75fe51b",
+    "startedAt" : "2026-08-20T03:31:39Z",
+    "toolVersions" : {
+      "sparkle" : "2.9.6"
+    },
+    "verdict" : "accepted-with-constraint"
+  }
+}

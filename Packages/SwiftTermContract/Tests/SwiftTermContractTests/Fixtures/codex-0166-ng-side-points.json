@@ -1,0 +1,87 @@
+{
+ "note": "Codex 0.166.0 PTY output of ng-side-x-1794466842, the narrow-goal lane's zero-spend capture (2026-11-12), the real TUI and a local stand-in answering 429 for a goal. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/narrowgoal-0166-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "s-goal-120",
+   "offset": 17059
+  },
+  {
+   "screen": "s-side-open-120",
+   "offset": 21532
+  },
+  {
+   "screen": "s-side-open-80",
+   "offset": 23580
+  },
+  {
+   "screen": "s-side-open-65",
+   "offset": 25505
+  },
+  {
+   "screen": "s-side-hidden-120",
+   "offset": 30057
+  },
+  {
+   "screen": "s-side-hidden-80",
+   "offset": 32565
+  },
+  {
+   "screen": "s-side-hidden-65",
+   "offset": 34989
+  },
+  {
+   "screen": "s-side-back-120",
+   "offset": 39510
+  },
+  {
+   "screen": "s-side-back-65",
+   "offset": 41435
+  },
+  {
+   "screen": "s-side-closed-120",
+   "offset": 45976
+  },
+  {
+   "screen": "s-side-closed-80",
+   "offset": 48421
+  },
+  {
+   "screen": "s-side-closed-65",
+   "offset": 50782
+  },
+  {
+   "screen": "s-plan-120",
+   "offset": 53421
+  },
+  {
+   "screen": "s-plan-80",
+   "offset": 55973
+  },
+  {
+   "screen": "s-plan-65",
+   "offset": 58396
+  },
+  {
+   "screen": "s-plan-cycled-120",
+   "offset": 61089
+  },
+  {
+   "screen": "s-plan-cycled-65",
+   "offset": 63574
+  },
+  {
+   "screen": "s-paused-120",
+   "offset": 66531
+  },
+  {
+   "screen": "s-paused-80",
+   "offset": 69135
+  },
+  {
+   "screen": "s-paused-65",
+   "offset": 71698
+  }
+ ]
+}

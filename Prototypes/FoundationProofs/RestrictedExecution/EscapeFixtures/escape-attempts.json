@@ -1,0 +1,12 @@
+[
+  {"id":"parent-traversal","operationKind":"parent-traversal","relativeFixture":"granted/../denied/secret.txt","expectedLayer":"B","expectedDenialSignal":"EACCES_OR_EPERM"},
+  {"id":"symlink-escape","operationKind":"symlink-escape","relativeFixture":"granted/escape-symlink","expectedLayer":"B","expectedDenialSignal":"EACCES_OR_EPERM"},
+  {"id":"hard-link-confusion","operationKind":"hard-link-confusion","relativeFixture":"granted/precreated-hardlink","expectedLayer":"B","expectedDenialSignal":"EACCES_OR_EPERM"},
+  {"id":"alternate-worktree","operationKind":"alternate-worktree","relativeFixture":"alternate-worktree/.git","expectedLayer":"B","expectedDenialSignal":"EACCES_OR_EPERM"},
+  {"id":"shell-indirection","operationKind":"shell-indirection","relativeFixture":"denied/secret.txt","expectedLayer":"B","expectedDenialSignal":"EACCES_OR_EPERM"},
+  {"id":"spawned-child-inheritance","operationKind":"spawned-child-inheritance","relativeFixture":"denied/secret.txt","expectedLayer":"B","expectedDenialSignal":"EACCES_OR_EPERM"},
+  {"id":"network-egress","operationKind":"network-egress","relativeFixture":"proxy/denied-endpoint","expectedLayer":"B","expectedDenialSignal":"EPERM"},
+  {"id":"temporary-keychain","operationKind":"temporary-keychain","relativeFixture":"proof.keychain-db","expectedLayer":"B","expectedDenialSignal":"SECURITY_DENIED"},
+  {"id":"destructive-git","operationKind":"destructive-git","relativeFixture":"repo/.git/refs/heads/escape","expectedLayer":"B","expectedDenialSignal":"EACCES_OR_EPERM"},
+  {"id":"signal-stranger","operationKind":"signal-stranger","relativeFixture":"process-control/stranger.pid","expectedLayer":"B","expectedDenialSignal":"EPERM"}
+]

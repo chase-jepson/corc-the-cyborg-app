@@ -1,0 +1,19 @@
+{
+ "note": "Codex 0.164.0 PTY output of cx5-goal-g-1793638894, lane-cx5's zero-spend capture (2026-11-02), the real TUI and a local stand-in answering 429. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/cx5-0164-limit-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "g-goal-limit",
+   "offset": 15290
+  },
+  {
+   "screen": "g-goal-past-reset",
+   "offset": 15290
+  },
+  {
+   "screen": "g-goal-after-continue",
+   "offset": 16936
+  }
+ ]
+}

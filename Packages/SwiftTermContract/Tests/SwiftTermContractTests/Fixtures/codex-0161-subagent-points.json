@@ -1,0 +1,62 @@
+{
+ "note": "Codex 0.161.0 PTY output, lane-cx9 zero-spend capture (2026-10-10), 120x40 throughout; offset = bytes Codex wrote before the named screen in Fixtures of AgentSignalsCore (codex/cx9-subagent-screens.txt) was rendered. Redacted with same-length placeholders.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "main-one-conversation-idle",
+   "offset": 11224,
+   "t": 2.17
+  },
+  {
+   "screen": "main-one-conversation-working",
+   "offset": 19579,
+   "t": 5.25
+  },
+  {
+   "screen": "main-labeled-idle",
+   "offset": 38705,
+   "t": 20.62
+  },
+  {
+   "screen": "main-slash-popup",
+   "offset": 41232,
+   "t": 31.06
+  },
+  {
+   "screen": "picker-open",
+   "offset": 42395,
+   "t": 31.921
+  },
+  {
+   "screen": "picker-subagent-row",
+   "offset": 42814,
+   "t": 38.781
+  },
+  {
+   "screen": "subagent-working",
+   "offset": 55873,
+   "t": 43.954
+  },
+  {
+   "screen": "subagent-idle",
+   "offset": 142972,
+   "t": 84.726
+  },
+  {
+   "screen": "subagent-draft",
+   "offset": 143140,
+   "t": 94.351
+  },
+  {
+   "screen": "subagent-shortcuts",
+   "offset": 145162,
+   "t": 103.838
+  },
+  {
+   "screen": "subagent-esc-hint",
+   "offset": 145591,
+   "t": 111.952
+  }
+ ]
+}

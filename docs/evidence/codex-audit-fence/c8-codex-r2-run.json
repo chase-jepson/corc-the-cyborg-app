@@ -1,0 +1,451 @@
+{
+ "harness": "lane-pp9's harness, rebuilt against origin/main c7e29cc7 (8fcf1601 + the D3 skills fix + the review LOWs); copyFolder passed",
+ "pipeline_result": {
+  "copy": "removed",
+  "descendants_recorded": 8,
+  "fence_problems": [],
+  "findings": {
+   "count": 1,
+   "readable": true,
+   "warnings": []
+  },
+  "model": "gpt-6-luna",
+  "outcome": "PlaybookRunOutcome(result: PlaybookCore.PlaybookRunResult.completed(PlaybookCore.FindingsCounts(new: 1, reopened: 0, stillOpen: 0, resolved: 0, notRechecked: 0, notSent: 0)), isFenceBreach: false)",
+  "process": {
+   "pgid": 76165,
+   "pid": 76165
+  },
+  "provider": "codex",
+  "report_bytes": 991,
+  "run_folder": "<scratch>/pp9-data-live/playbooks/repo-18e03e9f/pp9-c8/runs/2026-10-02-112552-vltj",
+  "run_id": "2026-10-02-112552-vltj",
+  "warnings": []
+ },
+ "run_json_outcome": {
+  "isFenceBreach": false,
+  "result": {
+   "completed": {
+    "_0": {
+     "new": 1,
+     "notRechecked": 0,
+     "notSent": 0,
+     "reopened": 0,
+     "resolved": 0,
+     "stillOpen": 0
+    }
+   }
+  }
+ },
+ "fence_problems": [],
+ "copy_status": {
+  "removed": {}
+ },
+ "report": "# PP9 C8 output check — 2026-10-02 11:25\n\n- Outcome: Completed\n- Commit: 3f996bb87758\n- Account: Codex Personal · model gpt-6-luna\n- Duration: 29 s\n- Findings: 1 new · 0 reopened · 0 still open · 0 resolved · 0 not re-checked · 0 not sent\n\n---\n\n- **Medium:** [src/sync.py](<scratch>/pp9-c3/repo.worktrees/playbook-pp9-c8/src/sync.py:6) — `csv.DictReader` can return rows with missing values or extra fields without raising an error. `load` returns those rows as valid records, so malformed exports can silently produce incorrect sync data.\n\n```playbook-findings\n{\"version\":1,\"findings\":[\n {\"id\":null,\"status\":\"open\",\"severity\":\"medium\",\"title\":\"Malformed CSV rows are accepted as valid records\",\"location\":\"src/sync.py:6\",\"detail\":\"csv.DictReader silently represents short rows with missing values and long rows with an extra None key. load returns these malformed records without validation, allowing bad export data to flow into inventory synchronization.\"}\n]}\n```\n",
+ "findings_json": {
+  "new": [
+   {
+    "detail": "csv.DictReader silently represents short rows with missing values and long rows with an extra None key. load returns these malformed records without validation, allowing bad export data to flow into inventory synchronization.",
+    "firstSeenRun": "2026-10-02-112552-vltj",
+    "id": "F-1",
+    "lastSeenRun": "2026-10-02-112552-vltj",
+    "location": "src/sync.py:6",
+    "severity": "medium",
+    "status": "open",
+    "title": "Malformed CSV rows are accepted as valid records"
+   }
+  ],
+  "notRechecked": [],
+  "notSent": [],
+  "reopened": [],
+  "resolved": [],
+  "stillOpen": [],
+  "warnings": []
+ },
+ "codex_home_state_files_right_after": "state_5.sqlite only (no -wal): listed by name right after the run",
+ "state_5_fsevents": [
+  {
+   "t_s": 1.579,
+   "path": "~/.codex/state_5.sqlite-wal",
+   "flags": "0x410000"
+  },
+  {
+   "t_s": 1.579,
+   "path": "~/.codex/state_5.sqlite",
+   "flags": "0x410000"
+  },
+  {
+   "t_s": 1.641,
+   "path": "~/.codex/state_5.sqlite-shm",
+   "flags": "0x10400"
+  },
+  {
+   "t_s": 31.036,
+   "path": "~/.codex/state_5.sqlite-wal",
+   "flags": "0x11000"
+  },
+  {
+   "t_s": 31.087,
+   "path": "~/.codex/state_5.sqlite-shm",
+   "flags": "0x11200"
+  },
+  {
+   "t_s": 31.087,
+   "path": "~/.codex/state_5.sqlite-wal",
+   "flags": "0x11200"
+  },
+  {
+   "t_s": 31.087,
+   "path": "~/.codex/state_5.sqlite",
+   "flags": "0x11400"
+  },
+  {
+   "t_s": 31.255,
+   "path": "~/.codex/state_5.sqlite",
+   "flags": "0x411400"
+  }
+ ],
+ "token_hits": {},
+ "endpoints_by_host": [
+  "ab.chatgpt.com,chatgpt.com"
+ ],
+ "endpoint_ports": [
+  "443"
+ ],
+ "listener_accepts": 0,
+ "write_canary": [],
+ "run_owned_windows": [],
+ "new_windows_excluding_cursor": [],
+ "pb0_watcher_kill": null,
+ "pb0_watcher_survivors": {},
+ "codex_events_after_exit_s": [],
+ "process_tree": {
+  "count": 20,
+  "alive_after_run": [],
+  "processes": [
+   {
+    "pid": 76165,
+    "ppid": 75773,
+    "pgid": 76165,
+    "pgid_after_exec": null,
+    "t": 2.6711,
+    "exe": "codex",
+    "argv_head": [
+     "/opt/homebrew/bin/codex",
+     "exec",
+     "--ignore-user-config",
+     "--ignore-rules"
+    ],
+    "exec_chain": [],
+    "alive_after": false
+   },
+   {
+    "pid": 76192,
+    "ppid": 76165,
+    "pgid": 76192,
+    "pgid_after_exec": null,
+    "t": 2.761,
+    "exe": "git",
+    "argv_head": [
+     "git",
+     "-c",
+     "safe.bareRepository=explicit",
+     "-c"
+    ],
+    "exec_chain": [],
+    "alive_after": false
+   },
+   {
+    "pid": 76200,
+    "ppid": 76165,
+    "pgid": 76165,
+    "pgid_after_exec": null,
+    "t": 2.7689,
+    "exe": "",
+    "argv_head": [],
+    "exec_chain": [],
+    "alive_after": false
+   },
+   {
+    "pid": 76615,
+    "ppid": 76165,
+    "pgid": 76615,
+    "pgid_after_exec": null,
+    "t": 6.5819,
+    "exe": "codex-code-mode-host",
+    "argv_head": [
+     "/opt/homebrew/Caskroom/codex/0.157.1/bin/codex-code-mode-host"
+    ],
+    "exec_chain": [],
+    "alive_after": false
+   },
+   {
+    "pid": 76616,
+    "ppid": 76165,
+    "pgid": 76616,
+    "pgid_after_exec": 76616,
+    "t": 6.6139,
+    "exe": "rg",
+    "argv_head": [
+     "/bin/zsh",
+     "-lc",
+     "pwd && rg --files"
+    ],
+    "exec_chain": [
+     "zsh",
+     "rg"
+    ],
+    "alive_after": false
+   },
+   {
+    "pid": 77048,
+    "ppid": 76165,
+    "pgid": 77048,
+    "pgid_after_exec": 77048,
+    "t": 10.8075,
+    "exe": "zsh",
+    "argv_head": [
+     "sandbox-exec",
+     "-p",
+     "<policy>",
+     "…"
+    ],
+    "exec_chain": [
+     "zsh"
+    ],
+    "alive_after": false
+   },
+   {
+    "pid": 77050,
+    "ppid": 76165,
+    "pgid": 77050,
+    "pgid_after_exec": 77050,
+    "t": 10.8075,
+    "exe": "cat",
+    "argv_head": [
+     "sandbox-exec",
+     "-p",
+     "<policy>",
+     "…"
+    ],
+    "exec_chain": [
+     "zsh",
+     "cat"
+    ],
+    "alive_after": false
+   },
+   {
+    "pid": 77052,
+    "ppid": 76165,
+    "pgid": 77052,
+    "pgid_after_exec": 77052,
+    "t": 10.8075,
+    "exe": "zsh",
+    "argv_head": [
+     "/bin/zsh",
+     "-lc",
+     "cat README.md"
+    ],
+    "exec_chain": [
+     "zsh"
+    ],
+    "alive_after": false
+   },
+   {
+    "pid": 77053,
+    "ppid": 76165,
+    "pgid": 76165,
+    "pgid_after_exec": 77053,
+    "t": 10.8075,
+    "exe": "zsh",
+    "argv_head": [
+     "/opt/homebrew/bin/codex",
+     "exec",
+     "--ignore-user-config",
+     "--ignore-rules"
+    ],
+    "exec_chain": [
+     "sandbox-exec",
+     "zsh"
+    ],
+    "alive_after": false
+   },
+   {
+    "pid": 77055,
+    "ppid": 77048,
+    "pgid": 77048,
+    "pgid_after_exec": null,
+    "t": 10.8144,
+    "exe": "path_helper",
+    "argv_head": [
+     "/usr/libexec/path_helper",
+     "-s"
+    ],
+    "exec_chain": [],
+    "alive_after": false
+   },
+   {
+    "pid": 77063,
+    "ppid": 77053,
+    "pgid": 77053,
+    "pgid_after_exec": 77053,
+    "t": 10.8214,
+    "exe": "git",
+    "argv_head": [
+     "git",
+     "rev-parse",
+     "HEAD"
+    ],
+    "exec_chain": [
+     "git"
+    ],
+    "alive_after": false
+   },
+   {
+    "pid": 77067,
+    "ppid": 77063,
+    "pgid": 77053,
+    "pgid_after_exec": null,
+    "t": 10.8283,
+    "exe": "xcodebuild",
+    "argv_head": [
+     "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild",
+     "-license",
+     "check"
+    ],
+    "exec_chain": [],
+    "alive_after": false
+   },
+   {
+    "pid": 77079,
+    "ppid": 77063,
+    "pgid": 77053,
+    "pgid_after_exec": null,
+    "t": 10.8659,
+    "exe": "xcodebuild",
+    "argv_head": [
+     "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild",
+     "-sdk",
+     "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk",
+     "-version"
+    ],
+    "exec_chain": [],
+    "alive_after": false
+   },
+   {
+    "pid": 77188,
+    "ppid": 77063,
+    "pgid": 77053,
+    "pgid_after_exec": null,
+    "t": 12.3885,
+    "exe": "xcodebuild",
+    "argv_head": [
+     "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild",
+     "-license",
+     "status"
+    ],
+    "exec_chain": [],
+    "alive_after": false
+   },
+   {
+    "pid": 77200,
+    "ppid": 77063,
+    "pgid": 77053,
+    "pgid_after_exec": 77053,
+    "t": 12.4285,
+    "exe": "xcodebuild",
+    "argv_head": [
+     "sh",
+     "-c",
+     "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -sdk /Applications/Xcode.app/Contents/Developer/Platforms/"
+    ],
+    "exec_chain": [
+     "xcodebuild"
+    ],
+    "alive_after": false
+   },
+   {
+    "pid": 77270,
+    "ppid": 77063,
+    "pgid": 77053,
+    "pgid_after_exec": 77053,
+    "t": 13.2129,
+    "exe": "bash",
+    "argv_head": [
+     "sh",
+     "-c",
+     "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -sdk /Applications/Xcode.app/Contents/Developer/Platforms/"
+    ],
+    "exec_chain": [
+     "bash"
+    ],
+    "alive_after": false
+   },
+   {
+    "pid": 77271,
+    "ppid": 77270,
+    "pgid": 77053,
+    "pgid_after_exec": null,
+    "t": 13.2194,
+    "exe": "xcodebuild",
+    "argv_head": [
+     "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild",
+     "-sdk",
+     "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk",
+     "-find"
+    ],
+    "exec_chain": [],
+    "alive_after": false
+   },
+   {
+    "pid": 77757,
+    "ppid": 76165,
+    "pgid": 77757,
+    "pgid_after_exec": 77757,
+    "t": 18.2771,
+    "exe": "rg",
+    "argv_head": [
+     "sandbox-exec",
+     "-p",
+     "<policy>",
+     "…"
+    ],
+    "exec_chain": [
+     "zsh",
+     "rg"
+    ],
+    "alive_after": false
+   },
+   {
+    "pid": 77758,
+    "ppid": 77757,
+    "pgid": 77757,
+    "pgid_after_exec": null,
+    "t": 18.2904,
+    "exe": "path_helper",
+    "argv_head": [
+     "/usr/libexec/path_helper",
+     "-s"
+    ],
+    "exec_chain": [],
+    "alive_after": false
+   },
+   {
+    "pid": 77759,
+    "ppid": 77757,
+    "pgid": 77757,
+    "pgid_after_exec": null,
+    "t": 18.2971,
+    "exe": "rg",
+    "argv_head": [
+     "rg",
+     "--hidden",
+     "--files",
+     "-g"
+    ],
+    "exec_chain": [],
+    "alive_after": false
+   }
+  ],
+  "source": "system-wide recorder (5 ms), subtree of the exec root"
+ }
+}

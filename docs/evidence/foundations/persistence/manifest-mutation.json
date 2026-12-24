@@ -1,0 +1,56 @@
+{
+  "artifactHashes" : {
+    "persistence-mutation-records" : "d83f634fdeaffba11bb870369625c6de1515abc1cfb15f4b61134bce629e36e3"
+  },
+  "result" : {
+    "assertions" : [
+      {
+        "evidenceSHA256" : "f77a05bb2511c78f9b4ad0849daa2ed3e26e19cc75a5f2e870a1e87692bc5211",
+        "name" : "mutation-run-split-append-projection-transaction-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "743d8b8e5648b9f9132cbe5a2bcae6eca32eaaf9ef81d3b31ab4e834c8ee4996",
+        "name" : "mutation-run-skip-corruption-detection-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "93cea499cc9d76d306b31b4caab468162b7e9ea2dff112f451dac0d8c46e62bc",
+        "name" : "mutation-run-allow-append-in-recovery-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "adc6e62ed3b8413cdf9087bb9c911665a479b4d7d3cdae7cc522023054f9bdd5",
+        "name" : "mutation-run-empty-backup-copy-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "c94024a036c6a864e873b0732920744b9a71888c9f3906d0d1407c975d6138b6",
+        "name" : "mutation-run-unencrypted-backup-destination-rejected",
+        "passed" : true
+      }
+    ],
+    "constraints" : [
+
+    ],
+    "finishedAt" : "2026-08-20T22:35:14Z",
+    "negativeControl" : {
+      "evidenceSHA256" : "be32121d86517ebaf42af6ac166ad47a7550bccd6fd2b9e1fa28b96857f6496e",
+      "name" : "negative-control-unmutated-suite-green",
+      "passed" : true
+    },
+    "proofID" : "persistence",
+    "requirementIDs" : [
+      "persistence-mutation"
+    ],
+    "revision" : "1",
+    "sourceRevision" : "0af899d0f9051cf7fe273a74576c529bd51daea2",
+    "startedAt" : "2026-08-20T22:35:14Z",
+    "toolVersions" : {
+      "macos" : "26.5.1",
+      "swift" : "Apple Swift version 6.3.3 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)",
+      "xcodebuild" : "Xcode 26.6"
+    },
+    "verdict" : "rejected"
+  }
+}

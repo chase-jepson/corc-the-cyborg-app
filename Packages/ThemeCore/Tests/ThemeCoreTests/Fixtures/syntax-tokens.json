@@ -1,0 +1,113 @@
+{
+  "source": "HighlighterSwift 3.1.0: Sources/Assets/styles",
+  "themes": {
+    "xcode": [
+      {
+        "selectors": ".xml.hljs-meta",
+        "color": "#c0c0c0"
+      },
+      {
+        "selectors": ".hljs-comment,.hljs-quote",
+        "color": "#007400"
+      },
+      {
+        "selectors": ".hljs-tag,.hljs-attribute,.hljs-keyword,.hljs-selector-tag,.hljs-literal,.hljs-name",
+        "color": "#aa0d91"
+      },
+      {
+        "selectors": ".hljs-variable,.hljs-template-variable",
+        "color": "#3f6e74"
+      },
+      {
+        "selectors": ".hljs-code,.hljs-string,.hljs-meta.hljs-string",
+        "color": "#c41a16"
+      },
+      {
+        "selectors": ".hljs-regexp,.hljs-link",
+        "color": "#0e0eff"
+      },
+      {
+        "selectors": ".hljs-title,.hljs-symbol,.hljs-bullet,.hljs-number",
+        "color": "#1c00cf"
+      },
+      {
+        "selectors": ".hljs-section,.hljs-meta",
+        "color": "#643820"
+      },
+      {
+        "selectors": ".hljs-title.class_,.hljs-class.hljs-title,.hljs-type,.hljs-built_in,.hljs-params",
+        "color": "#5c2699"
+      },
+      {
+        "selectors": ".hljs-attr",
+        "color": "#836c28"
+      },
+      {
+        "selectors": ".hljs-subst",
+        "color": "#000000"
+      },
+      {
+        "selectors": ".hljs-selector-id,.hljs-selector-class",
+        "color": "#9b703f"
+      }
+    ],
+    "github-dark": [
+      {
+        "selectors": ".hljs-doctag,.hljs-keyword,.hljs-meta.hljs-keyword,.hljs-template-tag,.hljs-template-variable,.hljs-type,.hljs-variable.language_",
+        "color": "#ff7b72"
+      },
+      {
+        "selectors": ".hljs-title,.hljs-title.class_,.hljs-title.class_.inherited__,.hljs-title.function_",
+        "color": "#d2a8ff"
+      },
+      {
+        "selectors": ".hljs-attr,.hljs-attribute,.hljs-literal,.hljs-meta,.hljs-number,.hljs-operator,.hljs-variable,.hljs-selector-attr,.hljs-selector-class,.hljs-selector-id",
+        "color": "#79c0ff"
+      },
+      {
+        "selectors": ".hljs-regexp,.hljs-string,.hljs-meta.hljs-string",
+        "color": "#a5d6ff"
+      },
+      {
+        "selectors": ".hljs-built_in,.hljs-symbol",
+        "color": "#ffa657"
+      },
+      {
+        "selectors": ".hljs-comment,.hljs-code,.hljs-formula",
+        "color": "#8b949e"
+      },
+      {
+        "selectors": ".hljs-name,.hljs-quote,.hljs-selector-tag,.hljs-selector-pseudo",
+        "color": "#7ee787"
+      },
+      {
+        "selectors": ".hljs-subst",
+        "color": "#c9d1d9"
+      },
+      {
+        "selectors": ".hljs-section",
+        "color": "#1f6feb"
+      },
+      {
+        "selectors": ".hljs-bullet",
+        "color": "#f2cc60"
+      },
+      {
+        "selectors": ".hljs-emphasis",
+        "color": "#c9d1d9"
+      },
+      {
+        "selectors": ".hljs-strong",
+        "color": "#c9d1d9"
+      },
+      {
+        "selectors": ".hljs-addition",
+        "color": "#aff5b4"
+      },
+      {
+        "selectors": ".hljs-deletion",
+        "color": "#ffdcd7"
+      }
+    ]
+  }
+}

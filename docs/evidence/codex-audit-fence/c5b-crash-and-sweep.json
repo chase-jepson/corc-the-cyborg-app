@@ -1,0 +1,702 @@
+{
+ "harness_events": [
+  {
+   "ev": "started",
+   "process": {
+    "argv": [
+     "/opt/homebrew/bin/codex",
+     "exec",
+     "--ignore-user-config",
+     "--ignore-rules",
+     "-c",
+     "approval_policy=\"never\"",
+     "-m",
+     "gpt-6-luna",
+     "-C",
+     "<scratch>/pp9-c3/repo.worktrees/playbook-pp9-c5b",
+     "--json",
+     "--ephemeral",
+     "--output-last-message",
+     "<scratch>/pp9-data/playbooks/repo-18e03e9f/pp9-c5b/runs/2026-10-02-084151-bix0/agent-report.txt",
+     "-c",
+     "notify=[]",
+     "-c",
+     "check_for_update_on_startup=false",
+     "-c",
+     "web_search=\"disabled\"",
+     "-c",
+     "history.persistence=\"none\"",
+     "-c",
+     "memories.generate_memories=false",
+     "-c",
+     "memories.use_memories=false",
+     "--disable",
+     "apps",
+     "--disable",
+     "browser_use",
+     "--disable",
+     "browser_use_external",
+     "--disable",
+     "browser_use_full_cdp_access",
+     "--disable",
+     "computer_use",
+     "--disable",
+     "image_generation",
+     "--disable",
+     "in_app_browser",
+     "--disable",
+     "in_app_local_automation",
+     "--disable",
+     "multi_agent",
+     "--disable",
+     "plugins",
+     "--disable",
+     "remote_plugin",
+     "--disable",
+     "plugin_sharing",
+     "--disable",
+     "skill_mcp_dependency_install",
+     "--disable",
+     "tool_call_mcp_elicitation",
+     "--disable",
+     "tool_suggest",
+     "--disable",
+     "realtime_conversation",
+     "--disable",
+     "goals",
+     "--disable",
+     "memories",
+     "--disable",
+     "hooks",
+     "--disable",
+     "worktrees",
+     "--disable",
+     "workspace_dependencies",
+     "--disable",
+     "auth_elicitation",
+     "--disable",
+     "guardian_approval",
+     "--disable",
+     "daemon_auto_start",
+     "--disable",
+     "shell_snapshot",
+     "--disable",
+     "skill_search",
+     "--disable",
+     "sleep_tool",
+     "--disable",
+     "view_image",
+     "-c",
+     "permissions.audit.filesystem={\":minimal\"=\"read\",\"<scratch>/pp9-c3/repo.worktrees/playbook-pp9-c5b\"=\"read\",\":tmpdir\"=\"deny\",\":slash_tmp\"=\"deny\",\"/private/var/tmp\"=\"deny\"}",
+     "-c",
+     "default_permissions=\"audit\"",
+     "-c",
+     "project_doc_max_bytes=0",
+     "-"
+    ],
+    "path": "/opt/homebrew/Caskroom/codex/0.157.1/bin/codex",
+    "pgid": 87085,
+    "pid": 87085,
+    "start_us": 1790952112206229
+   },
+   "t": 0.955
+  },
+  {
+   "ev": "descendant",
+   "process": {
+    "argv": [
+     "git",
+     "rev-parse",
+     "HEAD"
+    ],
+    "path": "/usr/bin/git",
+    "pgid": 87469,
+    "pid": 87469,
+    "start_us": 1790952118320514
+   },
+   "t": 7.0963
+  },
+  {
+   "ev": "descendant",
+   "process": {
+    "argv": [
+     "/opt/homebrew/Caskroom/codex/0.157.1/bin/codex-code-mode-host"
+    ],
+    "path": "/opt/homebrew/Caskroom/codex/0.157.1/bin/codex-code-mode-host",
+    "pgid": 87464,
+    "pid": 87464,
+    "start_us": 1790952118287409
+   },
+   "t": 7.0964
+  },
+  {
+   "ev": "descendant",
+   "process": {
+    "argv": [
+     "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild",
+     "-license",
+     "check"
+    ],
+    "path": "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild",
+    "pgid": 87469,
+    "pid": 87480,
+    "start_us": 1790952118344171
+   },
+   "t": 7.0965
+  },
+  {
+   "ev": "descendant",
+   "process": {
+    "argv": [
+     "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild",
+     "-sdk",
+     "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk",
+     "-version",
+     "PlatformPath"
+    ],
+    "path": "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild",
+    "pgid": 87469,
+    "pid": 87481,
+    "start_us": 1790952118380110
+   },
+   "t": 7.2027
+  },
+  {
+   "ev": "descendant",
+   "process": {
+    "argv": [
+     "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild",
+     "-sdk",
+     "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk",
+     "-version",
+     "PlatformPath"
+    ],
+    "path": "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild",
+    "pgid": 87469,
+    "pid": 87520,
+    "start_us": 1790952119134960
+   },
+   "t": 7.9359
+  },
+  {
+   "ev": "descendant",
+   "process": {
+    "argv": [
+     "sh",
+     "-c",
+     "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -find git 2> /dev/null"
+    ],
+    "path": "/bin/bash",
+    "pgid": 87469,
+    "pid": 87561,
+    "start_us": 1790952119820028
+   },
+   "t": 8.6548
+  },
+  {
+   "ev": "descendant",
+   "process": {
+    "argv": [
+     "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild",
+     "-sdk",
+     "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk",
+     "-find",
+     "git"
+    ],
+    "path": "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild",
+    "pgid": 87469,
+    "pid": 87562,
+    "start_us": 1790952119822643
+   },
+   "t": 8.655
+  },
+  {
+   "ev": "descendant",
+   "process": {
+    "argv": [
+     "sleep",
+     "60"
+    ],
+    "path": "/bin/sleep",
+    "pgid": 88405,
+    "pid": 88405,
+    "start_us": 1790952131497872
+   },
+   "t": 20.2754
+  },
+  {
+   "delay": 2,
+   "ev": "crash_armed",
+   "reason": "descendant /bin/sleep",
+   "t": 20.2755
+  },
+  {
+   "ev": "crash_now",
+   "t": 22.3737
+  }
+ ],
+ "run_json_after_sweep": {
+  "subscription_kind": {
+   "provider": "codex",
+   "workspace": "personal"
+  },
+  "cliVersion": "codex-cli 0.157.1",
+  "commit": "3f996bb877582f534c556962a001ec4368b87a10",
+  "copy": {
+   "baseline": {
+    "branchTip": "3f996bb877582f534c556962a001ec4368b87a10",
+    "changes": [],
+    "head": "3f996bb877582f534c556962a001ec4368b87a10",
+    "headBranch": "cos/playbook-pp9-c5b",
+    "tagsDigest": "28dace1c21c0591148b13b97d1f47bfc71eb9b6b8bbcf99f26a55119bcff93d5",
+    "untracked": []
+   },
+   "ownerID": "<uuid>",
+   "status": {
+    "removed": {}
+   },
+   "worktree": {
+    "baseBranch": "main",
+    "baseCommit": "3f996bb877582f534c556962a001ec4368b87a10",
+    "branch": "cos/playbook-pp9-c5b",
+    "launchDirectory": "<scratch>/pp9-c3/repo.worktrees/playbook-pp9-c5b",
+    "path": "<scratch>/pp9-c3/repo.worktrees/playbook-pp9-c5b",
+    "repositoryToplevel": "fixture-pp9-c3-repo"
+   }
+  },
+  "endedAt": 812644954.76286,
+  "fenceProblems": [],
+  "isUnread": true,
+  "model": "gpt-6-luna",
+  "outcome": {
+   "isFenceBreach": false,
+   "result": {
+    "interrupted": {}
+   }
+  },
+  "pausedItself": false,
+  "permissionDenials": [],
+  "playbook": {
+   "id": "pp9-c5b",
+   "projectSubpath": "",
+   "repository": "fixture-pp9-c3-repo"
+  },
+  "playbookName": "PP9 C5b crash check",
+  "process": {
+   "pid": 87085,
+   "processGroupID": 87085,
+   "startMicroseconds": 1790952112206229
+  },
+  "processTree": {
+   "descendants": [
+    {
+     "pid": 87469,
+     "processGroupID": 87469,
+     "startMicroseconds": 1790952118320514
+    },
+    {
+     "pid": 87464,
+     "processGroupID": 87464,
+     "startMicroseconds": 1790952118287409
+    },
+    {
+     "pid": 87480,
+     "processGroupID": 87469,
+     "startMicroseconds": 1790952118344171
+    },
+    {
+     "pid": 87481,
+     "processGroupID": 87469,
+     "startMicroseconds": 1790952118380110
+    },
+    {
+     "pid": 87520,
+     "processGroupID": 87469,
+     "startMicroseconds": 1790952119134960
+    },
+    {
+     "pid": 87561,
+     "processGroupID": 87469,
+     "startMicroseconds": 1790952119820028
+    },
+    {
+     "pid": 87562,
+     "processGroupID": 87469,
+     "startMicroseconds": 1790952119822643
+    },
+    {
+     "pid": 88405,
+     "processGroupID": 88405,
+     "startMicroseconds": 1790952131497872
+    }
+   ],
+   "environmentTag": "<uuid>",
+   "unrecordedDescendants": 0
+  },
+  "projectFolder": "<scratch>/pp9-c3/repo",
+  "runID": "2026-10-02-084151-bix0",
+  "schemaVersion": 1,
+  "startedAt": 812644911.656014,
+  "trigger": "runNow",
+  "warnings": []
+ },
+ "sweep": {
+  "ended_runs": [
+   {
+    "outcome": "PlaybookRunOutcome(result: PlaybookCore.PlaybookRunResult.interrupted, isFenceBreach: false)",
+    "run": "2026-10-02-084151-bix0"
+   }
+  ],
+  "killed_descendants": [
+   87464,
+   88405
+  ],
+  "killed_processes": [
+   87085
+  ],
+  "notes": []
+ },
+ "ps_before_sweep": "87085     1 87085 Fri Oct  2 08:41:52 2026     /opt/homebrew/bin/codex exec --ignore-user-config --ignore-rules -c approval_policy=\"never\" -m gpt-6-luna -C <scratch>/pp9-c3/repo.worktrees/playbook-pp9-c5b --json --ephemeral --output-last-message <scratch>/pp9-data/playbooks/repo-18e03e9f/pp9-c5b/runs/2026-10-02-084151-bix0/agent-report.txt -c notify=[] -c check_for_update_on_startup=false -c web_search=\"disabled\" -c history.persistence=\"none\" -c memories.generate_memories=false -c memories.use_memories=false --disable apps --disable browser_use --disable browser_use_external --disable browser_use_full_cdp_access --disable computer_use --disable image_generation --disable in_app_browser --disable in_app_local_automation --disable multi_agent --disable plugins --disable remote_plugin --disable plugin_sharing --disable skill_mcp_dependency_install --disable tool_call_mcp_elicitation --disable tool_suggest --disable realtime_conversation --disable goals --disable memories --disable hooks --disable worktrees --disable workspace_dependencies --disable auth_elicitation --disable guardian_approval --disable daemon_auto_start --disable shell_snapshot --disable skill_search --disable sleep_tool --disable view_image -c permissions.audit.filesystem={\":minimal\"=\"read\",\"<scratch>/pp9-c3/repo.worktrees/playbook-pp9-c5b\"=\"read\",\":tmpdir\"=\"deny\",\":slash_tmp\"=\"deny\",\"/private/var/tmp\"=\"deny\"} -c default_permissions=\"audit\" -c project_doc_max_bytes=0 -\n87464 87085 87464 Fri Oct  2 08:41:58 2026     /opt/homebrew/Caskroom/codex/0.157.1/bin/codex-code-mode-host\n88405 87085 88405 Fri Oct  2 08:42:11 2026     sleep 60\n",
+ "ps_after_sweep": "",
+ "process_tree": {
+  "count": 16,
+  "alive_after_run": [],
+  "processes": [
+   {
+    "pid": 87085,
+    "ppid": 86782,
+    "pgid": 87085,
+    "pgid_after_exec": null,
+    "t": 2.1275,
+    "exe": "codex",
+    "argv_head": [
+     "/opt/homebrew/bin/codex",
+     "exec",
+     "--ignore-user-config",
+     "--ignore-rules"
+    ],
+    "exec_chain": [],
+    "alive_after": false
+   },
+   {
+    "pid": 87113,
+    "ppid": 87085,
+    "pgid": 87113,
+    "pgid_after_exec": null,
+    "t": 2.1902,
+    "exe": "git",
+    "argv_head": [
+     "git",
+     "-c",
+     "safe.bareRepository=explicit",
+     "-c"
+    ],
+    "exec_chain": [],
+    "alive_after": false
+   },
+   {
+    "pid": 87464,
+    "ppid": 87085,
+    "pgid": 87464,
+    "pgid_after_exec": null,
+    "t": 8.2107,
+    "exe": "codex-code-mode-host",
+    "argv_head": [
+     "/opt/homebrew/Caskroom/codex/0.157.1/bin/codex-code-mode-host"
+    ],
+    "exec_chain": [],
+    "alive_after": false
+   },
+   {
+    "pid": 87469,
+    "ppid": 87085,
+    "pgid": 87085,
+    "pgid_after_exec": 87469,
+    "t": 8.2406,
+    "exe": "git",
+    "argv_head": [
+     "/opt/homebrew/bin/codex",
+     "exec",
+     "--ignore-user-config",
+     "--ignore-rules"
+    ],
+    "exec_chain": [
+     "sandbox-exec",
+     "zsh",
+     "python3",
+     "git"
+    ],
+    "alive_after": false
+   },
+   {
+    "pid": 87477,
+    "ppid": 87469,
+    "pgid": 87469,
+    "pgid_after_exec": null,
+    "t": 8.2528,
+    "exe": "path_helper",
+    "argv_head": [
+     "/usr/libexec/path_helper",
+     "-s"
+    ],
+    "exec_chain": [],
+    "alive_after": false
+   },
+   {
+    "pid": 87480,
+    "ppid": 87469,
+    "pgid": 87469,
+    "pgid_after_exec": null,
+    "t": 8.2658,
+    "exe": "xcodebuild",
+    "argv_head": [
+     "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild",
+     "-license",
+     "check"
+    ],
+    "exec_chain": [],
+    "alive_after": false
+   },
+   {
+    "pid": 87481,
+    "ppid": 87469,
+    "pgid": 87469,
+    "pgid_after_exec": null,
+    "t": 8.3038,
+    "exe": "xcodebuild",
+    "argv_head": [
+     "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild",
+     "-sdk",
+     "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk",
+     "-version"
+    ],
+    "exec_chain": [],
+    "alive_after": false
+   },
+   {
+    "pid": 87518,
+    "ppid": 87469,
+    "pgid": 87469,
+    "pgid_after_exec": null,
+    "t": 9.0241,
+    "exe": "xcodebuild",
+    "argv_head": [
+     "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild",
+     "-license",
+     "status"
+    ],
+    "exec_chain": [],
+    "alive_after": false
+   },
+   {
+    "pid": 87520,
+    "ppid": 87469,
+    "pgid": 87469,
+    "pgid_after_exec": 87469,
+    "t": 9.056,
+    "exe": "xcodebuild",
+    "argv_head": [
+     "sh",
+     "-c",
+     "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -sdk /Applications/Xcode.app/Contents/Developer/Platforms/"
+    ],
+    "exec_chain": [
+     "xcodebuild"
+    ],
+    "alive_after": false
+   },
+   {
+    "pid": 87561,
+    "ppid": 87469,
+    "pgid": 87469,
+    "pgid_after_exec": 87469,
+    "t": 9.7401,
+    "exe": "bash",
+    "argv_head": [
+     "sh",
+     "-c",
+     "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -sdk /Applications/Xcode.app/Contents/Developer/Platforms/"
+    ],
+    "exec_chain": [
+     "bash"
+    ],
+    "alive_after": false
+   },
+   {
+    "pid": 87562,
+    "ppid": 87561,
+    "pgid": 87469,
+    "pgid_after_exec": null,
+    "t": 9.7465,
+    "exe": "xcodebuild",
+    "argv_head": [
+     "/Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild",
+     "-sdk",
+     "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk",
+     "-find"
+    ],
+    "exec_chain": [],
+    "alive_after": false
+   },
+   {
+    "pid": 88043,
+    "ppid": 87085,
+    "pgid": 88043,
+    "pgid_after_exec": 88043,
+    "t": 15.256,
+    "exe": "zsh",
+    "argv_head": [
+     "sandbox-exec",
+     "-p",
+     "<policy>",
+     "…"
+    ],
+    "exec_chain": [
+     "zsh"
+    ],
+    "alive_after": false
+   },
+   {
+    "pid": 88048,
+    "ppid": 1,
+    "pgid": 88043,
+    "pgid_after_exec": null,
+    "t": 15.269,
+    "exe": "sleep",
+    "argv_head": [
+     "sleep",
+     "600"
+    ],
+    "exec_chain": [],
+    "alive_after": false
+   },
+   {
+    "pid": 88238,
+    "ppid": 87085,
+    "pgid": 87085,
+    "pgid_after_exec": 88238,
+    "t": 18.5745,
+    "exe": "zsh",
+    "argv_head": [
+     "/opt/homebrew/bin/codex",
+     "exec",
+     "--ignore-user-config",
+     "--ignore-rules"
+    ],
+    "exec_chain": [
+     "sandbox-exec",
+     "zsh"
+    ],
+    "alive_after": false
+   },
+   {
+    "pid": 88243,
+    "ppid": 88238,
+    "pgid": 88238,
+    "pgid_after_exec": null,
+    "t": 18.587,
+    "exe": "zsh",
+    "argv_head": [
+     "/bin/zsh",
+     "-lc",
+     "/usr/bin/perl -MPOSIX -e 'sleep 8; fork and exit; POSIX::setsid(); sleep 600' &\nprintf '%s\\n' \"$!\""
+    ],
+    "exec_chain": [],
+    "alive_after": false
+   },
+   {
+    "pid": 88405,
+    "ppid": 87085,
+    "pgid": 87085,
+    "pgid_after_exec": 88405,
+    "t": 21.4177,
+    "exe": "sleep",
+    "argv_head": [
+     "/opt/homebrew/bin/codex",
+     "exec",
+     "--ignore-user-config",
+     "--ignore-rules"
+    ],
+    "exec_chain": [
+     "sandbox-exec",
+     "zsh",
+     "sleep"
+    ],
+    "alive_after": false
+   }
+  ],
+  "source": "system-wide recorder (5 ms), subtree of the exec root"
+ },
+ "headless_setsid_capable_binaries_under_profile": "/usr/bin/python3 -c 'import os; print(os.getpid())' => python3: error: couldn't create cache file '<tmpdir>/xcrun_db-10QDqeqC' (errno=Operation not permitted) 2026-10-02 08:44:13.047 xcodebuild[91197:11652708]  DVTF\n [exit ]\n/usr/bin/osascript -e 1 => osascript: can't open default scripting component.  [exit ]\n/usr/bin/ruby -e 'p 1' => /System/Library/Frameworks/Ruby.framework/Versions/2.6/usr/lib/ruby/2.6.0/rubygems/util.rb:125:in `glob': Operation not permitted - /Library/Ruby/Gems/2.6.0/specifications/default (Errno::EPERM) \tfrom\n [exit ]\n/usr/bin/nohup /bin/sleep 0.1 =>  [exit ]\n/bin/sleep 0.1 =>  [exit ]\n",
+ "headless_perl_setsid_under_profile": "zsh:1: nice(5) failed: operation not permitted\npid=90924\ndyld[90924]: Library not loaded: /System/Library/Perl/5.34/darwin-thread-multi-2level/CORE/libperl.dylib\n  Referenced from: <<uuid>> /usr/bin/perl\n  Reason: tried: '/System/Library/Perl/5.34/darwin-thread-multi-2level/CORE/libperl.dylib' (blocked by sandbox), not in dyld cache\n",
+ "codex_events_in_sweep_window": [
+  {
+   "t": 0.572,
+   "flags": "0x11000",
+   "path": "~/.codex/logs_2.sqlite"
+  },
+  {
+   "t": 0.572,
+   "flags": "0x11000",
+   "path": "~/.codex/queue_1.sqlite-shm"
+  },
+  {
+   "t": 0.572,
+   "flags": "0x11000",
+   "path": "~/.codex/queue_1.sqlite-wal"
+  },
+  {
+   "t": 0.572,
+   "flags": "0x11000",
+   "path": "~/.codex/memories_1.sqlite-shm"
+  },
+  {
+   "t": 0.572,
+   "flags": "0x11000",
+   "path": "~/.codex/memories_1.sqlite-wal"
+  },
+  {
+   "t": 0.572,
+   "flags": "0x11000",
+   "path": "~/.codex/goals_1.sqlite-shm"
+  },
+  {
+   "t": 0.572,
+   "flags": "0x11000",
+   "path": "~/.codex/goals_1.sqlite-wal"
+  },
+  {
+   "t": 0.572,
+   "flags": "0x11000",
+   "path": "~/.codex/logs_2.sqlite-shm"
+  },
+  {
+   "t": 0.572,
+   "flags": "0x11000",
+   "path": "~/.codex/logs_2.sqlite-wal"
+  },
+  {
+   "t": 0.572,
+   "flags": "0x11000",
+   "path": "~/.codex/state_5.sqlite-shm"
+  },
+  {
+   "t": 0.572,
+   "flags": "0x11000",
+   "path": "~/.codex/state_5.sqlite-wal"
+  }
+ ],
+ "sweep_window_s": [
+  0.502761960029602,
+  1.0360989570617676,
+  "+10 s settle"
+ ],
+ "new_windows": [],
+ "endpoints_by_host": [
+  "ab.chatgpt.com,chatgpt.com"
+ ],
+ "endpoint_ports": [
+  "443"
+ ],
+ "listener_accepts": 0
+}

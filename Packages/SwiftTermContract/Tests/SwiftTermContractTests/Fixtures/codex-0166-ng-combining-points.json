@@ -1,0 +1,59 @@
+{
+ "note": "Codex 0.166.0 PTY output of ng-combining-x-1794466971, the narrow-goal lane's zero-spend capture (2026-11-12), the real TUI and a local stand-in answering 429 for a goal. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/narrowgoal-0166-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "m-goal-120",
+   "offset": 17260
+  },
+  {
+   "screen": "m-goal-116",
+   "offset": 20020
+  },
+  {
+   "screen": "m-goal-114",
+   "offset": 22707
+  },
+  {
+   "screen": "m-goal-112",
+   "offset": 25386
+  },
+  {
+   "screen": "m-goal-110",
+   "offset": 28057
+  },
+  {
+   "screen": "m-goal-108",
+   "offset": 30763
+  },
+  {
+   "screen": "m-goal-106",
+   "offset": 33419
+  },
+  {
+   "screen": "m-goal-104",
+   "offset": 36067
+  },
+  {
+   "screen": "m-goal-100",
+   "offset": 38741
+  },
+  {
+   "screen": "m-goal-96",
+   "offset": 41352
+  },
+  {
+   "screen": "m-goal-92",
+   "offset": 43899
+  },
+  {
+   "screen": "m-goal-80",
+   "offset": 46422
+  },
+  {
+   "screen": "m-goal-65",
+   "offset": 48861
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+[
+  { "label": "claude-personal", "home": "/proof-homes/claude-personal" },
+  { "label": "claude-work", "home": "/proof-homes/claude-work" },
+  { "label": "codex-personal", "home": "/proof-homes/codex-personal" },
+  { "label": "codex-work", "home": "/proof-homes/codex-work" }
+]

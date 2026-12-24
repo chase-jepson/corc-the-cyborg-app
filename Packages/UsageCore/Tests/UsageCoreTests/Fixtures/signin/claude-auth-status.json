@@ -1,0 +1,116 @@
+{
+  "source": "docs/evidence/provider-parity/item2-claude-auth-status.json (PP0, Claude Code 2.1.287): exit code and stdout shape per run; values are shape placeholders, never account data",
+  "argv": [
+    "claude",
+    "auth",
+    "status",
+    "--json"
+  ],
+  "runs": {
+    "cl1-real-json": {
+      "exit": 0,
+      "stdout": {
+        "loggedIn": true,
+        "authMethod": "claude.ai",
+        "apiProvider": "firstParty",
+        "analyticsDisabled": false,
+        "projectsDirectory": "str",
+        "configDirectory": "str",
+        "email": "str",
+        "orgId": "str",
+        "orgName": "str",
+        "subscriptionType": "str"
+      }
+    },
+    "cl1b-real-json": {
+      "exit": 0,
+      "stdout": {
+        "loggedIn": true,
+        "authMethod": "claude.ai",
+        "apiProvider": "firstParty",
+        "analyticsDisabled": false,
+        "projectsDirectory": "str",
+        "configDirectory": "str",
+        "email": "str",
+        "orgId": "str",
+        "orgName": "str",
+        "subscriptionType": "str"
+      }
+    },
+    "cl2-real-text": {
+      "exit": 0,
+      "stdout": {
+        "loggedIn": true,
+        "authMethod": "claude.ai",
+        "apiProvider": "firstParty",
+        "analyticsDisabled": false,
+        "projectsDirectory": "str",
+        "configDirectory": "str",
+        "email": "str",
+        "orgId": "str",
+        "orgName": "str",
+        "subscriptionType": "str"
+      }
+    },
+    "cl3-empty-json": {
+      "exit": 1,
+      "stdout": {
+        "loggedIn": false,
+        "authMethod": "none",
+        "apiProvider": "firstParty",
+        "analyticsDisabled": false,
+        "projectsDirectory": "str",
+        "configDirectory": "str"
+      }
+    },
+    "cl4-empty-text": {
+      "exit": 1,
+      "stdout": {
+        "loggedIn": false,
+        "authMethod": "none",
+        "apiProvider": "firstParty",
+        "analyticsDisabled": false,
+        "projectsDirectory": "str",
+        "configDirectory": "str"
+      }
+    },
+    "cl5-empty-dummykey-json": {
+      "exit": 0,
+      "stdout": {
+        "loggedIn": true,
+        "authMethod": "api_key",
+        "apiProvider": "firstParty",
+        "analyticsDisabled": false,
+        "projectsDirectory": "str",
+        "configDirectory": "str",
+        "apiKeySource": "ANTHROPIC_API_KEY"
+      }
+    },
+    "cl6-real-json-nonessential-off": {
+      "exit": 0,
+      "stdout": {
+        "loggedIn": true,
+        "authMethod": "claude.ai",
+        "apiProvider": "firstParty",
+        "analyticsDisabled": true,
+        "projectsDirectory": "str",
+        "configDirectory": "str",
+        "email": "str",
+        "orgId": "str",
+        "orgName": "str",
+        "subscriptionType": "str"
+      }
+    },
+    "cl7-empty-json-nonessential-off": {
+      "exit": 1,
+      "stdout": {
+        "loggedIn": false,
+        "authMethod": "none",
+        "apiProvider": "firstParty",
+        "analyticsDisabled": true,
+        "projectsDirectory": "str",
+        "configDirectory": "str"
+      }
+    }
+  }
+}

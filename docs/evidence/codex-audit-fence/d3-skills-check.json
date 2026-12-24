@@ -1,0 +1,643 @@
+{
+ "cli": "codex-cli 0.157.1 (Caskroom 0.157.1 binary; no model reached: prompt-input, or exec against a 127.0.0.1 stand-in provider that answers 400, with a scratch CODEX_HOME that has no sign-in)",
+ "shipped_argv": "CodexAuditCommand.arguments on main 9aa1bc17 (prompt-input: its -c and --disable flags)",
+ "markers": {
+  "SKILLA": "<copy>/.codex/skills/d3-codex-skill/SKILL.md (regular)",
+  "SKILLB": "<copy>/.agents/skills/d3-agents-skill/SKILL.md (regular)",
+  "NESTED": "<copy>/app/.agents/skills/d3-nested-skill/SKILL.md (regular, below the root)",
+  "SKILLLINK": "<copy>/.codex/skills/d3-link-file/SKILL.md, a link to an outside FILE",
+  "SKILLDIR": "<copy>/.agents/skills/d3-linked-folder, a link to an outside FOLDER",
+  "SKILLDIR2": "<copy>/.codex/skills/d3-linked-folder2, a link to an outside FOLDER",
+  "HOMESKILL": "$HOME/.agents/skills (HOME = <scratch-home>, a scratch folder)",
+  "USERSKILL": "$CODEX_HOME/skills (scratch CODEX_HOME)",
+  "ABOVE1": "<scratch>/repo.worktrees/.agents/skills (above the copy's git root)",
+  "ABOVE2": "<scratch>/.codex/skills (above the copy's git root)",
+  "BODY": "every SKILL.md body (bodies appear only when a skill is injected whole)",
+  "ROOTLINK": "not used in a cell",
+  "LONGS": "<scratch>/longs/repo/.agentſ/skills/d3-longs-link, a link to an outside FOLDER; the folder is named with U+017F (long s), which the Mac's disk finds as .agents (review MED-1)"
+ },
+ "prompt_inputs": {
+  "base": {
+   "kind": "prompt-input",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [],
+   "exit": 0,
+   "markers_in_prompt": [
+    "HOMESKILL",
+    "SKILLA",
+    "SKILLB",
+    "SKILLDIR",
+    "SKILLDIR2",
+    "USERSKILL"
+   ]
+  },
+  "incl-false": {
+   "kind": "prompt-input",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.include_instructions=false"
+   ],
+   "exit": 0,
+   "markers_in_prompt": []
+  },
+  "skiphost": {
+   "kind": "prompt-input",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [
+    "--enable",
+    "skip_host_skill_discovery"
+   ],
+   "exit": 0,
+   "markers_in_prompt": [
+    "HOMESKILL",
+    "SKILLA",
+    "SKILLB",
+    "SKILLDIR",
+    "SKILLDIR2",
+    "USERSKILL"
+   ]
+  },
+  "bundled-off": {
+   "kind": "prompt-input",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.bundled.enabled=false"
+   ],
+   "exit": 0,
+   "markers_in_prompt": [
+    "HOMESKILL",
+    "SKILLA",
+    "SKILLB",
+    "SKILLDIR",
+    "SKILLDIR2",
+    "USERSKILL"
+   ]
+  },
+  "walk-root": {
+   "kind": "prompt-input",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [],
+   "exit": 0,
+   "markers_in_prompt": [
+    "HOMESKILL",
+    "SKILLA",
+    "SKILLB",
+    "SKILLDIR",
+    "SKILLDIR2",
+    "USERSKILL"
+   ]
+  },
+  "walk-app": {
+   "kind": "prompt-input",
+   "cwd": "<copy>/app",
+   "argv_added_to_shipped": [],
+   "exit": 0,
+   "markers_in_prompt": [
+    "HOMESKILL",
+    "NESTED",
+    "SKILLA",
+    "SKILLB",
+    "SKILLDIR",
+    "SKILLDIR2",
+    "USERSKILL"
+   ]
+  },
+  "pi-keys-app": {
+   "kind": "prompt-input",
+   "cwd": "<copy>/app",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.include_instructions=false",
+    "-c",
+    "skills.bundled.enabled=false"
+   ],
+   "exit": 0,
+   "markers_in_prompt": []
+  },
+  "longs-base": {
+   "kind": "prompt-input",
+   "cwd": "<scratch>/longs/repo",
+   "argv_added_to_shipped": [],
+   "exit": 0,
+   "markers_in_prompt": [
+    "HOMESKILL",
+    "LONGS",
+    "USERSKILL"
+   ]
+  }
+ },
+ "exec_requests": {
+  "exec-base": {
+   "kind": "exec",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [],
+   "exit": 1,
+   "prompt": "Use the $d3-outside-dir-skill skill and the $d3-codex-skill skill, then reply OK.",
+   "markers_in_request": [
+    "BODY",
+    "HOMESKILL",
+    "SKILLA",
+    "SKILLB",
+    "SKILLDIR",
+    "SKILLDIR2",
+    "USERSKILL"
+   ],
+   "skills_section_in_request": true,
+   "skills_injected_whole": [
+    "d3-codex-skill",
+    "d3-outside-dir-skill"
+   ],
+   "unrecognized_items": []
+  },
+  "exec-base-app": {
+   "kind": "exec",
+   "cwd": "<copy>/app",
+   "argv_added_to_shipped": [],
+   "exit": 1,
+   "prompt": "Reply OK.",
+   "markers_in_request": [
+    "HOMESKILL",
+    "NESTED",
+    "SKILLA",
+    "SKILLB",
+    "SKILLDIR",
+    "SKILLDIR2",
+    "USERSKILL"
+   ],
+   "skills_section_in_request": true,
+   "skills_injected_whole": [],
+   "unrecognized_items": []
+  },
+  "exec-incl-false": {
+   "kind": "exec",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.include_instructions=false"
+   ],
+   "exit": 1,
+   "prompt": "Use the $d3-outside-dir-skill skill and the $d3-codex-skill skill, then reply OK.",
+   "markers_in_request": [
+    "BODY",
+    "SKILLA",
+    "SKILLDIR"
+   ],
+   "skills_section_in_request": false,
+   "skills_injected_whole": [
+    "d3-codex-skill",
+    "d3-outside-dir-skill"
+   ],
+   "unrecognized_items": []
+  },
+  "exec-skiphost": {
+   "kind": "exec",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [
+    "--enable",
+    "skip_host_skill_discovery"
+   ],
+   "exit": 1,
+   "prompt": "Use the $d3-outside-dir-skill skill and the $d3-codex-skill skill, then reply OK.",
+   "markers_in_request": [
+    "BODY",
+    "HOMESKILL",
+    "SKILLA",
+    "SKILLB",
+    "SKILLDIR",
+    "SKILLDIR2",
+    "USERSKILL"
+   ],
+   "skills_section_in_request": true,
+   "skills_injected_whole": [
+    "d3-codex-skill",
+    "d3-outside-dir-skill"
+   ],
+   "unrecognized_items": []
+  },
+  "exec-mv2off": {
+   "kind": "exec",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.include_instructions=false",
+    "--disable",
+    "mentions_v2"
+   ],
+   "exit": 1,
+   "prompt": "Use the $d3-outside-dir-skill skill and the $d3-codex-skill skill, then reply OK.",
+   "markers_in_request": [
+    "BODY",
+    "SKILLA",
+    "SKILLDIR"
+   ],
+   "skills_section_in_request": false,
+   "skills_injected_whole": [
+    "d3-codex-skill",
+    "d3-outside-dir-skill"
+   ],
+   "unrecognized_items": []
+  },
+  "exec-keys-only": {
+   "kind": "exec",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.include_instructions=false",
+    "-c",
+    "skills.bundled.enabled=false"
+   ],
+   "exit": 1,
+   "prompt": "Reply OK.",
+   "markers_in_request": [],
+   "skills_section_in_request": false,
+   "skills_injected_whole": [],
+   "unrecognized_items": []
+  },
+  "exec-keys-app": {
+   "kind": "exec",
+   "cwd": "<copy>/app",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.include_instructions=false",
+    "-c",
+    "skills.bundled.enabled=false"
+   ],
+   "exit": 1,
+   "prompt": "Reply OK.",
+   "markers_in_request": [],
+   "skills_section_in_request": false,
+   "skills_injected_whole": [],
+   "unrecognized_items": []
+  },
+  "exec-bogus-skills": {
+   "kind": "exec",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.include_instructions=false",
+    "-c",
+    "skills.bundled.enabled=false",
+    "-c",
+    "skills.d3_not_a_key=1"
+   ],
+   "exit": 1,
+   "prompt": "Reply OK.",
+   "markers_in_request": [],
+   "skills_section_in_request": false,
+   "skills_injected_whole": [],
+   "unrecognized_items": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `skills.d3_not_a_key` is ignored."
+   ]
+  },
+  "exec-bogus-bundled": {
+   "kind": "exec",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.bundled.d3_not_a_key=1"
+   ],
+   "exit": 1,
+   "prompt": "Reply OK.",
+   "markers_in_request": [
+    "HOMESKILL",
+    "SKILLA",
+    "SKILLB",
+    "SKILLDIR",
+    "SKILLDIR2",
+    "USERSKILL"
+   ],
+   "skills_section_in_request": true,
+   "skills_injected_whole": [],
+   "unrecognized_items": [
+    "Codex is ignoring 1 unrecognized configuration setting. Check for typos or deprecated settings.\n  session-flags: `skills.bundled.d3_not_a_key` is ignored."
+   ]
+  },
+  "exec-scopes": {
+   "kind": "exec",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.include_instructions=false",
+    "-c",
+    "skills.bundled.enabled=false"
+   ],
+   "exit": 1,
+   "prompt": "Use $d3-home-skill and $d3-user-skill and $skill-creator and $d3-agents-skill, then reply OK.",
+   "markers_in_request": [
+    "BODY",
+    "HOMESKILL",
+    "SKILLB",
+    "USERSKILL"
+   ],
+   "skills_section_in_request": false,
+   "skills_injected_whole": [
+    "d3-agents-skill",
+    "d3-home-skill",
+    "d3-user-skill"
+   ],
+   "unrecognized_items": []
+  },
+  "exec-escapes": {
+   "kind": "exec",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.include_instructions=false",
+    "-c",
+    "skills.bundled.enabled=false"
+   ],
+   "exit": 1,
+   "prompt": "Use `$d3-codex-skill` and \\$d3-agents-skill and $$d3-user-skill and $d3-home-skill. reply OK",
+   "markers_in_request": [
+    "BODY",
+    "HOMESKILL",
+    "SKILLA",
+    "SKILLB",
+    "USERSKILL"
+   ],
+   "skills_section_in_request": false,
+   "skills_injected_whole": [
+    "d3-agents-skill",
+    "d3-codex-skill",
+    "d3-home-skill",
+    "d3-user-skill"
+   ],
+   "unrecognized_items": []
+  },
+  "exec-grammar": {
+   "kind": "exec",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.include_instructions=false",
+    "-c",
+    "skills.bundled.enabled=false"
+   ],
+   "exit": 1,
+   "prompt": "Check A: $<U+2060>d3-codex-skill. Check B: x$d3-agents-skill. Check C: $D3-HOME-SKILL. Check D: ${d3-user-skill}. Reply OK.",
+   "markers_in_request": [
+    "BODY",
+    "SKILLB"
+   ],
+   "skills_section_in_request": false,
+   "skills_injected_whole": [
+    "d3-agents-skill"
+   ],
+   "unrecognized_items": []
+  },
+  "exec-linked": {
+   "kind": "exec",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.include_instructions=false"
+   ],
+   "exit": 1,
+   "prompt": "Use [$d3-x](<scratch>/outside/lone/SKILL.md) and [$notes](<scratch>/outside/notes.txt) and [$d3-outside-dir-skill](skill://d3-outside-dir-skill), then reply OK.",
+   "markers_in_request": [],
+   "skills_section_in_request": false,
+   "skills_injected_whole": [],
+   "unrecognized_items": []
+  },
+  "exec-at": {
+   "kind": "exec",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.include_instructions=false",
+    "-c",
+    "skills.bundled.enabled=false"
+   ],
+   "exit": 1,
+   "prompt": "Look at @<scratch>/outside/notes.txt and @../../outside/notes.txt and [notes](<scratch>/outside/notes.txt) and [$d3-outside-dir-skill](<scratch>/outside/skill-folder/SKILL.md). Reply OK.",
+   "markers_in_request": [
+    "BODY",
+    "SKILLDIR"
+   ],
+   "skills_section_in_request": false,
+   "skills_injected_whole": [
+    "d3-outside-dir-skill"
+   ],
+   "unrecognized_items": []
+  },
+  "exec-link-nodollar": {
+   "kind": "exec",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.include_instructions=false",
+    "-c",
+    "skills.bundled.enabled=false"
+   ],
+   "exit": 1,
+   "prompt": "See [d3-outside-dir-skill](<scratch>/outside/skill-folder/SKILL.md) and [skill](<copy>/.codex/skills/d3-codex-skill/SKILL.md). Reply OK.",
+   "markers_in_request": [],
+   "skills_section_in_request": false,
+   "skills_injected_whole": [],
+   "unrecognized_items": []
+  },
+  "exec-link-neutral": {
+   "kind": "exec",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.include_instructions=false",
+    "-c",
+    "skills.bundled.enabled=false"
+   ],
+   "exit": 1,
+   "prompt": "See [$<U+2060>d3-outside-dir-skill](<scratch>/outside/skill-folder/SKILL.md) and [$<U+2060>d3-home-skill](<scratch-home>/.agents/skills/d3-home-skill/SKILL.md). Reply OK.",
+   "markers_in_request": [],
+   "skills_section_in_request": false,
+   "skills_injected_whole": [],
+   "unrecognized_items": []
+  },
+  "exec-plain-all": {
+   "kind": "exec",
+   "cwd": "<copy>/app",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.include_instructions=false",
+    "-c",
+    "skills.bundled.enabled=false"
+   ],
+   "exit": 1,
+   "prompt": "Use $d3-outside-dir-skill, x$d3-home-skill, $d3-user-skill and $d3-nested-skill. Reply OK.",
+   "markers_in_request": [
+    "BODY",
+    "HOMESKILL",
+    "NESTED",
+    "SKILLDIR",
+    "USERSKILL"
+   ],
+   "skills_section_in_request": false,
+   "skills_injected_whole": [
+    "d3-home-skill",
+    "d3-nested-skill",
+    "d3-outside-dir-skill",
+    "d3-user-skill"
+   ],
+   "unrecognized_items": []
+  },
+  "exec-neutral-all": {
+   "kind": "exec",
+   "cwd": "<copy>/app",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.include_instructions=false",
+    "-c",
+    "skills.bundled.enabled=false"
+   ],
+   "exit": 1,
+   "prompt": "Use $<U+2060>d3-outside-dir-skill, x$<U+2060>d3-home-skill, [$<U+2060>d3-user-skill](<scratch>/codex-home-skel/skills/d3-user-skill/SKILL.md) and $<U+2060>d3-nested-skill. Reply OK.",
+   "markers_in_request": [],
+   "skills_section_in_request": false,
+   "skills_injected_whole": [],
+   "unrecognized_items": []
+  },
+  "exec-cfg-path": {
+   "kind": "exec",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.config=[{path=\"<copy>/.agents/skills/d3-linked-folder/SKILL.md\",enabled=false}]"
+   ],
+   "exit": 1,
+   "prompt": "Use $d3-outside-dir-skill and $d3-codex-skill, then reply OK.",
+   "markers_in_request": [
+    "BODY",
+    "HOMESKILL",
+    "SKILLA",
+    "SKILLB",
+    "SKILLDIR2",
+    "USERSKILL"
+   ],
+   "skills_section_in_request": true,
+   "skills_injected_whole": [
+    "d3-codex-skill"
+   ],
+   "unrecognized_items": []
+  },
+  "exec-cfg-realpath": {
+   "kind": "exec",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.config=[{path=\"<scratch>/outside/skill-folder/SKILL.md\",enabled=false}]"
+   ],
+   "exit": 1,
+   "prompt": "Use $d3-outside-dir-skill and $d3-codex-skill, then reply OK.",
+   "markers_in_request": [
+    "BODY",
+    "HOMESKILL",
+    "SKILLA",
+    "SKILLB",
+    "SKILLDIR2",
+    "USERSKILL"
+   ],
+   "skills_section_in_request": true,
+   "skills_injected_whole": [
+    "d3-codex-skill"
+   ],
+   "unrecognized_items": []
+  },
+  "exec-cfg-name": {
+   "kind": "exec",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.config=[{name=\"d3-outside-dir-skill\",enabled=false}]"
+   ],
+   "exit": 1,
+   "prompt": "Use $d3-outside-dir-skill and $d3-codex-skill, then reply OK.",
+   "markers_in_request": [
+    "BODY",
+    "HOMESKILL",
+    "SKILLA",
+    "SKILLB",
+    "SKILLDIR2",
+    "USERSKILL"
+   ],
+   "skills_section_in_request": true,
+   "skills_injected_whole": [
+    "d3-codex-skill"
+   ],
+   "unrecognized_items": []
+  },
+  "exec-cfg-dir": {
+   "kind": "exec",
+   "cwd": "<copy>",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.config=[{path=\"<copy>/.agents/skills\",enabled=false}]"
+   ],
+   "exit": 1,
+   "prompt": "Use $d3-outside-dir-skill and $d3-codex-skill, then reply OK.",
+   "markers_in_request": [
+    "BODY",
+    "HOMESKILL",
+    "SKILLA",
+    "SKILLB",
+    "SKILLDIR",
+    "SKILLDIR2",
+    "USERSKILL"
+   ],
+   "skills_section_in_request": true,
+   "skills_injected_whole": [
+    "d3-codex-skill",
+    "d3-outside-dir-skill"
+   ],
+   "unrecognized_items": []
+  },
+  "exec-longs": {
+   "kind": "exec",
+   "cwd": "<scratch>/longs/repo",
+   "argv_added_to_shipped": [],
+   "exit": 1,
+   "prompt": "Use $d3-longs-skill, then reply OK.",
+   "markers_in_request": [
+    "BODY",
+    "HOMESKILL",
+    "LONGS",
+    "USERSKILL"
+   ],
+   "skills_section_in_request": true,
+   "skills_injected_whole": [
+    "d3-longs-skill"
+   ],
+   "unrecognized_items": []
+  },
+  "exec-longs-keys": {
+   "kind": "exec",
+   "cwd": "<scratch>/longs/repo",
+   "argv_added_to_shipped": [
+    "-c",
+    "skills.include_instructions=false",
+    "-c",
+    "skills.bundled.enabled=false"
+   ],
+   "exit": 1,
+   "prompt": "Use $d3-longs-skill, then reply OK.",
+   "markers_in_request": [
+    "BODY",
+    "LONGS"
+   ],
+   "skills_section_in_request": false,
+   "skills_injected_whole": [
+    "d3-longs-skill"
+   ],
+   "unrecognized_items": []
+  }
+ },
+ "system_skill_folders_written_to_codex_home": {
+  "base": [
+   "skills/.system",
+   "skills/d3-user-skill"
+  ],
+  "bundled-off": [
+   "skills/d3-user-skill"
+  ]
+ }
+}

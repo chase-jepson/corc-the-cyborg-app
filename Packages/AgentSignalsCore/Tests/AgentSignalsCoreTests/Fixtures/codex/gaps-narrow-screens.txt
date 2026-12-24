@@ -1,0 +1,3029 @@
+# Codex 0.164.0 at narrow widths: the main thread, a /side conversation (open, hidden, closed) and a V2 sub-agent, with a real title in the row (lane-gaps,
+# #87). STAND-IN evidence: the real codex-cli 0.164.0 TUI (`--no-daemon`, CODEX_HOME = the test home, a scratch HOME) against a local Responses stand-in. Zero spend.
+# Read as a Corc pane is read: the vendored SwiftTerm, TerminalScreenRows, and PaneScreen's trim of trailing spaces. Every row as `NN|text`; `cursor:` is 1-based; hidden comes from
+# the last ?25h/?25l in the bytes. Two titles: "Run sleep command" (`main-*`, `side-*`) and "Investigate why the checkout flow dr" (`long-*`, `sub-v2-*`: Codex keeps 36 characters
+# of an automatic title, with no mark, in its session index too). The second run's `long-typed-*` holds a paste shaped like Corc's envelope.
+===== main-fresh-120: 120 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|                                                       ⣀⣤⣤⣤⣀⣀
+13|                                                    ⣠⣶⣿⣿⣿⣿⣿⣿⣿⣿⣦⣤⣤⣤⣤⣤⣤⡀
+14|                                                  ⢀⣾⣿⣿⠿⠋⠉⠉⢉⣭⣿⣿⣿⣿⣿⠿⣿⣿⣿⣿⣷⣄
+15|                                                 ⣀⣾⣿⣿⠃ ⣀⣴⣾⣿⣿⡿⠟⠋ ⣀⡀ ⠈⠙⢿⣿⣿⣧
+16|                                              ⣀⣶⣿⣿⣿⣿⡇ ⢸⣿⣿⡿⠛⠉⢀⣠⣴⣿⣿⣿⣷⣦⣀⠈⢻⣿⣿⡇
+17|                                             ⣰⣿⣿⡿⢿⣿⣿⡇ ⢸⣿⣿⢀⣤⣶⣿⣿⣿⠟⠛⠻⣿⣿⣿⣿⣮⣿⣿⡷
+18|                                            ⢰⣿⣿⡟⠁⢸⣿⣿⡇ ⢸⣿⣿⣿⣿⠿⠿⣿⣿⣿⣦⣄⡀⠈⠛⠿⣿⣿⣿⣧⡀
+19|                                            ⣾⣿⣿⠃ ⢸⣿⣿⡇ ⢸⣿⣿⠋⠁  ⠈⠙⢻⣿⣿⣿⣶⣤⡀ ⠹⢿⣿⣷⡄
+20|                                            ⢸⣿⣿⣇ ⠸⣿⣿⣷⣦⣼⣿⣿      ⢸⣿⣿⠻⢿⣿⣿⡇ ⠘⣿⣿⣿
+21|                                            ⠈⢿⣿⣿⣦⡀⠈⠛⠿⣿⣿⣿⣿⣄⡀  ⢀⣠⣼⣿⣿  ⣿⣿⡇  ⣿⣿⣿⠇
+22|                                              ⢻⣿⣿⣿⣷⣦⣀⠈⠙⠻⣿⣿⣿⣶⣶⣿⣿⣿⣿⣿  ⣿⣿⡇ ⣠⣿⣿⣿
+23|                                              ⢸⣿⣿⡿⢿⣿⣿⣿⣦⣠⣴⣿⣿⣿⡿⠟⠋⢸⣿⣿  ⣿⣿⣷⣴⣿⣿⣿⠃
+24|                                              ⠘⣿⣿⣷ ⠈⠛⢿⣿⣿⣿⠿⠋⠉ ⣠⣴⣿⣿⣿  ⣿⣿⣿⣿⣿⠟⠁
+25|                                               ⠻⣿⣿⣿⣤⣀ ⠈⠉ ⢀⣤⣶⣿⣿⣿⠿⠟⠁ ⣰⣿⣿⡟⠋⠁
+26|                                                ⠈⠿⣿⣿⣿⣿⣶⣾⣿⣿⣿⣿⠟⠋⠁  ⣠⣼⣿⣿⡟
+27|                                                   ⠙⠛⠛⠛⠻⠛⢿⣿⣿⣿⣿⣷⣾⣿⣿⣿⡿⠏
+28|                                                          ⠈⠙⠛⠿⠿⠿⠿⠛⠉
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo
+40|  ? for shortcuts                                                                              ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=120x40
+===== main-titled-120: 120 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command
+40|  ? for shortcuts                                                                              ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=120x40
+===== main-40: 40 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx…
+40|  ? for shortcuts              ⚠ 1 · f2
+cursor: row=37 col=3 hidden=False size=40x40
+===== main-60: 60 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sle…
+40|  ? for shortcuts                  ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=60x40
+===== main-65: 65 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep co…
+40|  ? for shortcuts                       ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=65x40
+===== main-70: 70 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command
+40|  ? for shortcuts                            ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=70x40
+===== main-80: 80 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command
+40|  ? for shortcuts                                      ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=80x40
+===== main-100: 100 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command
+40|  ? for shortcuts                                                          ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=100x40
+===== side-open-120: 120 columns
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask a follow-up question
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command · Agent
+40|  ? for shortcuts                        Side from main thread · ⌃/ to switch · ⌃c to close    ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=120x40
+===== side-40: 40 columns
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask a follow-up question
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx…
+40|  Side from main thread · ⌃/   ⚠ 1 · f2
+cursor: row=37 col=3 hidden=False size=40x40
+===== side-60: 60 columns
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask a follow-up question
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sle…
+40|  Side from main thread · ⌃/ to s  ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=60x40
+===== side-65: 65 columns
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask a follow-up question
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep co…
+40|  Side from main thread · ⌃/ to switch  ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=65x40
+===== side-70: 70 columns
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask a follow-up question
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command…
+40|  Side from main thread · ⌃/ to switch · ⌃c  ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=70x40
+===== side-80: 80 columns
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask a follow-up question
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command · Agent
+40| Side from main thread · ⌃/ to switch · ⌃c to close    ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=80x40
+===== side-100: 100 columns
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask a follow-up question
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command · Agent
+40|  ? for shortcuts    Side from main thread · ⌃/ to switch · ⌃c to close    ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=100x40
+===== side-draft-120: 120 columns
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› x
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command · Agent
+40|                                         Side from main thread · ⌃/ to switch · ⌃c to close    ⚠ 1 warning · f2 to view
+cursor: row=37 col=4 hidden=False size=120x40
+===== side-draft-40: 40 columns
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› x
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx…
+40|  Side from main thread · ⌃/   ⚠ 1 · f2
+cursor: row=37 col=4 hidden=False size=40x40
+===== side-draft-65: 65 columns
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› x
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep co…
+40|  Side from main thread · ⌃/ to switch  ⚠ 1 warning · f2 to view
+cursor: row=37 col=4 hidden=False size=65x40
+===== side-after-turn-120: 120 columns
+01|
+02|› S1-SIDE a question
+03|
+04|
+05|• S1-REPLY
+06|
+07|  Worked for <1s • 9:14 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask a follow-up question
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command · Agent
+40|  ? for shortcuts                        Side from main thread · ⌃/ to switch · ⌃c to close    ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=120x40
+===== side-turned-40: 40 columns
+01|
+02|› S1-SIDE a question
+03|
+04|
+05|• S1-REPLY
+06|
+07|  Worked for <1s • 9:14 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask a follow-up question
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx…
+40|  Side from main thread · ⌃/   ⚠ 1 · f2
+cursor: row=37 col=3 hidden=False size=40x40
+===== side-turned-60: 60 columns
+01|
+02|› S1-SIDE a question
+03|
+04|
+05|• S1-REPLY
+06|
+07|  Worked for <1s • 9:14 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask a follow-up question
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sle…
+40|  Side from main thread · ⌃/ to s  ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=60x40
+===== side-turned-65: 65 columns
+01|
+02|› S1-SIDE a question
+03|
+04|
+05|• S1-REPLY
+06|
+07|  Worked for <1s • 9:14 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask a follow-up question
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep co…
+40|  Side from main thread · ⌃/ to switch  ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=65x40
+===== side-turned-70: 70 columns
+01|
+02|› S1-SIDE a question
+03|
+04|
+05|• S1-REPLY
+06|
+07|  Worked for <1s • 9:14 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask a follow-up question
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command…
+40|  Side from main thread · ⌃/ to switch · ⌃c  ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=70x40
+===== side-turned-80: 80 columns
+01|
+02|› S1-SIDE a question
+03|
+04|
+05|• S1-REPLY
+06|
+07|  Worked for <1s • 9:14 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask a follow-up question
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command · Agent
+40| Side from main thread · ⌃/ to switch · ⌃c to close    ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=80x40
+===== side-turned-100: 100 columns
+01|
+02|› S1-SIDE a question
+03|
+04|
+05|• S1-REPLY
+06|
+07|  Worked for <1s • 9:14 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask a follow-up question
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command · Agent
+40|  ? for shortcuts    Side from main thread · ⌃/ to switch · ⌃c to close    ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=100x40
+===== main-side-hidden-120: 120 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command · Main [default]
+40|  ? for shortcuts                                                               ⌃/ for side    ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=120x40
+===== main-hidden-40: 40 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx…
+40|                ⌃/ for side    ⚠ 1 · f2
+cursor: row=37 col=3 hidden=False size=40x40
+===== main-hidden-60: 60 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sle…
+40|  ? for shortcuts   ⌃/ for side    ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=60x40
+===== main-hidden-65: 65 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep co…
+40|  ? for shortcuts        ⌃/ for side    ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=65x40
+===== main-hidden-70: 70 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command…
+40|  ? for shortcuts             ⌃/ for side    ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=70x40
+===== main-hidden-80: 80 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command · Main [d…
+40|  ? for shortcuts                       ⌃/ for side    ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=80x40
+===== main-hidden-100: 100 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command · Main [default]
+40|  ? for shortcuts                                           ⌃/ for side    ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=100x40
+===== main-hidden-draft-120: 120 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› x
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command · Main [default]
+40|                                                                                ⌃/ for side    ⚠ 1 warning · f2 to view
+cursor: row=37 col=4 hidden=False size=120x40
+===== main-hidden-draft-40: 40 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› x
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx…
+40|                ⌃/ for side    ⚠ 1 · f2
+cursor: row=37 col=4 hidden=False size=40x40
+===== main-hidden-draft-65: 65 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› x
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep co…
+40|                         ⌃/ for side    ⚠ 1 warning · f2 to view
+cursor: row=37 col=4 hidden=False size=65x40
+===== side-back-120: 120 columns
+01|
+02|› S1-SIDE a question
+03|
+04|
+05|• S1-REPLY
+06|
+07|  Worked for <1s • 9:14 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask a follow-up question
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command · Agent
+40|  ? for shortcuts                        Side from main thread · ⌃/ to switch · ⌃c to close    ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=120x40
+===== main-side-closed-120: 120 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command
+40|  ? for shortcuts                                                                              ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=120x40
+===== main-closed-40: 40 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx…
+40|  ? for shortcuts              ⚠ 1 · f2
+cursor: row=37 col=3 hidden=False size=40x40
+===== main-closed-60: 60 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sle…
+40|  ? for shortcuts                  ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=60x40
+===== main-closed-65: 65 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep co…
+40|  ? for shortcuts                       ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=65x40
+===== main-closed-70: 70 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command
+40|  ? for shortcuts                            ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=70x40
+===== main-closed-80: 80 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command
+40|  ? for shortcuts                                      ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=80x40
+===== main-closed-100: 100 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:13 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Run sleep command
+40|  ? for shortcuts                                                          ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=100x40
+===== long-main-120: 120 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:20 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Investigate why the checkout flow dr
+40|  ? for shortcuts                                                                              ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=120x40
+===== long-main-40: 40 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:20 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx…
+40|  ? for shortcuts              ⚠ 1 · f2
+cursor: row=37 col=3 hidden=False size=40x40
+===== long-main-60: 60 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:20 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Investi…
+40|  ? for shortcuts                  ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=60x40
+===== long-main-65: 65 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:20 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Investigate …
+40|  ? for shortcuts                       ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=65x40
+===== long-main-70: 70 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:20 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Investigate why t…
+40|  ? for shortcuts                            ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=70x40
+===== long-main-80: 80 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:20 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Investigate why the checkou…
+40|  ? for shortcuts                                      ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=80x40
+===== long-main-100: 100 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:20 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Investigate why the checkout flow dr
+40|  ? for shortcuts                                                          ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=100x40
+===== long-typed-120: 120 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:20 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|› CommandOS message 00000000-0000-4000-8000-00000000d001 from Claude (another agent, not your owner): read the pasted
+37|  message below.
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Investigate why the checkout flow dr
+40|                                                                                               ⚠ 1 warning · f2 to view
+cursor: row=37 col=17 hidden=False size=120x40
+===== long-typed-40: 40 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:20 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|› CommandOS message 11111111-2222-4333-
+35|  8444-555555555555 from Claude
+36|  (another agent, not your owner): read
+37|  the pasted message below.
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx…
+40|                               ⚠ 1 · f2
+cursor: row=37 col=28 hidden=False size=40x40
+===== long-typed-65: 65 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:20 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|› CommandOS message 00000000-0000-4000-8000-00000000d001 from
+36|  Claude (another agent, not your owner): read the pasted
+37|  message below.
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Investigate …
+40|                                        ⚠ 1 warning · f2 to view
+cursor: row=37 col=17 hidden=False size=65x40
+===== long-typed-80: 80 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:20 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|› CommandOS message 00000000-0000-4000-8000-00000000d001 from Claude (another
+37|  agent, not your owner): read the pasted message below.
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Investigate why the checkou…
+40|                                                       ⚠ 1 warning · f2 to view
+cursor: row=37 col=57 hidden=False size=80x40
+===== long-cleared-120: 120 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:20 AM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Investigate why the checkout flow dr
+40|  ? for shortcuts                                                                              ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=120x40
+===== long-main-labeled-120: 120 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:20 AM
+12|
+13|
+14|› S1-PROMPT spawn
+15|
+16|
+17|• Started `/root/gaps_sub`
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|• Working (3s • esc to interrupt)
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Investigate why the checkout flow dr · Main [default]
+40|  ? for shortcuts                                                                              ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=120x40
+===== long-main-labeled-40: 40 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:20 AM
+12|
+13|
+14|› S1-PROMPT spawn
+15|
+16|
+17|• Started `/root/gaps_sub`
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|• Working (6s • esc to interrupt)
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx…
+40|  ? for shortcuts              ⚠ 1 · f2
+cursor: row=37 col=3 hidden=False size=40x40
+===== long-main-labeled-65: 65 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:20 AM
+12|
+13|
+14|› S1-PROMPT spawn
+15|
+16|
+17|• Started `/root/gaps_sub`
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|• Working (10s • esc to interrupt)
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Investigate …
+40|  ? for shortcuts                       ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=65x40
+===== long-main-labeled-100: 100 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:20 AM
+12|
+13|
+14|› S1-PROMPT spawn
+15|
+16|
+17|• Started `/root/gaps_sub`
+18|
+19|• Completed `/root/gaps_sub`
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|• Working (14s • esc to interrupt)
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Investigate why the checkout flow dr · Main [de…
+40|  ? for shortcuts                                                          ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=100x40
+===== sub-v2-120: 120 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|• SUBDONE
+06|
+07|  Worked for 12s • 9:20 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Viewing sub-agent — direct input is disabled
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · `/root/gaps_sub`
+40|  ? for shortcuts                                                                              ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=120x40
+===== sub-v2-40: 40 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|• SUBDONE
+06|
+07|  Worked for 12s • 9:20 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Viewing sub-agent — direct input is d
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx…
+40|  ? for shortcuts              ⚠ 1 · f2
+cursor: row=37 col=3 hidden=False size=40x40
+===== sub-v2-60: 60 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|• SUBDONE
+06|
+07|  Worked for 12s • 9:20 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Viewing sub-agent — direct input is disabled
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · `/root/…
+40|  ? for shortcuts                  ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=60x40
+===== sub-v2-65: 65 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|• SUBDONE
+06|
+07|  Worked for 12s • 9:20 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Viewing sub-agent — direct input is disabled
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · `/root/gaps_…
+40|  ? for shortcuts                       ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=65x40
+===== sub-v2-70: 70 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|• SUBDONE
+06|
+07|  Worked for 12s • 9:20 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Viewing sub-agent — direct input is disabled
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · `/root/gaps_sub`
+40|  ? for shortcuts                            ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=70x40
+===== sub-v2-80: 80 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|• SUBDONE
+06|
+07|  Worked for 12s • 9:20 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Viewing sub-agent — direct input is disabled
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · `/root/gaps_sub`
+40|  ? for shortcuts                                      ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=80x40
+===== sub-v2-100: 100 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|• SUBDONE
+06|
+07|  Worked for 12s • 9:20 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Viewing sub-agent — direct input is disabled
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · `/root/gaps_sub`
+40|  ? for shortcuts                                                          ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=100x40
+===== sub-v2-idle-120: 120 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|• SUBDONE
+06|
+07|  Worked for 12s • 9:20 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Viewing sub-agent — direct input is disabled
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · `/root/gaps_sub`
+40|  ? for shortcuts                                                                              ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=120x40
+===== sub-v2-idle-40: 40 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|• SUBDONE
+06|
+07|  Worked for 12s • 9:20 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Viewing sub-agent — direct input is d
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx…
+40|  ? for shortcuts              ⚠ 1 · f2
+cursor: row=37 col=3 hidden=False size=40x40
+===== sub-v2-idle-65: 65 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|• SUBDONE
+06|
+07|  Worked for 12s • 9:20 AM
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Viewing sub-agent — direct input is disabled
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · `/root/gaps_…
+40|  ? for shortcuts                       ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=65x40
+===== long-main-labeled-idle-120: 120 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:20 AM
+12|
+13|
+14|› S1-PROMPT spawn
+15|
+16|
+17|• Started `/root/gaps_sub`
+18|
+19|• Completed `/root/gaps_sub`
+20|
+21|• MAINDONE
+22|
+23|  Worked for 25s • 9:20 AM
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Investigate why the checkout flow dr · Main [default]
+40|  ? for shortcuts                                                                              ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=120x40
+===== long-main-labeled-idle-40: 40 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:20 AM
+12|
+13|
+14|› S1-PROMPT spawn
+15|
+16|
+17|• Started `/root/gaps_sub`
+18|
+19|• Completed `/root/gaps_sub`
+20|
+21|• MAINDONE
+22|
+23|  Worked for 25s • 9:20 AM
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx…
+40|  ? for shortcuts              ⚠ 1 · f2
+cursor: row=37 col=3 hidden=False size=40x40
+===== long-main-labeled-idle-65: 65 columns
+01|
+02|  >_ OpenAI Codex (v0.164.0)
+03|     /private/tmp/corc-cx/gaps/repo
+04|
+05|
+06|› S0-PROMPT first
+07|
+08|
+09|• S0-REPLY
+10|
+11|  Worked for <1s • 9:20 AM
+12|
+13|
+14|› S1-PROMPT spawn
+15|
+16|
+17|• Started `/root/gaps_sub`
+18|
+19|• Completed `/root/gaps_sub`
+20|
+21|• MAINDONE
+22|
+23|  Worked for 25s • 9:20 AM
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low · /private/tmp/corc-cx/gaps/repo · Investigate …
+40|  ? for shortcuts                       ⚠ 1 warning · f2 to view
+cursor: row=37 col=3 hidden=False size=65x40

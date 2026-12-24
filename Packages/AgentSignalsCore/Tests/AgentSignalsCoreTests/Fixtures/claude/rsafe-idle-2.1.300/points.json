@@ -1,0 +1,68 @@
+{
+ "note": "lane-rsafe 2026-10-15: Claude Code 2.1.300, logged out, an isolated config dir, CLAUDE_CODE_NO_FLICKER=1 (CommandOS's fullscreen pin), 80x24, one launch per capture, no model call. startup: a fresh launch at its prompt, 'Say ok.' typed, then Enter (the turn fails: not logged in). resume: `--resume` of that session (2.1.300 sends SessionStart source resume and nothing else), 'x' typed, then erased with Backspace. trust: a folder the config does not trust: Claude's trust dialog, drawn on the main screen (the fullscreen view starts after it), no hook ran. The work folder in the trust dialog is redacted at equal length.",
+ "captures": [
+  {
+   "capture": "startup",
+   "columns": 80,
+   "rows": 24,
+   "points": [
+    {
+     "screen": "startup-idle",
+     "offset": 1123,
+     "before": "empty",
+     "alternate": true
+    },
+    {
+     "screen": "startup-typed",
+     "offset": 1244,
+     "before": "notEmpty",
+     "alternate": true
+    },
+    {
+     "screen": "startup-after-failed-turn",
+     "offset": 1958,
+     "before": "empty",
+     "alternate": true
+    }
+   ]
+  },
+  {
+   "capture": "resume",
+   "columns": 80,
+   "rows": 24,
+   "points": [
+    {
+     "screen": "resume-idle",
+     "offset": 1364,
+     "before": "empty",
+     "alternate": true
+    },
+    {
+     "screen": "resume-typed-x",
+     "offset": 1475,
+     "before": "notEmpty",
+     "alternate": true
+    },
+    {
+     "screen": "resume-erased",
+     "offset": 1662,
+     "before": "empty",
+     "alternate": true
+    }
+   ]
+  },
+  {
+   "capture": "trust",
+   "columns": 80,
+   "rows": 24,
+   "points": [
+    {
+     "screen": "trust-dialog",
+     "offset": 1319,
+     "before": "notSeen",
+     "alternate": false
+    }
+   ]
+  }
+ ]
+}

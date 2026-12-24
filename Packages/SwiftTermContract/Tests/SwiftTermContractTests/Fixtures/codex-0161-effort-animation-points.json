@@ -1,0 +1,47 @@
+{
+ "note": "Codex 0.161.0 PTY output, lane-cx10 zero-spend capture (2026-10-10), 120x40 throughout: a titled session, then Ultra picked in /model (the effort-tier animation, review-cx9 DELTA 4). offset = bytes Codex wrote before the named screen in AgentSignalsCore's fixture (codex/cx10-effort-animation-screens.txt) was rendered; t = seconds since launch. The work folder is the placeholder itself: nothing to redact.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "main-titled-120",
+   "offset": 15219,
+   "t": 4.314
+  },
+  {
+   "screen": "ultra-scroll-out-start-120",
+   "offset": 22866,
+   "t": 14.242
+  },
+  {
+   "screen": "ultra-scroll-out-shifted-120",
+   "offset": 32212,
+   "t": 14.53
+  },
+  {
+   "screen": "ultra-scroll-out-cut-120",
+   "offset": 37266,
+   "t": 14.705
+  },
+  {
+   "screen": "ultra-label-spread-120",
+   "offset": 44352,
+   "t": 14.882
+  },
+  {
+   "screen": "ultra-label-120",
+   "offset": 50257,
+   "t": 15.373
+  },
+  {
+   "screen": "ultra-fade-in-120",
+   "offset": 53153,
+   "t": 16.289
+  },
+  {
+   "screen": "main-ultra-120",
+   "offset": 56675,
+   "t": 18.786
+  }
+ ]
+}

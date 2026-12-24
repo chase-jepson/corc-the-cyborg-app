@@ -1,0 +1,636 @@
+{
+ "note": "Claude Code 2.1.303 PTY output behind a live headless SwiftTerm 1.18.0 that answered its queries as a CommandOS pane does (lane-graph zero-spend captures, 2026-10-18). g7: CommandOS's message write with a grapheme body (rawBody, built by the app's own chain); gd: the owner's drafts typed raw, each with the caret clicked before it, then erased; gdw: the rocket draft, the caret clicked before it, then the message write and Enter; gdn: the mixed draft, then the message write after it (Deliver Now's shape); gx: blank and combining-only drafts (blankDrafts), each typed, clicked before and erased, the skin tone last; gxw-tone: a skin tone clicked before, then the message write and Enter; gxw-ogham: U+1680 with the caret at its end, then the message write and Enter. offset = bytes SwiftTerm had been fed at the look; cursor = [row, column], zero-based. Each capture ends at its last look. Clocks and the session id are redacted with same-length placeholders; the probe folder is a probe path.",
+ "id": "B2C3D4E5F6071829",
+ "nonce": "1e2d3c4b5a697887",
+ "sender": "claude\u00b7personal\u00b7haiku",
+ "rawBody": "Ship \ud83d\ude80 now \u2705 love \u2764\ufe0f dev \ud83d\udc69\u200d\ud83d\udcbb cafe\u0301 \u4e2d\u6587 plain ascii.\nThen \ud83d\ude80\u2705\u2764\ufe0f\ud83d\udc69\u200d\ud83d\udcbb e\u0301 \u4e2d\u6587 reply with one word: done.",
+ "drafts": {
+  "check": "\u2705",
+  "cjk": "\u4e2d\u6587",
+  "coder-zwj": "\ud83d\udc69\u200d\ud83d\udcbb",
+  "e-combining": "e\u0301",
+  "heart-vs16": "\u2764\ufe0f",
+  "rocket": "\ud83d\ude80",
+  "mix": "go \ud83d\ude80\u2705\u2764\ufe0f\ud83d\udc69\u200d\ud83d\udcbb e\u0301 \u4e2d\u6587 ok"
+ },
+ "blankDrafts": {
+  "nbsp": "\u00a0\u00a0",
+  "ogham": "\u1680",
+  "ideo": "\u3000",
+  "spaces": "   ",
+  "zwsp": "\u200b",
+  "acute": "\u0301",
+  "tone": "\ud83c\udffd"
+ },
+ "captures": [
+  {
+   "capture": "g7-80",
+   "columns": 80,
+   "rows": 24,
+   "points": [
+    {
+     "screen": "g7-before-1a",
+     "offset": 2150,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "g7-before-1b",
+     "offset": 2857,
+     "cursor": [
+      20,
+      31
+     ]
+    },
+    {
+     "screen": "g7-after-1b",
+     "offset": 2994,
+     "cursor": [
+      20,
+      56
+     ]
+    },
+    {
+     "screen": "g7-after-turn",
+     "offset": 6300,
+     "cursor": [
+      20,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "capture": "gd-80",
+   "columns": 80,
+   "rows": 24,
+   "points": [
+    {
+     "screen": "gd-idle",
+     "offset": 1533,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gd-check-typed",
+     "offset": 1586,
+     "cursor": [
+      20,
+      4
+     ]
+    },
+    {
+     "screen": "gd-check-clicked",
+     "offset": 1628,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gd-check-erased",
+     "offset": 1760,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gd-cjk-typed",
+     "offset": 1816,
+     "cursor": [
+      20,
+      6
+     ]
+    },
+    {
+     "screen": "gd-cjk-clicked",
+     "offset": 1862,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gd-cjk-erased",
+     "offset": 2060,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gd-coder-zwj-typed",
+     "offset": 2108,
+     "cursor": [
+      20,
+      4
+     ]
+    },
+    {
+     "screen": "gd-coder-zwj-clicked",
+     "offset": 2158,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gd-coder-zwj-erased",
+     "offset": 2246,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gd-e-combining-typed",
+     "offset": 2285,
+     "cursor": [
+      20,
+      3
+     ]
+    },
+    {
+     "screen": "gd-e-combining-clicked",
+     "offset": 2326,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gd-e-combining-erased",
+     "offset": 2405,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gd-heart-vs16-typed",
+     "offset": 2461,
+     "cursor": [
+      20,
+      4
+     ]
+    },
+    {
+     "screen": "gd-heart-vs16-clicked",
+     "offset": 2519,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gd-heart-vs16-erased",
+     "offset": 2615,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gd-rocket-typed",
+     "offset": 2656,
+     "cursor": [
+      20,
+      4
+     ]
+    },
+    {
+     "screen": "gd-rocket-clicked",
+     "offset": 2699,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gd-rocket-erased",
+     "offset": 2780,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gd-mix-typed",
+     "offset": 2889,
+     "cursor": [
+      20,
+      23
+     ]
+    },
+    {
+     "screen": "gd-mix-clicked",
+     "offset": 2934,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gd-mix-erased",
+     "offset": 3018,
+     "cursor": [
+      20,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "capture": "gdw-80",
+   "columns": 80,
+   "rows": 24,
+   "points": [
+    {
+     "screen": "gdw-idle",
+     "offset": 1953,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gdw-typed",
+     "offset": 2007,
+     "cursor": [
+      20,
+      4
+     ]
+    },
+    {
+     "screen": "gdw-before-1a",
+     "offset": 2050,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gdw-before-1b",
+     "offset": 2747,
+     "cursor": [
+      20,
+      31
+     ]
+    },
+    {
+     "screen": "gdw-after-1b",
+     "offset": 2887,
+     "cursor": [
+      20,
+      56
+     ]
+    },
+    {
+     "screen": "gdw-after-turn",
+     "offset": 6323,
+     "cursor": [
+      20,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "capture": "gdn-80",
+   "columns": 80,
+   "rows": 24,
+   "points": [
+    {
+     "screen": "gdn-idle",
+     "offset": 2150,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gdn-before-1a",
+     "offset": 2272,
+     "cursor": [
+      20,
+      23
+     ]
+    },
+    {
+     "screen": "gdn-before-1b",
+     "offset": 3029,
+     "cursor": [
+      20,
+      61
+     ]
+    },
+    {
+     "screen": "gdn-after-1b",
+     "offset": 3853,
+     "cursor": [
+      20,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "capture": "gx-80",
+   "columns": 80,
+   "rows": 24,
+   "points": [
+    {
+     "screen": "gx-idle",
+     "offset": 2173,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gx-nbsp-typed",
+     "offset": 2227,
+     "cursor": [
+      20,
+      4
+     ]
+    },
+    {
+     "screen": "gx-nbsp-clicked",
+     "offset": 2268,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gx-nbsp-erased",
+     "offset": 2401,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gx-ogham-typed",
+     "offset": 2454,
+     "cursor": [
+      20,
+      3
+     ]
+    },
+    {
+     "screen": "gx-ogham-clicked",
+     "offset": 2496,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gx-ogham-erased",
+     "offset": 2690,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gx-ideo-typed",
+     "offset": 2730,
+     "cursor": [
+      20,
+      4
+     ]
+    },
+    {
+     "screen": "gx-ideo-clicked",
+     "offset": 2772,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gx-ideo-erased",
+     "offset": 2852,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gx-spaces-typed",
+     "offset": 2894,
+     "cursor": [
+      20,
+      5
+     ]
+    },
+    {
+     "screen": "gx-spaces-clicked",
+     "offset": 2938,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gx-spaces-erased",
+     "offset": 3024,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gx-zwsp-typed",
+     "offset": 3024,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gx-zwsp-clicked",
+     "offset": 3024,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gx-zwsp-erased",
+     "offset": 3024,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gx-acute-typed",
+     "offset": 3024,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gx-acute-clicked",
+     "offset": 3024,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gx-acute-erased",
+     "offset": 3024,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gx-tone-typed",
+     "offset": 3065,
+     "cursor": [
+      20,
+      4
+     ]
+    },
+    {
+     "screen": "gx-tone-clicked",
+     "offset": 3108,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gx-tone-erased",
+     "offset": 3189,
+     "cursor": [
+      20,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "capture": "gxw-tone-80",
+   "columns": 80,
+   "rows": 24,
+   "points": [
+    {
+     "screen": "gxw-idle",
+     "offset": 2300,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gxw-typed",
+     "offset": 2354,
+     "cursor": [
+      20,
+      4
+     ]
+    },
+    {
+     "screen": "gxw-before-1a",
+     "offset": 2397,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gxw-before-1b",
+     "offset": 3094,
+     "cursor": [
+      20,
+      31
+     ]
+    },
+    {
+     "screen": "gxw-after-1b",
+     "offset": 3235,
+     "cursor": [
+      20,
+      56
+     ]
+    },
+    {
+     "screen": "gxw-after-turn",
+     "offset": 6551,
+     "cursor": [
+      20,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "capture": "gxw-ogham-80",
+   "columns": 80,
+   "rows": 24,
+   "points": [
+    {
+     "screen": "gxw-idle",
+     "offset": 1977,
+     "cursor": [
+      20,
+      2
+     ]
+    },
+    {
+     "screen": "gxw-typed",
+     "offset": 2030,
+     "cursor": [
+      20,
+      3
+     ]
+    },
+    {
+     "screen": "gxw-before-1a",
+     "offset": 2030,
+     "cursor": [
+      20,
+      3
+     ]
+    },
+    {
+     "screen": "gxw-before-1b",
+     "offset": 2727,
+     "cursor": [
+      20,
+      31
+     ]
+    },
+    {
+     "screen": "gxw-after-1b",
+     "offset": 2864,
+     "cursor": [
+      20,
+      56
+     ]
+    },
+    {
+     "screen": "gxw-after-turn",
+     "offset": 6160,
+     "cursor": [
+      20,
+      2
+     ]
+    }
+   ]
+  }
+ ]
+}

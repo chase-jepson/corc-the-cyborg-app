@@ -1,0 +1,6 @@
+html, body { margin: 0; height: 100%; background: transparent; overflow: hidden; }
+/* Paint the dark edge on the HTML container after the character and its moving parts have been drawn. */
+#corc { position: absolute; inset: 0; filter: url(#corc-edge); }
+#corc svg { display: block; width: 100%; height: 100%; }
+/* Keep the small Tiny Hop inside its frame at the highest point. */
+@media (max-height: 80px) { #corc svg { transform: translateY(1px); } }

@@ -1,0 +1,65 @@
+{
+  "artifactHashes" : {
+    "engine-binary" : "85735d08155670ec445db815d37778956b1c7ed3c6aa4c74ac117bd9bc901e6b",
+    "engine-plist" : "c7e78cdc9712705c892b04577b3fa62e26210835f5e371c75f07a6015b304113"
+  },
+  "result" : {
+    "assertions" : [
+      {
+        "evidenceSHA256" : "0f586119aaa1b9b30cd0cb24133087621350cf93b82b77410f0e8eea2d183fb1",
+        "name" : "sequence-1-launch-register-host-fixture",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "35d565f45cb8137fe0d3974bc6481ecc7ade7d8b87360e853183ca3f9beb2445",
+        "name" : "host-socket-transport-round-trip",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "07d1e4e52acd8f6e63933c7068c317b69532471cdb4cfa6c65a182612c9b33fb",
+        "name" : "sequence-2-quit-survive-relaunch-replay",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "4e4aeb6549465c9e67eaf4903a0f44d831ff4e51d7399431922b530ec74d9e38",
+        "name" : "sequence-3-engine-restart-reconnect",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "daed13cbfb8746f4ed80297f2ed2be5a4c3675a0c9e61d03dbbe7a49600314fa",
+        "name" : "sequence-4-incompatible-hello-rejected",
+        "passed" : true
+      },
+      {
+        "evidenceSHA256" : "b2fdb734e3d993316da4549ca8dca37bc833ebb70cf83e4e828c611991b0bebd",
+        "name" : "sequence-5-stop-all-only-proof-group",
+        "passed" : true
+      }
+    ],
+    "constraints" : [
+      "Registration enabled without a Login Items approval dialog on the test machine.",
+      "Engine reconnect after launchd restart within 10.8s."
+    ],
+    "finishedAt" : "2026-08-20T03:30:54Z",
+    "negativeControl" : {
+      "evidenceSHA256" : "85735d08155670ec445db815d37778956b1c7ed3c6aa4c74ac117bd9bc901e6b",
+      "name" : "negative-control-incompatible-hello-rejected",
+      "passed" : true
+    },
+    "proofID" : "lifecycle",
+    "requirementIDs" : [
+      "lifecycle-engine",
+      "lifecycle-host",
+      "lifecycle-xpc"
+    ],
+    "revision" : "1",
+    "sourceRevision" : "e82d5278598ab4875111596dca669f54e75fe51b",
+    "startedAt" : "2026-08-20T03:30:42Z",
+    "toolVersions" : {
+      "macos" : "26.5.1",
+      "swift" : "swift-driver version: 1.148.6 Apple Swift version 6.3.3 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)",
+      "xcodebuild" : "Xcode 26.6"
+    },
+    "verdict" : "accepted-with-constraint"
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://commandos.example/schemas/foundation-proof-manifest.schema.json",
+  "title": "Foundation Proof Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "result",
+    "artifactHashes"
+  ],
+  "properties": {
+    "result": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "proofID",
+        "revision",
+        "sourceRevision",
+        "startedAt",
+        "finishedAt",
+        "verdict",
+        "toolVersions",
+        "requirementIDs",
+        "assertions",
+        "negativeControl",
+        "constraints"
+      ],
+      "properties": {
+        "proofID": {
+          "type": "string",
+          "pattern": "^(?![\u0009-\u000d\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000])(?:(?![\u000a-\u000d\u0085\u2028\u2029])[\\s\\S])*[^\u0009-\u000d\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000](?![\\s\\S])"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[1-9][0-9]*(?![\\s\\S])",
+          "maxLength": 15
+        },
+        "sourceRevision": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40,64}(?![\\s\\S])"
+        },
+        "startedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "finishedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verdict": {
+          "type": "string",
+          "enum": [
+            "accepted",
+            "accepted-with-constraint",
+            "rejected",
+            "blocked"
+          ]
+        },
+        "toolVersions": {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^(?![\u0009-\u000d\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000])(?:(?![\u000a-\u000d\u0085\u2028\u2029])[\\s\\S])*[^\u0009-\u000d\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000](?![\\s\\S])"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^(?![\u0009-\u000d\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000])(?:(?![\u000a-\u000d\u0085\u2028\u2029])[\\s\\S])*[^\u0009-\u000d\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000](?![\\s\\S])"
+          }
+        },
+        "requirementIDs": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^(?![\u0009-\u000d\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000])(?:(?![\u000a-\u000d\u0085\u2028\u2029])[\\s\\S])*[^\u0009-\u000d\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000](?![\\s\\S])"
+          }
+        },
+        "assertions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/proofAssertion"
+          }
+        },
+        "negativeControl": {
+          "$ref": "#/$defs/proofAssertion"
+        },
+        "constraints": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^(?![\u0009-\u000d\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000])(?:(?![\u000a-\u000d\u0085\u2028\u2029])[\\s\\S])*[^\u0009-\u000d\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000](?![\\s\\S])"
+          }
+        },
+        "blockedReason": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^(?![\u0009-\u000d\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000])(?:(?![\u000a-\u000d\u0085\u2028\u2029])[\\s\\S])*[^\u0009-\u000d\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000](?![\\s\\S])"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "verdict": {
+                "enum": [
+                  "accepted",
+                  "accepted-with-constraint"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "assertions": {
+                "items": {
+                  "allOf": [
+                    {
+                      "$ref": "#/$defs/proofAssertion"
+                    },
+                    {
+                      "properties": {
+                        "passed": {
+                          "enum": [true]
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "negativeControl": {
+                "allOf": [
+                  {
+                    "$ref": "#/$defs/proofAssertion"
+                  },
+                  {
+                    "properties": {
+                      "passed": {
+                        "enum": [true]
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "verdict": {
+                "enum": [
+                  "accepted-with-constraint"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "constraints": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "verdict": {
+                "enum": [
+                  "blocked"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "blockedReason"
+            ],
+            "properties": {
+              "blockedReason": {
+                "type": "string",
+                "pattern": "^(?![\u0009-\u000d\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000])(?:(?![\u000a-\u000d\u0085\u2028\u2029])[\\s\\S])*[^\u0009-\u000d\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000](?![\\s\\S])"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "verdict": {
+                "enum": [
+                  "accepted",
+                  "accepted-with-constraint",
+                  "rejected"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "blockedReason": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "artifactHashes": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^(?![\u0009-\u000d\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000])(?:(?![\u000a-\u000d\u0085\u2028\u2029])[\\s\\S])*[^\u0009-\u000d\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000](?![\\s\\S])"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}(?![\\s\\S])"
+      }
+    }
+  },
+  "$defs": {
+    "proofAssertion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "passed",
+        "evidenceSHA256"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^(?![\u0009-\u000d\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000])(?:(?![\u000a-\u000d\u0085\u2028\u2029])[\\s\\S])*[^\u0009-\u000d\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000](?![\\s\\S])"
+        },
+        "passed": {
+          "type": "boolean"
+        },
+        "evidenceSHA256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}(?![\\s\\S])"
+        }
+      }
+    }
+  }
+}

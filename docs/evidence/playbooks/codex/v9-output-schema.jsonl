@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a0f402-bb20-7000-8000-000000000009"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"version\":1,\"findings\":[{\"id\":null,\"status\":\"open\",\"severity\":\"low\",\"title\":\"probe\",\"location\":\"README.md:1\",\"detail\":\"schema check\"}]}"}}
+{"type":"turn.completed","usage":{"input_tokens":8816,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":48,"reasoning_output_tokens":0}}

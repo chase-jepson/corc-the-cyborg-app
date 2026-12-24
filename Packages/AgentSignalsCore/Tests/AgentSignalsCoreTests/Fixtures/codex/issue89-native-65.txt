@@ -1,0 +1,212 @@
+# Fixed-size raw-PTY SwiftTerm replay: 89-native/runtime-65 and 89-native-controls/runtime-65.
+# Screen rows normalized like PaneScreen (trailing cells trimmed); terminal diagnostics omitted.
+===== main: 65 columns
+01|
+02|  >_ OpenAI Codex (v0.169.0)
+03|     /private/tmp/corc89w-CHpj85/work
+04|
+05|
+06|› Offline fixture seed 87A1B2C3. Reply exactly READY.
+07|
+08|
+09|• READY
+10|
+11|  Worked for <1s • 3:33 PM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|› Ask Codex to do anything
+25|
+26|  GPT-6-Sol default Fast · /private/tmp/corc89w-CHpj85/work ·
+27|  Initial sample title
+28|  ← for agents · ? for shortcuts
+cursor: row=24 col=3 hidden=False size=65x28
+===== side: 65 columns
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|› Ask a follow-up question
+25|
+26|  GPT-6-Sol default Fast · /private/tmp/corc89w-CHpj85/work ·
+27|  Initial sample title · Agent
+28|  Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=24 col=3 hidden=False size=65x28
+===== side-draft: 65 columns
+01|
+02|
+03|
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|› sample draft
+25|
+26|  GPT-6-Sol default Fast · /private/tmp/corc89w-CHpj85/work ·
+27|  Initial sample title · Agent
+28|  Side from main thread · ⌃/ to switch · ⌃c to close
+cursor: row=24 col=15 hidden=False size=65x28
+===== main-draft: 65 columns
+01|
+02|  >_ OpenAI Codex (v0.169.0)
+03|     /private/tmp/corc89w-nplsH2/work
+04|
+05|
+06|› Offline fixture seed 87A1B2C3. Reply exactly READY.
+07|
+08|
+09|• READY
+10|
+11|  Worked for <1s • 3:34 PM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|› sample draft
+26|
+27|  GPT-6-Sol default Fast · /private/tmp/corc89w-nplsH2/work ·
+28|  Initial sample title
+cursor: row=25 col=15 hidden=False size=65x28
+===== main-draft-side-words: 65 columns
+01|
+02|  >_ OpenAI Codex (v0.169.0)
+03|     /private/tmp/corc89w-nplsH2/work
+04|
+05|
+06|› Offline fixture seed 87A1B2C3. Reply exactly READY.
+07|
+08|
+09|• READY
+10|
+11|  Worked for <1s • 3:34 PM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|› Ask a follow-up question
+26|
+27|  GPT-6-Sol default Fast · /private/tmp/corc89w-nplsH2/work ·
+28|  Initial sample title
+cursor: row=25 col=27 hidden=False size=65x28
+===== main-draft-cursor-at-start: 65 columns
+01|
+02|  >_ OpenAI Codex (v0.169.0)
+03|     /private/tmp/corc89w-nplsH2/work
+04|
+05|
+06|› Offline fixture seed 87A1B2C3. Reply exactly READY.
+07|
+08|
+09|• READY
+10|
+11|  Worked for <1s • 3:34 PM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|› sample draft
+26|
+27|  GPT-6-Sol default Fast · /private/tmp/corc89w-nplsH2/work ·
+28|  Initial sample title
+cursor: row=25 col=3 hidden=False size=65x28
+===== main-draft-side-words-cursor-at-start: 65 columns
+01|
+02|  >_ OpenAI Codex (v0.169.0)
+03|     /private/tmp/corc89w-nplsH2/work
+04|
+05|
+06|› Offline fixture seed 87A1B2C3. Reply exactly READY.
+07|
+08|
+09|• READY
+10|
+11|  Worked for <1s • 3:34 PM
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|› Ask a follow-up question
+26|
+27|  GPT-6-Sol default Fast · /private/tmp/corc89w-nplsH2/work ·
+28|  Initial sample title
+cursor: row=25 col=3 hidden=False size=65x28

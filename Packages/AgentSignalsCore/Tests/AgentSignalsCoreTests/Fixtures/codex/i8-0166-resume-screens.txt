@@ -1,0 +1,524 @@
+# Codex 0.166.0 relaunched (`codex resume <thread>`, as a Corc pane's Relaunch does) on a conversation whose last turn hit its usage limit (Corc #86 I8, the i8 lane,
+# 2026-11-12). STAND-IN evidence, not a real hit: the real codex-cli 0.166.0 TUI (`--no-daemon`, a FRESH scratch CODEX_HOME with no sign-in, a scratch HOME) against
+# a local Responses stand-in that answers the first plain turn, Codex's title request, then 429 `usage_limit_reached`. Zero model turns; the resume itself sends
+# nothing. Read as a Corc pane is read (vendored SwiftTerm, TerminalScreenRows, PaneScreen's trim). Every row as `NN|text`; `cursor:` is 1-based; hidden comes from
+# the last ?25h/?25l in the bytes. Name prefixes: p a plain limit before the quit; r the same conversation resumed (120, then 80 columns): the limit's sentence is
+# the transcript's last block again, the usage row is gone; g a goal at its limit before the quit; q the goal resumed: Codex asks "Resume paused goal?" over the
+# limit (cursor hidden; Enter picks "Resume goal"); e the same, then Esc ("Leave paused"): the screen reads as the goal's limit screen again; n the same, then
+# Enter: the goal's own turn starts, and on the stand-in meets the limit again.
+
+===== p-hit-120: i8-plain-hit-1794507378
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx/i8/repo-plain
+04|
+05|
+06|› I8-FIRST say hi
+07|
+08|
+09|• I8-FIRST-REPLY
+10|
+11|  Worked for <1s • 12:16 PM
+12|
+13|
+14|› I8-SECOND go on
+15|
+16|
+17|■ You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/
+18|usage to purchase more credits or try again at Nov 15th, 2026 12:16 PM.
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|                                                                                ⚠ weekly limit: only <1% left · /status
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low Fast · /private/tmp/corc-cx/i8/repo-plain · I8 resume probe
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40 alt=True redrawing=False
+
+===== r-resumed-120: i8-plain-resume-1794507379
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx/i8/repo-plain
+04|
+05|
+06|› I8-FIRST say hi
+07|
+08|
+09|• I8-FIRST-REPLY
+10|
+11|  Worked for <1s • 12:16 PM
+12|
+13|
+14|› I8-SECOND go on
+15|
+16|
+17|■ You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/
+18|usage to purchase more credits or try again at Nov 15th, 2026 12:16 PM.
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low Fast · /private/tmp/corc-cx/i8/repo-plain · I8 resume probe
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40 alt=True redrawing=False
+
+===== r-resumed-80: i8-plain-resume-1794507379
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx/i8/repo-plain
+04|
+05|
+06|› I8-FIRST say hi
+07|
+08|
+09|• I8-FIRST-REPLY
+10|
+11|  Worked for <1s • 12:16 PM
+12|
+13|
+14|› I8-SECOND go on
+15|
+16|
+17|■ You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro),
+18|visit https://chatgpt.com/settings/usage to purchase more credits or try again
+19|at Nov 15th, 2026 12:16 PM.
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low Fast · /private/tmp/corc-cx/i8/repo-plain · I8 resume probe
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=80x40 alt=True redrawing=False
+
+===== g-hit-120: i8-goal-hit-1794507398
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx/i8/repo-goal
+04|
+05|
+06|› I8-FIRST say hi
+07|
+08|
+09|• I8-FIRST-REPLY
+10|
+11|  Worked for <1s • 12:16 PM
+12|
+13|• Goal active Objective: I8-OBJECTIVE finish it
+14|
+15|■ You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/
+16|usage to purchase more credits or try again at Nov 15th, 2026 12:16 PM.
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|                                                                                ⚠ weekly limit: only <1% left · /status
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low Fast · /private/tmp/corc-cx/i8/repo-goal · I8 resume probe       Goal hit usage limits (/goal resume)
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40 alt=True redrawing=False
+
+===== q-resumed-120: i8-goal-resume-1794507399
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx/i8/repo-goal
+04|
+05|
+06|› I8-FIRST say hi
+07|
+08|
+09|• I8-FIRST-REPLY
+10|
+11|  Worked for <1s • 12:16 PM
+12|
+13|■ You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/
+14|usage to purchase more credits or try again at Nov 15th, 2026 12:16 PM.
+15|
+16|
+17|                          Resume paused goal?
+18|                          Goal: I8-OBJECTIVE finish it
+19|
+20|
+21|                        › 1. Resume goal   Mark it active and continue when idle
+22|                          2. Leave paused  Keep it paused; use /goal resume later
+23|
+24|                          enter select · esc back
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low Fast · /private/tmp/corc-cx/i8/repo-goal · I8 resume probe       Goal hit usage limits (/goal resume)
+40|  ? for shortcuts
+cursor: row=39 col=119 hidden=True size=120x40 alt=True redrawing=False
+
+===== q-resumed-80: i8-goal-resume-1794507399
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx/i8/repo-goal
+04|
+05|
+06|› I8-FIRST say hi
+07|
+08|
+09|• I8-FIRST-REPLY
+10|
+11|  Worked for <1s • 12:16 PM
+12|
+13|■ You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro),
+14|visit https://chatgpt.com/settings/usage to purchase more credits or try again
+15|at Nov 15th, 2026 12:16 PM.
+16|
+17|      Resume paused goal?
+18|      Goal: I8-OBJECTIVE finish it
+19|
+20|
+21|    › 1. Resume goal   Mark it active and continue when idle
+22|      2. Leave paused  Keep it paused; use /goal resume later
+23|
+24|      enter select · esc back
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low Fast · /private/tmp/cor… Goal hit usage limits (/goal resume)
+40|  ? for shortcuts
+cursor: row=24 col=77 hidden=True size=80x40 alt=True redrawing=False
+
+===== e-resumed-120: i8-goal-esc-resume-1794507454
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx/i8/repo-goal-esc
+04|
+05|
+06|› I8-FIRST say hi
+07|
+08|
+09|• I8-FIRST-REPLY
+10|
+11|  Worked for <1s • 12:17 PM
+12|
+13|■ You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/
+14|usage to purchase more credits or try again at Nov 15th, 2026 12:17 PM.
+15|
+16|
+17|                          Resume paused goal?
+18|                          Goal: I8-OBJECTIVE finish it
+19|
+20|
+21|                        › 1. Resume goal   Mark it active and continue when idle
+22|                          2. Leave paused  Keep it paused; use /goal resume later
+23|
+24|                          enter select · esc back
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low Fast · /private/tmp/corc-cx/i8/repo-goal-esc · I8 resume probe   Goal hit usage limits (/goal resume)
+40|  ? for shortcuts
+cursor: row=39 col=119 hidden=True size=120x40 alt=True redrawing=False
+
+===== e-resumed-80: i8-goal-esc-resume-1794507454
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx/i8/repo-goal-esc
+04|
+05|
+06|› I8-FIRST say hi
+07|
+08|
+09|• I8-FIRST-REPLY
+10|
+11|  Worked for <1s • 12:17 PM
+12|
+13|■ You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro),
+14|visit https://chatgpt.com/settings/usage to purchase more credits or try again
+15|at Nov 15th, 2026 12:17 PM.
+16|
+17|      Resume paused goal?
+18|      Goal: I8-OBJECTIVE finish it
+19|
+20|
+21|    › 1. Resume goal   Mark it active and continue when idle
+22|      2. Leave paused  Keep it paused; use /goal resume later
+23|
+24|      enter select · esc back
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low Fast · /private/tmp/cor… Goal hit usage limits (/goal resume)
+40|  ? for shortcuts
+cursor: row=24 col=77 hidden=True size=80x40 alt=True redrawing=False
+
+===== e-after-goal-esc-120: i8-goal-esc-resume-1794507454
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx/i8/repo-goal-esc
+04|
+05|
+06|› I8-FIRST say hi
+07|
+08|
+09|• I8-FIRST-REPLY
+10|
+11|  Worked for <1s • 12:17 PM
+12|
+13|■ You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/
+14|usage to purchase more credits or try again at Nov 15th, 2026 12:17 PM.
+15|
+16|
+17|
+18|
+19|
+20|
+21|
+22|
+23|
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low Fast · /private/tmp/corc-cx/i8/repo-goal-esc · I8 resume probe   Goal hit usage limits (/goal resume)
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40 alt=True redrawing=False
+
+===== n-resumed-120: i8-goal-enter-resume-1794507471
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx/i8/repo-goal-enter
+04|
+05|
+06|› I8-FIRST say hi
+07|
+08|
+09|• I8-FIRST-REPLY
+10|
+11|  Worked for <1s • 12:17 PM
+12|
+13|■ You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/
+14|usage to purchase more credits or try again at Nov 15th, 2026 12:17 PM.
+15|
+16|
+17|                          Resume paused goal?
+18|                          Goal: I8-OBJECTIVE finish it
+19|
+20|
+21|                        › 1. Resume goal   Mark it active and continue when idle
+22|                          2. Leave paused  Keep it paused; use /goal resume later
+23|
+24|                          enter select · esc back
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low Fast · /private/tmp/corc-cx/i8/repo-goal-enter · I8 resume probe Goal hit usage limits (/goal resume)
+40|  ? for shortcuts
+cursor: row=39 col=119 hidden=True size=120x40 alt=True redrawing=False
+
+===== n-resumed-80: i8-goal-enter-resume-1794507471
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx/i8/repo-goal-enter
+04|
+05|
+06|› I8-FIRST say hi
+07|
+08|
+09|• I8-FIRST-REPLY
+10|
+11|  Worked for <1s • 12:17 PM
+12|
+13|■ You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro),
+14|visit https://chatgpt.com/settings/usage to purchase more credits or try again
+15|at Nov 15th, 2026 12:17 PM.
+16|
+17|      Resume paused goal?
+18|      Goal: I8-OBJECTIVE finish it
+19|
+20|
+21|    › 1. Resume goal   Mark it active and continue when idle
+22|      2. Leave paused  Keep it paused; use /goal resume later
+23|
+24|      enter select · esc back
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low Fast · /private/tmp/cor… Goal hit usage limits (/goal resume)
+40|  ? for shortcuts
+cursor: row=24 col=77 hidden=True size=80x40 alt=True redrawing=False
+
+===== n-after-goal-enter-120: i8-goal-enter-resume-1794507471
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx/i8/repo-goal-enter
+04|
+05|
+06|› I8-FIRST say hi
+07|
+08|
+09|• I8-FIRST-REPLY
+10|
+11|  Worked for <1s • 12:17 PM
+12|
+13|■ You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/
+14|usage to purchase more credits or try again at Nov 15th, 2026 12:17 PM.
+15|
+16|• Goal active Objective: I8-OBJECTIVE finish it
+17|
+18|• I8-FIRST-REPLY
+19|
+20|  Worked for <1s • 12:18 PM
+21|
+22|■ You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/
+23|usage to purchase more credits or try again at Nov 15th, 2026 12:17 PM.
+24|
+25|
+26|
+27|
+28|
+29|
+30|
+31|
+32|
+33|
+34|
+35|                                                                                ⚠ weekly limit: only <1% left · /status
+36|
+37|› Ask Codex to do anything
+38|
+39|  GPT-6-Luna low Fast · /private/tmp/corc-cx/i8/repo-goal-enter · I8 resume probe Goal hit usage limits (/goal resume)
+40|  ? for shortcuts
+cursor: row=37 col=3 hidden=False size=120x40 alt=True redrawing=False

@@ -1,0 +1,51 @@
+{
+ "note": "Codex 0.164.0 PTY output of cx5-widths-w-1793638784, lane-cx5's zero-spend capture (2026-11-02), the real TUI and a local stand-in answering 429. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/cx5-0164-limit-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "w-before-120",
+   "offset": 14827
+  },
+  {
+   "screen": "w-weekly-120",
+   "offset": 16807
+  },
+  {
+   "screen": "w-weekly-80x40",
+   "offset": 19310
+  },
+  {
+   "screen": "w-weekly-60x40",
+   "offset": 21752
+  },
+  {
+   "screen": "w-weekly-40x40",
+   "offset": 24041
+  },
+  {
+   "screen": "w-weekly-30x40",
+   "offset": 26264
+  },
+  {
+   "screen": "w-weekly-120x24",
+   "offset": 28125
+  },
+  {
+   "screen": "w-weekly-80x24",
+   "offset": 30196
+  },
+  {
+   "screen": "w-weekly-80x14",
+   "offset": 31703
+  },
+  {
+   "screen": "w-weekly-60x10",
+   "offset": 32998
+  },
+  {
+   "screen": "w-weekly-back-120",
+   "offset": 34779
+  }
+ ]
+}

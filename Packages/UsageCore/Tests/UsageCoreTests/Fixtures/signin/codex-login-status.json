@@ -1,0 +1,55 @@
+{
+  "source": "docs/evidence/provider-parity/item3-codex-login-status.json and codex-access-token-vs-file-login.json (PP0, codex-cli 0.157.1): exit code, stdout and stderr per run; the file-login API key is masked",
+  "argv": [
+    "codex",
+    "login",
+    "status"
+  ],
+  "runs": {
+    "cx1-real": {
+      "exit": 0,
+      "stdout": "",
+      "stderr": "Logged in using ChatGPT\n"
+    },
+    "cx1b-real": {
+      "exit": 0,
+      "stdout": "",
+      "stderr": "Logged in using ChatGPT\n"
+    },
+    "cx5-real-no-codex-home-var": {
+      "exit": 0,
+      "stdout": "",
+      "stderr": "Logged in using ChatGPT\n"
+    },
+    "cx2-empty": {
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Not logged in\n"
+    },
+    "cx3-empty-dummy-openai-key": {
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Not logged in\n"
+    },
+    "cx4-empty-dummy-codex-key": {
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Not logged in\n"
+    },
+    "cx6-empty-dummy-access-token": {
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error checking login status: invalid agent identity JWT format\n"
+    },
+    "cx7-file-api-key-login": {
+      "exit": 0,
+      "stdout": "",
+      "stderr": "Logged in using an API key - <masked dummy key>\n"
+    },
+    "cx8-file-api-key-login-plus-access-token": {
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error checking login status: invalid agent identity JWT format\n"
+    }
+  }
+}

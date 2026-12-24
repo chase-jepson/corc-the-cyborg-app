@@ -1,0 +1,7 @@
+// Copy this file to Local.xcconfig for a proof that declares local prerequisites.
+// Local.xcconfig is ignored. Never commit real team, container, account, or path values.
+
+COMMANDOS_PROOF_DEVELOPMENT_TEAM = EXAMPLE0000
+COMMANDOS_PROOF_CLOUDKIT_CONTAINER = iCloud.dev.commandos.fixture
+COMMANDOS_PROOF_ACCOUNT_MATRIX = /tmp/commandos-fixtures/account-matrix.json
+COMMANDOS_PROOF_SPARKLE_PUBLIC_ED_KEY = ExampleSparklePublicEdKeyBase64Placeholder0000000000=

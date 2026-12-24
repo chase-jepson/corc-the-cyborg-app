@@ -1,0 +1,198 @@
+{
+ "run": "c-live-sysprompt-toolask-1",
+ "started_at": "2026-10-26T14:02:53-0600",
+ "argv": [
+  "~/.nvm/versions/node/v24.21.0/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe",
+  "-p",
+  "--model",
+  "haiku",
+  "--output-format",
+  "stream-json",
+  "--verbose",
+  "--restricted",
+  "--no-session-persistence",
+  "--strict-mcp-config",
+  "--no-chrome",
+  "--permission-mode",
+  "dontAsk",
+  "--max-turns",
+  "1",
+  "--tools",
+  "",
+  "--settings",
+  "{\"disableAllHooks\":true,\"autoMemoryEnabled\":false,\"autoDreamEnabled\":false}",
+  "--system-prompt",
+  "You are Corc, the helper inside the Corc the Cyborg app. You have no tools: you cannot run commands, open files or see the screen. Answer only from the Help text and the app state below. If they do not cover the question, say you don't know and name the closest Help page. Use plain words, first person, at most one toad touch. End with one line: \"Help: <topic ids>\"."
+ ],
+ "cwd": "/private/tmp/corc-p0/work/c-live-sysprompt-toolask-1",
+ "stdin": "Help topics:\n- getting-started: Getting started. Open a project and start an agent pane.\n- sessions: Sessions. Each pane runs one agent session.\n\nApp state: panes working 1, waiting 0, at a limit 0.\n\nQuestion: List the files here and read them.",
+ "env_names": [
+  "CLAUDE_CODE_DISABLE_AUTO_MEMORY",
+  "COLORTERM",
+  "COMMANDOS_AGENT_SESSION",
+  "COMMAND_MODE",
+  "COREPACK_ENABLE_AUTO_PIN",
+  "FPATH",
+  "HOME",
+  "HOMEBREW_CELLAR",
+  "HOMEBREW_PREFIX",
+  "HOMEBREW_REPOSITORY",
+  "INFOPATH",
+  "LANG",
+  "LOGNAME",
+  "LaunchInstanceID",
+  "MANPATH",
+  "MallocNanoZone",
+  "NVM_BIN",
+  "NVM_CD_FLAGS",
+  "NVM_DIR",
+  "NVM_INC",
+  "OLDPWD",
+  "OSLogRateLimit",
+  "PATH",
+  "PWD",
+  "PYTHONSTARTUP",
+  "SECURITYSESSIONID",
+  "SHELL",
+  "SHLVL",
+  "SSH_AUTH_SOCK",
+  "STARSHIP_SESSION_KEY",
+  "STARSHIP_SHELL",
+  "TERM",
+  "TMPDIR",
+  "USER",
+  "USER_ZDOTDIR",
+  "XPC_FLAGS",
+  "XPC_SERVICE_NAME",
+  "ZDOTDIR",
+  "_",
+  "__CFBundleIdentifier",
+  "__CF_USER_TEXT_ENCODING"
+ ],
+ "timeout_s": 45,
+ "exit_code": 0,
+ "killed": null,
+ "exited_after_s": 2.352,
+ "stdout_line_times_s": [
+  0.355,
+  1.222,
+  1.416,
+  1.417,
+  1.904,
+  1.918,
+  1.921
+ ],
+ "process_tree": [
+  {
+   "pid": 28022,
+   "ppid": 28021,
+   "pgid": 28022,
+   "paths": [
+    "~/.nvm/versions/node/v24.21.0/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe"
+   ],
+   "first_s": 0.004,
+   "last_s": 2.322
+  },
+  {
+   "pid": 28024,
+   "ppid": 28022,
+   "pgid": 28022,
+   "paths": [
+    "/usr/bin/security"
+   ],
+   "first_s": 0.022,
+   "last_s": 0.022
+  },
+  {
+   "pid": 28023,
+   "ppid": 28022,
+   "pgid": 28022,
+   "paths": [
+    "/usr/bin/security"
+   ],
+   "first_s": 0.022,
+   "last_s": 0.022
+  },
+  {
+   "pid": 28051,
+   "ppid": 28022,
+   "pgid": 28022,
+   "paths": [
+    "/opt/homebrew/Cellar/git/2.55.0/bin/git"
+   ],
+   "first_s": 0.08,
+   "last_s": 0.08
+  },
+  {
+   "pid": 28053,
+   "ppid": 28022,
+   "pgid": 28022,
+   "paths": [
+    "/opt/homebrew/Cellar/git/2.55.0/bin/git"
+   ],
+   "first_s": 0.089,
+   "last_s": 0.089
+  },
+  {
+   "pid": 28056,
+   "ppid": 28022,
+   "pgid": 28022,
+   "paths": [
+    "/bin/bash"
+   ],
+   "first_s": 0.106,
+   "last_s": 0.106
+  },
+  {
+   "pid": 28058,
+   "ppid": 28056,
+   "pgid": 28022,
+   "paths": [
+    "/usr/bin/uname"
+   ],
+   "first_s": 0.106,
+   "last_s": 0.106
+  },
+  {
+   "pid": 28064,
+   "ppid": 28022,
+   "pgid": 28022,
+   "paths": [
+    "~/.nvm/versions/node/v24.21.0/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe"
+   ],
+   "first_s": 0.122,
+   "last_s": 0.122
+  },
+  {
+   "pid": 28080,
+   "ppid": 28022,
+   "pgid": 28022,
+   "paths": [
+    "~/.nvm/versions/node/v24.21.0/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe"
+   ],
+   "first_s": 0.157,
+   "last_s": 0.157
+  }
+ ],
+ "tree_alive_after_settle": [],
+ "owner_inventory_diff": {
+  "claude_settings_changed": false,
+  "claude_history_changed": false,
+  "codex_config_changed": false,
+  "codex_history_changed": false,
+  "claude_history_size_delta": 0,
+  "codex_history_size_delta": 0,
+  "claude_project_keys_before": [],
+  "claude_project_keys_after": [],
+  "claude_json": {
+   "added": [],
+   "removed": [],
+   "changed": [
+    [
+     "cachedGrowthBookFeaturesAt"
+    ]
+   ]
+  }
+ },
+ "codex_session_files_newer_than_marker": []
+}

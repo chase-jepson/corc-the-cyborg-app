@@ -1,0 +1,302 @@
+name: CommandOS
+
+options:
+  bundleIdPrefix: dev.commandos
+  createIntermediateGroups: true
+  deploymentTarget:
+    macOS: "14.0"
+
+configs:
+  Debug: debug
+  Release: release
+
+packages:
+  CommandOSShell:
+    path: ../Packages/CommandOSShell
+  SessionMessaging:
+    path: ../Packages/SessionMessaging
+  SessionRotation:
+    path: ../Packages/SessionRotation
+  SessionAllocation:
+    path: ../Packages/SessionAllocation
+  # Core three (unpublished plan "core-three" §3.12): agent identity, the per-agent journal and
+  # the data layout (AgentStateCore); hooks, status line, transcripts, input state and the injection plan
+  # (AgentSignalsCore); the bridge socket and the `commandos-agent` helper (AgentBridgeCore, embedded in
+  # Contents/Helpers by the "Embed commandos-agent" script below).
+  AgentStateCore:
+    path: ../Packages/AgentStateCore
+  AgentSignalsCore:
+    path: ../Packages/AgentSignalsCore
+  AgentBridgeCore:
+    path: ../Packages/AgentBridgeCore
+  # Extracted byte-identical from the Task 4 terminal proof so WS-B can import it as a module.
+  TerminalCore:
+    path: ../Packages/TerminalCore
+  # The byte-lossless file-model core (WS-C); Foundation + CryptoKit only.
+  DocumentCore:
+    path: ../Packages/DocumentCore
+  # Git diff/status parsers + models (WS-D).
+  GitPanelCore:
+    path: ../Packages/GitPanelCore
+  # File tree/workspace model (WS-C).
+  FileWorkspaceCore:
+    path: ../Packages/FileWorkspaceCore
+  # Session registry + launcher + scrollback (WS-B).
+  SessionPaneCore:
+    path: ../Packages/SessionPaneCore
+  # Live-agent launch resolver: subscription + model -> SessionLaunchRequest (WS-E).
+  OrchestrationCore:
+    path: ../Packages/OrchestrationCore
+  # Agent per worktree: create / lock / roll back an agent's own copy (Phase 3, S1).
+  WorktreeCore:
+    path: ../Packages/WorktreeCore
+  # Live usage per account + the probes that read it (Phase 3 usage/routing, S1/S2).
+  UsageCore:
+    path: ../Packages/UsageCore
+  # Typed Settings-window model over UserDefaults, `commandos.settings.*` keys (Settings/Help SH1).
+  SettingsCore:
+    path: ../Packages/SettingsCore
+  # In-app Help topics (bundled Markdown), parser, search and the shortcut catalog (Settings/Help SH4).
+  HelpCore:
+    path: ../Packages/HelpCore
+  # The headless snapshot harness: spec, isolation guard, fixture, off-screen capture (docs/qa/snapshot-harness.md).
+  SnapshotCore:
+    path: ../Packages/SnapshotCore
+  # Themes: palettes, roles, resolution (ThemeCore), their AppKit and SwiftUI bridges, and the one
+  # SwiftTerm color applier (TerminalTheming) — unpublished plan "themes".
+  ThemeCore:
+    path: ../Packages/ThemeCore
+  TerminalTheming:
+    path: ../Packages/TerminalTheming
+  # Playbooks, saved and scheduled audits: the pure core (PlaybookCore) and the run pipeline
+  # (PlaybookRunner) — unpublished plan "playbooks".
+  PlaybookCore:
+    path: ../Packages/PlaybookCore
+  # Corc (step 6, unpublished plan "step6-corc"): the asks feed (CorcAsksCore), typed answers
+  # (CorcAnswerCore) and the avatar host, runtime and sounds (CorcAvatarCore's CorcAvatarHost product). The
+  # two resource bundles (CorcAvatarCore_CorcAvatarHost, CorcAnswerCore_CorcAnswerCore) ship in the app's
+  # Resources; CorcScaffoldSourceTests pins the dependency lines.
+  CorcAsksCore:
+    path: ../Packages/CorcAsksCore
+  CorcAnswerCore:
+    path: ../Packages/CorcAnswerCore
+  CorcAvatarCore:
+    path: ../Packages/CorcAvatarCore
+  # The re-key of path-keyed state when the code folder moves (step 6 MV1, MV2): the headless mode
+  # `--corc-move-project` in App/Sources/ProjectMove; ProjectMoveModeSourceTests pins these lines.
+  ProjectMoveCore:
+    path: ../Packages/ProjectMoveCore
+  # Feature-lane libraries, pinned to the existing workspace versions. Declared here ONCE so WS-B
+  # (terminal via SwiftTerm) and WS-C (syntax highlighting via Highlighter) can import them from their
+  # own files without any lane editing this shared project.yml (a conflict point). SwiftTerm is the
+  # vendored copy (Vendor/SwiftTerm/README.md); TerminalTheming and SwiftTermContract build the same one.
+  SwiftTerm:
+    path: ../Vendor/SwiftTerm
+  HighlighterSwift:
+    url: https://github.com/smittytone/HighlighterSwift
+    exactVersion: 3.1.0
+
+targets:
+  CommandOS:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources
+      # Asset catalog holding the AppIcon (Corc); regenerate with App/Scripts/generate-app-icon.swift.
+      - path: Resources/Assets.xcassets
+    dependencies: &commandOSDependencies
+      - package: CommandOSShell
+        product: CommandOSShell
+      - package: SessionMessaging
+        product: SessionMessaging
+      - package: SessionRotation
+        product: SessionRotation
+      - package: SessionAllocation
+        product: SessionAllocation
+      - package: AgentStateCore
+        product: AgentStateCore
+      - package: AgentSignalsCore
+        product: AgentSignalsCore
+      - package: AgentBridgeCore
+        product: AgentBridgeCore
+      - package: TerminalCore
+        product: TerminalCore
+      - package: DocumentCore
+        product: DocumentCore
+      - package: GitPanelCore
+        product: GitPanelCore
+      - package: FileWorkspaceCore
+        product: FileWorkspaceCore
+      - package: SessionPaneCore
+        product: SessionPaneCore
+      - package: OrchestrationCore
+        product: OrchestrationCore
+      - package: WorktreeCore
+        product: WorktreeCore
+      - package: UsageCore
+        product: UsageCore
+      - package: SettingsCore
+        product: SettingsCore
+      - package: HelpCore
+        product: HelpCore
+      - package: SnapshotCore
+        product: SnapshotCore
+      - package: ThemeCore
+        product: ThemeCore
+      - package: ThemeCore
+        product: ThemeCoreAppKit
+      - package: ThemeCore
+        product: ThemeCoreSwiftUI
+      - package: TerminalTheming
+        product: TerminalTheming
+      - package: PlaybookCore
+        product: PlaybookCore
+      - package: PlaybookCore
+        product: PlaybookRunner
+      - package: CorcAsksCore
+        product: CorcAsksCore
+      - package: CorcAnswerCore
+        product: CorcAnswerCore
+      - package: CorcAvatarCore
+        product: CorcAvatarHost
+      - package: ProjectMoveCore
+        product: ProjectMoveCore
+      - package: SwiftTerm
+        product: SwiftTerm
+      - package: HighlighterSwift
+        product: Highlighter
+    # The `commandos-agent` helper (AgentBridgeCore's executable): the hook, status-line and MCP command
+    # every agent's launch names (core-three I1a #1). Xcode can't embed a package's executable product,
+    # so this builds it with SwiftPM — once per architecture the target builds ($ARCHS), each in a scratch
+    # folder of its own (SwiftPM's newer build system puts every --arch build at one bin path), joined
+    # with lipo when there are several, so a universal app never ships an arm64-only helper — then signs
+    # a staged copy ad hoc and renames it to
+    # Contents/Helpers/commandos-agent, before Xcode signs the app around it. The helper is never written
+    # in place: a helper a running agent's hook is executing is replaced, not changed under it. SwiftPM
+    # runs in a clean environment (`env -i`), so Xcode's build variables never reach `swift build`.
+    # Pinned and run with fake tools by CommandOSShell's HelperEmbedSourceTests (review-i1a LOW-6).
+    postBuildScripts:
+      - name: Embed commandos-agent
+        basedOnDependencyAnalysis: false
+        # Declared so Xcode signs the app after the helper is in place, and again whenever it changes.
+        outputFiles:
+          - $(TARGET_BUILD_DIR)/$(CONTENTS_FOLDER_PATH)/Helpers/commandos-agent
+        script: |
+          set -euo pipefail
+          case "$CONFIGURATION" in
+            Release) swift_configuration=release ;;
+            *) swift_configuration=debug ;;
+          esac
+          package="$SRCROOT/../Packages/AgentBridgeCore"
+          scratch="$TARGET_TEMP_DIR/commandos-agent-build"
+          helpers="$TARGET_BUILD_DIR/$CONTENTS_FOLDER_PATH/Helpers"
+          swift_build() {
+            build_arch="$1"
+            shift
+            /usr/bin/env -i PATH=/usr/bin:/bin:/usr/sbin:/sbin HOME="$HOME" TMPDIR="${TMPDIR:-/tmp}" DEVELOPER_DIR="$DEVELOPER_DIR" \
+              /usr/bin/xcrun swift build --package-path "$package" --scratch-path "$scratch/$build_arch" \
+              --configuration "$swift_configuration" --arch "$build_arch" "$@"
+          }
+          if [ -z "${ARCHS:-}" ]; then
+            echo "error: ARCHS is empty: no architecture to build commandos-agent for" >&2
+            exit 1
+          fi
+          set --
+          for arch in $ARCHS; do
+            swift_build "$arch" --product commandos-agent
+            bin="$(swift_build "$arch" --show-bin-path)"
+            set -- "$@" "$bin/commandos-agent"
+          done
+          /bin/mkdir -p "$helpers"
+          staged="$helpers/.commandos-agent.$$"
+          trap '/bin/rm -f "$staged"' EXIT
+          if [ "$#" -gt 1 ]; then
+            /usr/bin/lipo -create "$@" -output "$staged"
+          else
+            /bin/cp "$1" "$staged"
+          fi
+          /usr/bin/codesign --force --sign - --timestamp=none --identifier commandos-agent "$staged"
+          /bin/mv -f "$staged" "$helpers/commandos-agent"
+    info:
+      path: Info.plist
+      properties:
+        # The app menu, About, Hide, Quit and the Dock take these (step 6, RN2): exactly 15 characters, the
+        # CFBundleName limit. Pinned by CommandOSShell's BundleNameSourceTests.
+        CFBundleName: Corc the Cyborg
+        CFBundleDisplayName: Corc the Cyborg
+        CFBundleShortVersionString: "0.1"
+        CFBundleVersion: "1"
+        LSMinimumSystemVersion: "14.0"
+        NSHumanReadableCopyright: "Corc the Cyborg — personal dev cockpit"
+        # Files and Folders privacy: macOS asks before Corc — or an agent, tool or shell it started, which
+        # macOS counts as Corc — uses these places, and shows this reason in its prompt (headed QA
+        # 2026-10-18: none was declared; CT-175). Pinned by CommandOSShell's InfoPurposeStringsSourceTests and
+        # Help's Troubleshooting topic.
+        NSDownloadsFolderUsageDescription: "Corc the Cyborg, or an agent or tool you started in it, wants to read or change files in this folder."
+        NSDocumentsFolderUsageDescription: "Corc the Cyborg, or an agent or tool you started in it, wants to read or change files in this folder."
+        NSDesktopFolderUsageDescription: "Corc the Cyborg, or an agent or tool you started in it, wants to read or change files in this folder."
+        NSRemovableVolumesUsageDescription: "Corc the Cyborg, or an agent or tool you started in it, wants to read or change files on this volume."
+        NSNetworkVolumesUsageDescription: "Corc the Cyborg, or an agent or tool you started in it, wants to read or change files on this volume."
+        # A normal windowed app (NOT a menu-bar agent): no LSUIElement.
+    settings:
+      base:
+        # The .app and its executable take PRODUCT_NAME ("Corc the Cyborg.app", Contents/MacOS/Corc the
+        # Cyborg; install.sh and the QA tools quote the spaces). The Swift module keeps its name: PRODUCT_NAME
+        # would otherwise rename it. Pinned by CommandOSShell's BundleNameSourceTests.
+        PRODUCT_NAME: Corc the Cyborg
+        PRODUCT_MODULE_NAME: CommandOS
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.app
+        MARKETING_VERSION: "0.1"
+        CURRENT_PROJECT_VERSION: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_VERSION: "6.0"
+        # Personal, locally-run dev tool: ad-hoc signing, no hardened runtime, no App Sandbox
+        # (full filesystem access to open any project folder without security-scoped bookmarks).
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGNING_ALLOWED: YES
+        ENABLE_HARDENED_RUNTIME: NO
+        # Off for EVERY script phase of this target, not only "Embed commandos-agent": Xcode's script
+        # sandbox would let that script read only its declared inputs, and SwiftPM reads the whole of
+        # ../Packages (AgentBridgeCore and its local dependencies) and writes its scratch folder. The
+        # target's other script phases, if any are added, run unsandboxed too — review them as such.
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+      configs:
+        # Debug has its own id: a Debug build never registers under the installed app's id with Launch
+        # Services, and never writes the installed app's defaults. It still uses the installed app's data
+        # folder, where the data is now (it never moves it), so never run a Debug build itself: run a
+        # re-identified copy with --commandos-data-folder. Release keeps the base id. Pinned by
+        # CommandOSShell's DebugBundleIdentifierSourceTests.
+        Debug:
+          PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.app.debug
+
+  CommandOSLifecycleTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Sources
+        excludes:
+          - CommandOSMain.swift
+      - path: Tests/RegisteredDiscardTests.swift
+    dependencies: *commandOSDependencies
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.commandos.lifecycle-tests
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: "6.0"
+        CODE_SIGN_IDENTITY: "-"
+
+schemes:
+  CommandOS:
+    build:
+      targets:
+        CommandOS: all
+    run:
+      config: Debug
+  CommandOSLifecycleTests:
+    build:
+      targets:
+        CommandOSLifecycleTests: all
+    test:
+      targets:
+        - CommandOSLifecycleTests

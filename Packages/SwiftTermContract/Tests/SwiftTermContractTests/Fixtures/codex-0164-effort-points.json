@@ -1,0 +1,63 @@
+{
+ "note": "Codex 0.164.0 PTY output of effort-e-1793602798, 120x40 unless a screen says otherwise, lane-cx1 zero-spend capture (2026-11-02), the real TUI and a local stand-in. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/cx1-0164-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "e-main-titled-120",
+   "offset": 14498
+  },
+  {
+   "screen": "e-model-picker",
+   "offset": 16955
+  },
+  {
+   "screen": "e-effort-picker",
+   "offset": 17988
+  },
+  {
+   "screen": "e-effort-picker-more",
+   "offset": 19866
+  },
+  {
+   "screen": "e-frame-slide-first",
+   "offset": 21187
+  },
+  {
+   "screen": "e-frame-slide-shifted",
+   "offset": 26151
+  },
+  {
+   "screen": "e-frame-slide-cut",
+   "offset": 34821
+  },
+  {
+   "screen": "e-frame-letters",
+   "offset": 41731
+  },
+  {
+   "screen": "e-frame-fade-in",
+   "offset": 50457
+  },
+  {
+   "screen": "e-main-ultra-120",
+   "offset": 53880
+  },
+  {
+   "screen": "e-resume-picker",
+   "offset": 57752
+  },
+  {
+   "screen": "e-after-resume-esc",
+   "offset": 59783
+  },
+  {
+   "screen": "e-status",
+   "offset": 62260
+  },
+  {
+   "screen": "e-f2-warnings",
+   "offset": 64829
+  }
+ ]
+}

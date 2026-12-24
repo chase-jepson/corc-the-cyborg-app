@@ -1,0 +1,587 @@
+{
+ "note": "Claude Code 2.1.296 PTY output, zero-spend captures of 2026-10-11 (lane-paste, and review-paste's for the `leftover-` and `box-cases-` ones): a logged-out CLI in an isolated config dir, one launch per capture. CommandOS's two pastes went in as the app writes them (the message preface, then the framed body) and no Enter. offset = bytes Claude wrote before the named screen in claude/lp-paste-echo-screens-2.1.296.txt: `before` right before write 1a, `line` right before write 1b, `whole` after it. The ids, nonce and senders are made up; the work folder is redacted at equal length.",
+ "id": "A1B2C3D4E5F60718",
+ "nonce": "0f1e2d3c4b5a6978",
+ "sender": "claude·personal·haiku",
+ "body": "Ping from A again",
+ "captures": [
+  {
+   "capture": "w115x40",
+   "columns": 115,
+   "rows": 40,
+   "note": "full width (Single view): the placeholder fits the last line",
+   "points": [
+    {
+     "screen": "w115x40-before",
+     "offset": 2027
+    },
+    {
+     "screen": "w115x40-line",
+     "offset": 2791
+    },
+    {
+     "screen": "w115x40-whole",
+     "offset": 2920
+    }
+   ]
+  },
+  {
+   "capture": "w80x40",
+   "columns": 80,
+   "rows": 40,
+   "note": "80 columns",
+   "points": [
+    {
+     "screen": "w80x40-before",
+     "offset": 2133
+    },
+    {
+     "screen": "w80x40-line",
+     "offset": 2824
+    },
+    {
+     "screen": "w80x40-whole",
+     "offset": 2953
+    }
+   ]
+  },
+  {
+   "capture": "w80x18",
+   "columns": 80,
+   "rows": 18,
+   "note": "80 columns by 18 rows: the whole write still fits Claude's box (4 rows)",
+   "points": [
+    {
+     "screen": "w80x18-before",
+     "offset": 2458
+    },
+    {
+     "screen": "w80x18-line",
+     "offset": 3947
+    },
+    {
+     "screen": "w80x18-whole",
+     "offset": 4076
+    }
+   ]
+  },
+  {
+   "capture": "w58x40",
+   "columns": 58,
+   "rows": 40,
+   "note": "the QA pane's wrap (57 to 59 columns): the placeholder wraps, the box grows a row",
+   "points": [
+    {
+     "screen": "w58x40-before",
+     "offset": 2147
+    },
+    {
+     "screen": "w58x40-line",
+     "offset": 2786
+    },
+    {
+     "screen": "w58x40-whole",
+     "offset": 3469
+    }
+   ]
+  },
+  {
+   "capture": "w58x22",
+   "columns": 58,
+   "rows": 22,
+   "note": "58 columns by 22 rows: the whole write still fits Claude's box (6 rows)",
+   "points": [
+    {
+     "screen": "w58x22-before",
+     "offset": 1776
+    },
+    {
+     "screen": "w58x22-line",
+     "offset": 2415
+    },
+    {
+     "screen": "w58x22-whole",
+     "offset": 3098
+    }
+   ]
+  },
+  {
+   "capture": "w58x20",
+   "columns": 58,
+   "rows": 20,
+   "note": "a 2x2 grid cell: the box is capped at 5 rows, the first line scrolled out",
+   "points": [
+    {
+     "screen": "w58x20-before",
+     "offset": 2034
+    },
+    {
+     "screen": "w58x20-line",
+     "offset": 3507
+    },
+    {
+     "screen": "w58x20-whole",
+     "offset": 3903
+    }
+   ]
+  },
+  {
+   "capture": "w56x40",
+   "columns": 56,
+   "rows": 40,
+   "note": "56 columns: the placeholder fits the last line",
+   "points": [
+    {
+     "screen": "w56x40-before",
+     "offset": 2258
+    },
+    {
+     "screen": "w56x40-line",
+     "offset": 2908
+    },
+    {
+     "screen": "w56x40-whole",
+     "offset": 3037
+    }
+   ]
+  },
+  {
+   "capture": "w40x40",
+   "columns": 40,
+   "rows": 40,
+   "note": "40 columns",
+   "points": [
+    {
+     "screen": "w40x40-before",
+     "offset": 2159
+    },
+    {
+     "screen": "w40x40-line",
+     "offset": 2750
+    },
+    {
+     "screen": "w40x40-whole",
+     "offset": 3415
+    }
+   ]
+  },
+  {
+   "capture": "w40x12",
+   "columns": 40,
+   "rows": 12,
+   "note": "40x12: the box is capped at 3 rows",
+   "points": [
+    {
+     "screen": "w40x12-before",
+     "offset": 1018
+    },
+    {
+     "screen": "w40x12-line",
+     "offset": 1337
+    },
+    {
+     "screen": "w40x12-whole",
+     "offset": 1469
+    }
+   ]
+  },
+  {
+   "capture": "w30x40",
+   "columns": 30,
+   "rows": 40,
+   "note": "30 columns",
+   "points": [
+    {
+     "screen": "w30x40-before",
+     "offset": 3285
+    },
+    {
+     "screen": "w30x40-line",
+     "offset": 3882
+    },
+    {
+     "screen": "w30x40-whole",
+     "offset": 4516
+    }
+   ]
+  },
+  {
+   "capture": "w20x40",
+   "columns": 20,
+   "rows": 40,
+   "note": "20 columns: the box is capped at 15 rows, the top scrolled out",
+   "points": [
+    {
+     "screen": "w20x40-before",
+     "offset": 3452
+    },
+    {
+     "screen": "w20x40-line",
+     "offset": 4852
+    },
+    {
+     "screen": "w20x40-whole",
+     "offset": 5321
+    }
+   ]
+  },
+  {
+   "capture": "w58x9",
+   "columns": 58,
+   "rows": 9,
+   "note": "9 rows: Claude's frame is clipped, the caret row is off the screen",
+   "points": [
+    {
+     "screen": "w58x9-before",
+     "offset": 1016
+    },
+    {
+     "screen": "w58x9-line",
+     "offset": 1188
+    },
+    {
+     "screen": "w58x9-whole",
+     "offset": 1412
+    }
+   ]
+  },
+  {
+   "capture": "long-w58x24",
+   "columns": 58,
+   "rows": 24,
+   "note": "the longest preface the builder makes (60-character sender, 24-digit id): 7 rows, whole at 58x24",
+   "points": [
+    {
+     "screen": "long-w58x24-before",
+     "offset": 2169
+    },
+    {
+     "screen": "long-w58x24-line",
+     "offset": 2903
+    },
+    {
+     "screen": "long-w58x24-whole",
+     "offset": 3656
+    }
+   ],
+   "id": "A1B2C3D4E5F60718A1B2C3D4",
+   "sender": "claude·personal·opus with a very long session name - tests 2"
+  },
+  {
+   "capture": "draft-w56x40",
+   "columns": 56,
+   "rows": 40,
+   "note": "the owner typed 'my own note ' first",
+   "points": [
+    {
+     "screen": "draft-w56x40-before",
+     "offset": 2737
+    },
+    {
+     "screen": "draft-w56x40-line",
+     "offset": 3397
+    },
+    {
+     "screen": "draft-w56x40-whole",
+     "offset": 3526
+    }
+   ]
+  },
+  {
+   "capture": "other-paste-w56x40",
+   "columns": 56,
+   "rows": 40,
+   "note": "another 4-line paste sat in the box first",
+   "points": [
+    {
+     "screen": "other-paste-w56x40-before",
+     "offset": 2334
+    },
+    {
+     "screen": "other-paste-w56x40-line",
+     "offset": 3007
+    },
+    {
+     "screen": "other-paste-w56x40-whole",
+     "offset": 3667
+    }
+   ]
+  },
+  {
+   "capture": "leftover-w58x20",
+   "columns": 58,
+   "rows": 20,
+   "note": "review-paste, a 2x2 cell: `left` a clean delivery of id 1111222233334444 (its Enter never sent), `new` this fixture's write pasted after that leftover, `draft` the write after 'my own note '",
+   "points": [
+    {
+     "screen": "leftover-w58x20-left-before",
+     "offset": 3212
+    },
+    {
+     "screen": "leftover-w58x20-left-line",
+     "offset": 4687
+    },
+    {
+     "screen": "leftover-w58x20-left-whole",
+     "offset": 5083
+    },
+    {
+     "screen": "leftover-w58x20-new-before",
+     "offset": 5083
+    },
+    {
+     "screen": "leftover-w58x20-new-line",
+     "offset": 5398
+    },
+    {
+     "screen": "leftover-w58x20-new-whole",
+     "offset": 5550
+    },
+    {
+     "screen": "leftover-w58x20-cleared",
+     "offset": 6802
+    },
+    {
+     "screen": "leftover-w58x20-draft-before",
+     "offset": 7268
+    },
+    {
+     "screen": "leftover-w58x20-draft-line",
+     "offset": 8736
+    },
+    {
+     "screen": "leftover-w58x20-draft-whole",
+     "offset": 9087
+    }
+   ]
+  },
+  {
+   "capture": "leftover-w80x20",
+   "columns": 80,
+   "rows": 20,
+   "note": "review-paste, 80x20: `draft` the write after a draft, `left` a clean delivery of id 1111222233334444, `new` the write after that leftover",
+   "points": [
+    {
+     "screen": "leftover-w80x20-draft-before",
+     "offset": 3909
+    },
+    {
+     "screen": "leftover-w80x20-draft-line",
+     "offset": 4734
+    },
+    {
+     "screen": "leftover-w80x20-draft-whole",
+     "offset": 5206
+    },
+    {
+     "screen": "leftover-w80x20-cleared",
+     "offset": 5747
+    },
+    {
+     "screen": "leftover-w80x20-left-before",
+     "offset": 5747
+    },
+    {
+     "screen": "leftover-w80x20-left-line",
+     "offset": 6425
+    },
+    {
+     "screen": "leftover-w80x20-left-whole",
+     "offset": 6505
+    },
+    {
+     "screen": "leftover-w80x20-new-before",
+     "offset": 6505
+    },
+    {
+     "screen": "leftover-w80x20-new-line",
+     "offset": 7283
+    },
+    {
+     "screen": "leftover-w80x20-new-whole",
+     "offset": 7737
+    }
+   ]
+  },
+  {
+   "capture": "box-cases-w80x40",
+   "columns": 80,
+   "rows": 40,
+   "note": "review-paste, 80x40: `below` the owner's text on the row under the caret, `bullet` a draft ending in a row that is one mark, `after` the owner's text after the caret, `bang` shell mode",
+   "points": [
+    {
+     "screen": "box-cases-w80x40-below-setup",
+     "offset": 2979
+    },
+    {
+     "screen": "box-cases-w80x40-below-before",
+     "offset": 2979
+    },
+    {
+     "screen": "box-cases-w80x40-below-line",
+     "offset": 3657
+    },
+    {
+     "screen": "box-cases-w80x40-below-whole",
+     "offset": 3786
+    },
+    {
+     "screen": "box-cases-w80x40-cleared1",
+     "offset": 4319
+    },
+    {
+     "screen": "box-cases-w80x40-bullet-before",
+     "offset": 4721
+    },
+    {
+     "screen": "box-cases-w80x40-bullet-line",
+     "offset": 5424
+    },
+    {
+     "screen": "box-cases-w80x40-bullet-whole",
+     "offset": 5504
+    },
+    {
+     "screen": "box-cases-w80x40-cleared2",
+     "offset": 6049
+    },
+    {
+     "screen": "box-cases-w80x40-after-before",
+     "offset": 6440
+    },
+    {
+     "screen": "box-cases-w80x40-after-line",
+     "offset": 7130
+    },
+    {
+     "screen": "box-cases-w80x40-after-whole",
+     "offset": 7222
+    },
+    {
+     "screen": "box-cases-w80x40-cleared3",
+     "offset": 7755
+    },
+    {
+     "screen": "box-cases-w80x40-bang-typed",
+     "offset": 8434
+    },
+    {
+     "screen": "box-cases-w80x40-bang-before",
+     "offset": 8434
+    },
+    {
+     "screen": "box-cases-w80x40-bang-line",
+     "offset": 9110
+    },
+    {
+     "screen": "box-cases-w80x40-bang-whole",
+     "offset": 9190
+    }
+   ]
+  },
+  {
+   "capture": "rotation-w58x20",
+   "columns": 58,
+   "rows": 20,
+   "note": "review-paste, a 2x2 cell: `req` the rotation's handoff request (one line of 508 characters; the box shows its last 5 rows), `cont` its Continue line",
+   "points": [
+    {
+     "screen": "rotation-w58x20-req-before",
+     "offset": 2171
+    },
+    {
+     "screen": "rotation-w58x20-req-whole",
+     "offset": 3680
+    },
+    {
+     "screen": "rotation-w58x20-cleared",
+     "offset": 4979
+    },
+    {
+     "screen": "rotation-w58x20-cont-before",
+     "offset": 4979
+    },
+    {
+     "screen": "rotation-w58x20-cont-whole",
+     "offset": 5374
+    }
+   ]
+  },
+  {
+   "capture": "rotation-w80x20",
+   "columns": 80,
+   "rows": 20,
+   "note": "review-paste, 80x20: `req` the rotation's handoff request, `cont` its Continue line",
+   "points": [
+    {
+     "screen": "rotation-w80x20-req-before",
+     "offset": 2298
+    },
+    {
+     "screen": "rotation-w80x20-req-whole",
+     "offset": 3064
+    },
+    {
+     "screen": "rotation-w80x20-cleared",
+     "offset": 3649
+    },
+    {
+     "screen": "rotation-w80x20-cont-before",
+     "offset": 3649
+    },
+    {
+     "screen": "rotation-w80x20-cont-whole",
+     "offset": 4095
+    }
+   ]
+  },
+  {
+   "capture": "hidden-draft-w115x16",
+   "columns": 115,
+   "rows": 16,
+   "note": "review-paste, 115x16: `hidden` the write after a draft of two lines and a line break; Claude's 3-row box then shows exactly the write, the draft scrolled out above it",
+   "points": [
+    {
+     "screen": "hidden-draft-w115x16-draft-typed",
+     "offset": 3386
+    },
+    {
+     "screen": "hidden-draft-w115x16-hidden-before",
+     "offset": 3386
+    },
+    {
+     "screen": "hidden-draft-w115x16-hidden-line",
+     "offset": 3800
+    },
+    {
+     "screen": "hidden-draft-w115x16-hidden-whole",
+     "offset": 3929
+    }
+   ]
+  },
+  {
+   "capture": "named-w80x40",
+   "columns": 80,
+   "rows": 40,
+   "note": "review-paste, a named session (`--name`, the name made up and replaced at equal length): Claude writes the name into the box's top rule; `named` a clean delivery",
+   "points": [
+    {
+     "screen": "named-w80x40-named-idle",
+     "offset": 2273
+    },
+    {
+     "screen": "named-w80x40-named-before",
+     "offset": 2273
+    },
+    {
+     "screen": "named-w80x40-named-line",
+     "offset": 2938
+    },
+    {
+     "screen": "named-w80x40-named-whole",
+     "offset": 3067
+    }
+   ]
+  }
+ ]
+}

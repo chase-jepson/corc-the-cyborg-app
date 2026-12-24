@@ -1,0 +1,23 @@
+{
+ "note": "Codex 0.164.0 PTY output of overlay-o-1793602991, 120x40 unless a screen says otherwise, lane-cx1 zero-spend capture (2026-11-02), the real TUI and a local stand-in. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/cx1-0164-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "o-O1-exec-overlay",
+   "offset": 17939
+  },
+  {
+   "screen": "o-O2-patch-overlay",
+   "offset": 24796
+  },
+  {
+   "screen": "o-O3-mcptool-overlay",
+   "offset": 34357
+  },
+  {
+   "screen": "o-O3-mcptool-after-key",
+   "offset": 43376
+  }
+ ]
+}

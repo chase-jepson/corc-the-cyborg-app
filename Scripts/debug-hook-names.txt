@@ -1,0 +1,38 @@
+# What only Debug code may name: the V1 test hooks (Debug ▸ Simulate …, --commandos-rotation-percent).
+# DebugHooksSourceTests checks the sources against this list; check-debug-hooks.sh checks a built app
+# (install.sh's Release build). One name per line; blank lines and lines starting with # are skipped.
+# The source spellings (.simulate( and func simulate() never appear in a binary; the type, symbol and
+# argument names do in a Debug build.
+SignalSimulation
+RotationThresholdOverride
+DebugSimulationCommands
+.simulate(
+func simulate(
+debugThresholds
+commandos-rotation-percent
+# lane-prec's Debug PTY tap (--commandos-debug-pty-tap): AgentSignalsCore's PtyTap, the App's PtyTaps, the
+# PTY session's write observer and the injection runner's look tap.
+PtyTap
+setWriteObserver
+lookTap
+commandos-debug-pty-tap
+# M1: the Corc web host's Debug-only CPU probe (a private WebKit property).
+_webProcessIdentifier
+debugWebContentProcessIdentifier
+# RN2: the data-folder rehearsal's Debug-only flags and their types (CommandOSShell's DataFolderRehearsal.swift,
+# plan §4.2). A Release launch refuses every --corc- flag without naming one.
+corc-migration-root
+corc-defaults-suite
+DataFolderRehearsalFlags
+DataFolderLaunchProblem
+# U2: the asks bubble's sample asks (Debug ▸ Show Corc's Sample Asks; App/Sources/Corc/Bubble/CorcAskSimulation.swift).
+CorcAskSimulation
+showsSampleAsks
+# CX0: the Codex test home's Debug-only flag and its types (OrchestrationCore's Debug/CodexTestHomeFlag.swift, Codex
+# automation plan A9). A Release launch refuses every --corc- flag; the field AgentToolchain.codexTestHome is nil there.
+corc-codex-home
+CodexTestHomeFlag
+CodexTestHomeProblem
+# CX0 review LOW-7: the check before each child (CommandOSShell's ChildStartCheck.swift, the App's install).
+ChildStartCheck
+installCodexTestHomeCheck

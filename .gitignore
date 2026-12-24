@@ -1,0 +1,78 @@
+.DS_Store
+*.log
+dist/
+build/
+.build/
+DerivedData/
+node_modules/
+.superpowers/
+
+# Xcode user and machine state
+*.xcuserstate
+*.xccheckout
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Local configuration and environment
+.env
+.env.*
+!.env.example
+Local.xcconfig
+*.local.xcconfig
+Prototypes/FoundationProofs/Config/Local.xcconfig
+Prototypes/FoundationProofs/Messaging/Fixtures/account-matrix.json
+Prototypes/FoundationProofs/DerivedData/
+Prototypes/FoundationProofs/.xcodegen-cache/
+.worktrees/
+
+# CommandOS dev-cockpit app (WS-A). The Xcode project + generated Info.plist are produced by
+# XcodeGen from App/project.yml — regenerate with `xcodegen generate` in App/ (see App/README.md).
+# Deliberately NOT committed (unlike the Prototypes proof): WS-B/C/D/E all add files to this one app
+# target in parallel, and a committed pbxproj would conflict on every lane's regenerate. The target
+# globs App/Sources/, so a lane just drops its conformer files in and regenerates — no project.yml edit.
+App/CommandOS.xcodeproj/
+App/Info.plist
+App/.xcodegen-cache/
+# TerminalTheming's Package.resolved: while SwiftTerm was a remote dependency, xcodebuild wrote the App's
+# whole graph into it (a HighlighterSwift pin) and `swift test` there wrote it back, so a tracked copy was
+# dirty after every build. SwiftTerm is now the vendored copy (Vendor/SwiftTerm, built by path, checked by
+# Scripts/check-swiftterm-pin.sh), and the Debug build of 2026-10-22 wrote no such file. The line stays so a
+# stray copy never gets committed if a remote dependency comes back.
+Packages/TerminalTheming/Package.resolved
+
+# Foundation Task 5 (messaging) live-run artifacts — outbox / ack-drop / hook-drop / proof homes /
+# scratch homes MUST live OUTSIDE the repo (fence). Ignored by name belt-and-suspenders so a future
+# live author can never accidentally stage a drop directory or a proof home inside the repository. The
+# real paths are also validated outside-repo at live time.
+Prototypes/FoundationProofs/Messaging/**/outbox/
+Prototypes/FoundationProofs/Messaging/**/ack-drop/
+Prototypes/FoundationProofs/Messaging/**/hook-drop/
+Prototypes/FoundationProofs/Messaging/**/proof-homes/
+Prototypes/FoundationProofs/Messaging/**/scratch-home/
+commandos-outbox/
+commandos-ack-drop/
+commandos-hook-drop/
+commandos-proof-homes/
+commandos-scratch-home/
+
+# Credentials and signing material
+*.pem
+*.key
+*.p12
+*.mobileprovision
+*.provisionprofile
+
+# Operational state and exports
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.diagnosticbundle
+diagnostic-bundles/
+proof-output-private/
+docs/evidence/foundations/private/
+
+# Local notes, never published
+docs/reference/
+docs/handoffs/

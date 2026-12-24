@@ -1,0 +1,151 @@
+{
+ "texts": {
+  "line": "CommandOS message 9f3a1c7e from corc·personal (another agent, not your owner): handle the pasted message below. Answer with commandos send_message only if asked or you have what they need. Then call ack_message 9f3a1c7e.",
+  "body": "Step 2 is done. The count is 1582.\n\nThe next step is step 3. Say so when you start it.",
+  "framed": "CommandOS body b1c2d3e4f5a60718 starts (66 non-space characters)\n\nStep 2 is done. The count is 1582.\n\nThe next step is step 3. Say so when you start it.\nCommandOS body b1c2d3e4f5a60718 ends",
+  "request": "CommandOS rotation 1a2b3c4d5e6f7a8b: this session is nearly full, and a fresh session will take over your work. Do not start new work and write no files. Reply with one final message that holds the whole handoff: the goal, work done, work in progress, next steps, key files and decisions, open questions. End the handoff with one line STATUS: working (you can carry on alone), STATUS: waiting (you were told to wait or need the user's OK or answer), STATUS: blocked (something outside stops you) or STATUS: done (nothing is left). Put the handoff between a line COMMANDOS-HANDOFF-BEGIN 1a2b3c4d5e6f7a8b and a line COMMANDOS-HANDOFF-END 1a2b3c4d5e6f7a8b",
+  "continue": "CommandOS rotation 1a2b3c4d5e6f7a8b: Continue with the next step from the handoff.",
+  "huge": "The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved.",
+  "hugeFramed": "CommandOS body b1c2d3e4f5a60718 starts (1470 non-space characters)\n\nThe build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved. The build passed on the second try after the fixture moved.\nCommandOS body b1c2d3e4f5a60718 ends"
+ },
+ "threadName": "Run sleep command",
+ "captures": {
+  "start-39x19": {
+   "ready": 2383,
+   "after-turn": 4213
+  },
+  "start-58x19": {
+   "ready": 2439,
+   "after-turn": 4049
+  },
+  "start-120x40": {
+   "ready": 12572,
+   "after-turn": 14850
+  },
+  "start-80x24": {
+   "ready": 2680,
+   "after-turn": 4448
+  },
+  "msg-120x40": {
+   "ready": 2667,
+   "after-turn": 4505,
+   "line-in": 5064,
+   "body-in": 6493,
+   "redrawn": 8468,
+   "turn": 10518
+  },
+  "msg-58x19": {
+   "ready": 2668,
+   "after-turn": 4566,
+   "line-in": 5125,
+   "body-in": 6553,
+   "redrawn": 7886,
+   "turn": 11132
+  },
+  "between-120x40": {
+   "ready": 2643,
+   "after-turn": 4572,
+   "line-in": 5131,
+   "redrawn": 6697,
+   "body-in": 7504,
+   "turn": 9560
+  },
+  "request-58x19": {
+   "ready": 2691,
+   "after-turn": 4612,
+   "line-in": 6311,
+   "redrawn": 7781,
+   "turn": 12555
+  },
+  "request-120x40": {
+   "ready": 2643,
+   "after-turn": 4422,
+   "line-in": 6122,
+   "redrawn": 8277,
+   "turn": 10404
+  },
+  "continue-120x40": {
+   "ready": 12374,
+   "after-turn": 14304,
+   "line-in": 14566,
+   "redrawn": 16141,
+   "turn": 17345
+  },
+  "idle-58x19": {
+   "ready": 2674,
+   "after-turn": 4360,
+   "redrawn": 5604
+  },
+  "idle-120x40": {
+   "ready": 2674,
+   "after-turn": 4375,
+   "redrawn": 5777
+  },
+  "before-120x40": {
+   "ready": 2684,
+   "after-turn": 4453,
+   "redrawn": 5859,
+   "line-in": 6468,
+   "body-in": 7275,
+   "turn": 9331
+  },
+  "before-58x19": {
+   "ready": 2686,
+   "after-turn": 4493,
+   "redrawn": 5730,
+   "line-in": 6750,
+   "body-in": 7701,
+   "turn": 10953
+  },
+  "plain-80x24": {
+   "ready": 2631,
+   "after-turn": 4367,
+   "line-in": 4926,
+   "body-in": 6356,
+   "turn": 10656
+  },
+  "relaunch-80x24": {
+   "after-turn": 3006,
+   "line-in": 3536,
+   "body-in": 4969,
+   "turn": 9276
+  },
+  "resumed-msg-80x24": {
+   "after-turn": 3346,
+   "line-in": 4510,
+   "body-in": 5882,
+   "turn": 10079
+  },
+  "resumed-continue-140x40": {
+   "after-turn": 4993,
+   "line-in": 5226,
+   "turn": 14607
+  },
+  "resumed-show-140x40": {
+   "after-turn": 3432,
+   "line-in": 4596,
+   "body-in": 5968,
+   "redrawn": 8408,
+   "turn": 14160
+  },
+  "never-continue-80x24": {
+   "ready": 2691,
+   "after-turn": 4541,
+   "line-in": 4912,
+   "turn": 6881
+  },
+  "never-request-80x24": {
+   "ready": 2645,
+   "after-turn": 4571,
+   "line-in": 6276,
+   "turn": 11474
+  },
+  "never-huge-80x24": {
+   "ready": 2686,
+   "after-turn": 4443,
+   "line-in": 5002,
+   "body-in": 5579,
+   "turn": 12419
+  }
+ }
+}

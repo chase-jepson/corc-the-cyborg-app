@@ -1,0 +1,85 @@
+{
+ "purpose": "CORC list, not an audit pin: the locked model catalog for Corc's Codex leg (step 6 plan §4.5, §4.5b) on codex-cli 0.164.0. K1 pins it in CorcCodexToolList.pinned (CorcAnswerCore). It never goes into the audit's CodexToolList.pinned.",
+ "ruling": "Chase 2026-10-26: \"Codex model, version-checked\" (plan §2.1, review MUST-1); the tool lock itself is R29 (Chase, 2026-10-03).",
+ "codex_version": "codex-cli 0.164.0",
+ "source": {
+  "command": "codex debug models --bundled",
+  "how": "Scripts/codex-tool-list.sh derive /opt/homebrew/bin/codex <scratch> (main d8842a4e): env -i with PATH=/usr/bin:/bin and a scratch HOME and CODEX_HOME; no sign-in, no config, no model; exit 0, empty stderr. A second run with every proxy variable pointed at a refusing local proxy logged no request and gave the same bytes.",
+  "format": "one line of compact JSON, then a newline: {\"models\": [...]}, 11 models",
+  "bytes": 658607,
+  "sha256": "69af12f94a39dabd1a1ded8f5257b4884d2118902ea2b5b9cffbf4a1925dfa65"
+ },
+ "locked": {
+  "file": "codex-cli-0.164.0.json (this folder)",
+  "bytes": 658531,
+  "sha256": "c6bc0f7a5a8a20d58d0048c5e219bc6307a274090102d6b8a41f7d2b9862d57c"
+ },
+ "check": "Scripts/codex-tool-list.sh check source.json codex-cli-0.164.0.json exits 0: every model has both fields null, and putting models_before back gives source.json byte for byte.",
+ "transform": "tool_mode and multi_agent_version set to null on every model (the script's lock step, jq -c); nothing else changes. On gpt-5.5 the source leaves both keys out; the lock adds them, null, at the end of that model.",
+ "models_before": [
+  {
+   "slug": "gpt-6-astra",
+   "tool_mode": "code_mode_only",
+   "multi_agent_version": "v2"
+  },
+  {
+   "slug": "gpt-6.1-sol",
+   "tool_mode": "code_mode_only",
+   "multi_agent_version": "v2"
+  },
+  {
+   "slug": "gpt-6-sol",
+   "tool_mode": "code_mode_only",
+   "multi_agent_version": "v2"
+  },
+  {
+   "slug": "gpt-6-luna",
+   "tool_mode": "code_mode_only",
+   "multi_agent_version": "v2"
+  },
+  {
+   "slug": "gpt-5.6-sol",
+   "tool_mode": "code_mode_only",
+   "multi_agent_version": "v2"
+  },
+  {
+   "slug": "gpt-5.6-terra",
+   "tool_mode": "code_mode_only",
+   "multi_agent_version": "v2"
+  },
+  {
+   "slug": "gpt-5.6-luna",
+   "tool_mode": "code_mode_only",
+   "multi_agent_version": "v1"
+  },
+  {
+   "slug": "gpt-daybreak-blue-latest",
+   "tool_mode": "code_mode_only",
+   "multi_agent_version": "v2"
+  },
+  {
+   "slug": "gpt-daybreak-red-latest",
+   "tool_mode": "code_mode_only",
+   "multi_agent_version": "v2"
+  },
+  {
+   "slug": "gpt-5.5",
+   "tool_mode": "(absent)",
+   "multi_agent_version": "(absent)"
+  },
+  {
+   "slug": "codex-auto-review",
+   "tool_mode": "code_mode_only",
+   "multi_agent_version": "v1"
+  }
+ ],
+ "fields_vs_0_157_1": "The same 42 model field names (the union over all models) as the 0.157.1 source. Models: gpt-6.1-sol is new; gpt-5.4 is gone.",
+ "provenance": {
+  "evidence": "docs/evidence/corc-headless-probe-2026-10-26.md (rows X1-X19)",
+  "argv_proved": "Corc's fenced argv (the audit argv + --skip-git-repo-check, -m gpt-6-luna, model_reasoning_effort=\"low\", this list): 4 live plain questions passed (no unrecognized setting, no banned, collaboration or shell item, one process, no rollout, owner files untouched); the stand-in request offered no code mode and no collaboration tool.",
+  "models_proved": [
+   "gpt-6-luna"
+  ],
+  "not_proved": "Any model other than gpt-6-luna on this list; an audit run on 0.164.0."
+ }
+}

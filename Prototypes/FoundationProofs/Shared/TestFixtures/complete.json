@@ -1,0 +1,33 @@
+{
+  "result": {
+    "proofID": "foundation-harness",
+    "revision": "1",
+    "sourceRevision": "0000000000000000000000000000000000000000",
+    "startedAt": "2026-01-01T00:00:00Z",
+    "finishedAt": "2026-01-01T00:00:01Z",
+    "verdict": "accepted",
+    "toolVersions": {
+      "swift": "fixture-version"
+    },
+    "requirementIDs": [
+      "PB-1"
+    ],
+    "assertions": [
+      {
+        "name": "fixture assertion",
+        "passed": true,
+        "evidenceSHA256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    ],
+    "negativeControl": {
+      "name": "fixture negative control",
+      "passed": true,
+      "evidenceSHA256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "constraints": [],
+    "blockedReason": null
+  },
+  "artifactHashes": {
+    "synthetic-artifact.txt": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+  }
+}

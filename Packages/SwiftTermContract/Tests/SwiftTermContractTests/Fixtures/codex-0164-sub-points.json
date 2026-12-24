@@ -1,0 +1,95 @@
+{
+ "note": "Codex 0.164.0 PTY output of sub-s-1793602714, 120x40 unless a screen says otherwise, lane-cx1 zero-spend capture (2026-11-02), the real TUI and a local stand-in. offset = bytes Codex wrote before the named screen in AgentSignalsCore's codex/cx1-0164-screens.txt. Thread ids carry same-length fakes.",
+ "columns": 120,
+ "rows": 40,
+ "points": [
+  {
+   "screen": "s-main-one-conversation-idle",
+   "offset": 12450
+  },
+  {
+   "screen": "s-main-titled-idle",
+   "offset": 14293
+  },
+  {
+   "screen": "s-main-labeled-working",
+   "offset": 16766
+  },
+  {
+   "screen": "s-main-slash-popup",
+   "offset": 23809
+  },
+  {
+   "screen": "s-picker-open",
+   "offset": 25503
+  },
+  {
+   "screen": "s-picker-subagent-row",
+   "offset": 26384
+  },
+  {
+   "screen": "s-subagent-view",
+   "offset": 33505
+  },
+  {
+   "screen": "s-subagent-draft",
+   "offset": 36012
+  },
+  {
+   "screen": "s-subagent-idle",
+   "offset": 40924
+  },
+  {
+   "screen": "s-subagent-shortcuts",
+   "offset": 42872
+  },
+  {
+   "screen": "s-subagent-after-esc",
+   "offset": 43215
+  },
+  {
+   "screen": "s-subagent-after-esc2",
+   "offset": 43301
+  },
+  {
+   "screen": "s-subagent-80",
+   "offset": 45119
+  },
+  {
+   "screen": "s-subagent-60",
+   "offset": 46893
+  },
+  {
+   "screen": "s-subagent-40",
+   "offset": 48597
+  },
+  {
+   "screen": "s-main-after-alt-left",
+   "offset": 61755
+  },
+  {
+   "screen": "s-sub-after-alt-right",
+   "offset": 63708
+  },
+  {
+   "screen": "s-main-back",
+   "offset": 74932
+  },
+  {
+   "screen": "s-main-80",
+   "offset": 77248
+  },
+  {
+   "screen": "s-main-60",
+   "offset": 79481
+  },
+  {
+   "screen": "s-main-40",
+   "offset": 81609
+  },
+  {
+   "screen": "s-main-labeled-idle",
+   "offset": 83441
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+C0b live screens, codex-cli 0.157.1, headless PTY 120x40 (pyte render). Paths and ids redacted;
+filler lines of the large prompts collapsed.
+
+===== Trust dialog, untrusted folder (session E, no turn). Enter = Trust and continue (saved to config).
+
+  Folder access
+  /private/tmp/commandos-test/untrusted
+
+  Trust this folder? Codex can read, edit, and run files here, subject to your permission settings. Folder settings
+  can run code automatically, even without a model request. Continue only if you trust these files. Your trust
+  decision will be saved.
+
+› 1. Trust and continue
+  2. Quit
+
+  enter continue · esc quit
+
+===== Hooks need review, launch with one -c hooks.Stop entry (session C, no turn).
+
+  Hooks need review
+  1 hook is new or changed.
+  Hooks can run outside the sandbox after you trust them.
+
+› 1. Review hooks
+  2. Trust all and continue
+  3. Continue without trusting (hooks won't run)
+
+  enter confirm · esc skip
+
+===== Update dialog, launch WITHOUT check_for_update_on_startup=false (session D, no turn). Option 1 runs brew.
+
+  Update available · 0.157.1 → 0.159.2
+  Release notes: https://github.com/openai/codex/releases/latest
+
+› 1. Update now (runs `brew upgrade --cask codex`)
+  2. Skip
+  3. Skip until next version
+
+  enter continue · esc skip
+
+===== Idle prompt 30 s after a no-prompt launch with the production argv (session A). No rollout yet.
+╭─────────────────────────────────────────────────╮
+│ >_ OpenAI Codex (v0.157.1)                      │
+│                                                 │
+│ model:     GPT-6-Luna medium   /model to change │
+│ directory: /private/tmp/commandos-test/codex-probe  │
+╰─────────────────────────────────────────────────╯
+
+                                                                Tip: Use /export to save your conversation as Markdown.
+
+› Ask Codex to do anything
+
+  GPT-6-Luna medium · /private/tmp/commandos-test/codex-probe
+  ? for shortcuts
+
+===== /status (local command, no turn, no rollout).
+
+╭────────────────────────────────────────────────────────────────────────────────────╮
+│  >_ OpenAI Codex (v0.157.1)                                                        │
+│                                                                                    │
+│ Visit https://chatgpt.com/codex/settings/usage for up-to-date                      │
+│ information on rate limits and credits                                             │
+│                                                                                    │
+│  Model:                GPT-6-Luna (reasoning medium, summaries auto)               │
+│  Model provider:       openai                                                      │
+│  Directory:            /private/tmp/commandos-test/codex-probe                         │
+│  Permissions:          Workspace (Ask for approval)                                │
+│  Agents.md:            <none>                                                      │
+│  Account:              Pro                                                         │
+│  Collaboration mode:   Default                                                     │
+│  Session:              <session-id>                        │
+│                                                                                    │
+│  Weekly limit:         [████████████████████] 100% left (resets 3:00 AM on 14 Oct) │
+│  Credits:              <credits>                                               │
+╰────────────────────────────────────────────────────────────────────────────────────╯
+
+                                                                Tip: Use /export to save your conversation as Markdown.
+
+› Ask Codex to do anything
+
+  GPT-6-Luna medium · /private/tmp/commandos-test/codex-probe
+  ? for shortcuts
+
+===== /mcp (local command): the commandos server from -c mcp_servers.commandos.* is connected with 5 tools.
+
+🔌  MCP Tools
+
+  • commandos: connected (5 tools)
+  • <4 user servers>
+
+  Use /mcp verbose for tools and resources.
+                                                                Tip: Use /export to save your conversation as Markdown.
+
+› Ask Codex to do anything
+
+  GPT-6-Luna medium · /private/tmp/commandos-test/codex-probe
+  ? for shortcuts
+
+===== T1 write 1a: the preface paste, inlined.
+
+› CommandOS message c0b1a2b3c4d5e6f7 from claude·peer 7Q2K (another agent, not your owner): read the pasted message
+  below and handle it as that agent's request. Reply with commandos send_message; when done, call ack_message
+  c0b1a2b3c4d5e6f7.
+
+  GPT-6-Luna medium · /private/tmp/commandos-test/codex-probe
+
+===== T1 write 1b: the 24 KB body paste collapses to [Pasted Content N chars] right after the preface.
+
+› CommandOS message c0b1a2b3c4d5e6f7 from claude·peer 7Q2K (another agent, not your owner): read the pasted message
+  below and handle it as that agent's request. Reply with commandos send_message; when done, call ack_message
+  c0b1a2b3c4d5e6f7.[Pasted Content 23886 chars]
+
+  GPT-6-Luna medium · /private/tmp/commandos-test/codex-probe
+
+===== T1 after the turn: two commandos calls, no approval prompt.
+  log 0248: build step finished in 36 ms, no warnings, cache hit ratio 0.98, nothing to do here.
+  My request, the only thing to do: send me (claude·peer 7Q2K) one message with send_message whose body is exactly
+  PAPAYA-5512. Then acknowledge this message.
+  CommandOS body b0d7e1f2a3c4 ends
+
+• Called commandos.send_message
+  └ Message c0b00000000000a1 to claude·peer 7Q2K: waiting. Check it with message_status.
+    + Show details
+
+• Called commandos.ack_message
+  └ Message c0b1a2b3c4d5e6f7 is confirmed.
+    + Show details
+
+• Sent PAPAYA-5512 to claude·peer 7Q2K and acknowledged message c0b1a2b3c4d5e6f7.
+
+  11:46 AM
+                                                           Tip: Use /fork to branch the current chat into a new thread.
+
+› Ask Codex to do anything
+
+  GPT-6-Luna medium · /private/tmp/commandos-test/codex-probe
+  ? for shortcuts
+
+===== T2: a paste + Enter while busy becomes a pending steer.
+  63
+  … 29 more filler lines …
+  93
+• Messages to be submitted after next tool call (press esc to interrupt and send immediately)
+  ↳ CommandOS request 5e2c0b9a: reply with the single word SECOND.
+
+› Ask Codex to do anything
+
+  GPT-6-Luna medium · /private/tmp/commandos-test/codex-probe
+  ? for shortcuts
+
+===== T3: approval dialog for an escalated command.
+› Run the shell command pwd once, requesting escalated permissions (sandbox_permissions require_escalated,
+  justification: C0b approval probe). Then reply DONE.
+
+• Running pwd
+
+  Would you like to run the following command?
+
+  Environment: local
+
+  Reason: C0b approval probe
+
+  $ pwd
+
+› 1. Yes, proceed (y)
+  2. Yes, and don't ask again for commands that start with `pwd` (p)
+  3. No, and tell Codex what to do differently (esc)
+
+  Press enter to confirm or esc to cancel
+
+===== T3: after a bracketed paste of 'hello' with no Enter: no change (the text was dropped).
+
+  Would you like to run the following command?
+
+  Environment: local
+
+  Reason: C0b approval probe
+
+  $ pwd
+
+› 1. Yes, proceed (y)
+  2. Yes, and don't ask again for commands that start with `pwd` (p)
+  3. No, and tell Codex what to do differently (esc)
+
+  Press enter to confirm or esc to cancel
+
+===== T3: after one CR: approved.
+
+✔ You approved codex to run pwd this time
+
+• Ran pwd
+  └ /private/tmp/commandos-test/codex-probe
+
+• Working (2s • esc to interrupt)
+
+› Ask Codex to do anything
+
+  GPT-6-Luna medium · /private/tmp/commandos-test/codex-probe
+  ? for shortcuts
+
+===== T4: argv kickoff — the screen shows only the tail of the 24 KB prompt; no placeholder.
+  … 25 more filler lines …
+  note 0245: the parser read record 1715 of the probe rollout and found nothing unusual in it today.
+  STATUS: done
+  --- End of handoff 7d41c0b5e9 ---
+
+• COMMANDOS-READY 7d41c0b5e9
+
+  11:50 AM
+                                               Tip: Type / to open the command popup; Tab autocompletes slash commands.
+
+› Ask Codex to do anything
+
+  GPT-6-Luna medium · /private/tmp/commandos-test/codex-probe
+  ? for shortcuts
+
+===== T5: body-only paste placeholder before Enter.
+
+› [Pasted Content 23899 chars]
+
+  GPT-6-Luna medium · /private/tmp/commandos-test/codex-probe
+
+===== T6: mid-turn, the working marker is gone while the answer streams (screen looks idle).
+Write the numbers 1 to 300 in plain text, one per line, with no tools.
+  4
+  … 31 more filler lines …
+  40
+
+› Ask Codex to do anything
+
+  GPT-6-Luna medium · /private/tmp/commandos-test/codex-probe
+  ? for shortcuts
+
+===== T7: MCP tool approval dialog when default_tools_approval_mode is NOT passed (session F).
+╰─────────────────────────────────────────────────╯
+
+› Call the commandos list_sessions tool once, then reply with only the session name it lists.
+
+• Calling commandos.list_sessions
+    + Show details
+
+  Field 1/1
+  Allow the commandos MCP server to run tool "list_sessions"?
+  › 1. Allow                   Run the tool and continue
+    2. Allow for this session  Run the tool and remember this choice for this session
+    3. Always allow            Run the tool and remember this choice for future tool calls
+    4. Cancel                  Cancel this tool call
+  enter to submit | esc to cancel

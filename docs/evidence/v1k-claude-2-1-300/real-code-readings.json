@@ -1,0 +1,512 @@
+{
+ "note": "Main 54792da3: each hook stdin through ClaudeHookProjection -> SignalSpoolReader; each status line through StatusLineProjection; the transcripts through ClaudeTranscriptParser -> ClaudeTurnAssembler; K4 bytes and D2 (PromptRecordCheck) from the UPS and from the transcript record; main's stream echo (PasteEcho over TerminalModeTracker) on the K7 captures. A throwaway test, not committed.",
+ "hooks": [
+  {
+   "event": "SessionStart",
+   "file": "cron",
+   "kind": "sessionStart(AgentSignalsCore.SessionStartSource.startup)",
+   "missing": [],
+   "signal": "sessionStarted(AgentSignalsCore.SessionStartSource.startup)"
+  },
+  {
+   "event": "UserPromptSubmit",
+   "file": "cron",
+   "kind": "userPromptSubmit(markers: [])",
+   "missing": [],
+   "signal": "promptSubmitted(promptID: Optional(\"00000000-0000-4000-8000-000000000014\"), markers: [])"
+  },
+  {
+   "event": "StopFailure",
+   "file": "cron",
+   "kind": "stopFailure(AgentSignalsCore.TurnFailure(error: \"authentication_failed\", kind: AgentSignalsCore.TurnFailure.Kind.other))",
+   "missing": [],
+   "signal": "turnFailed(AgentSignalsCore.TurnFailure(error: \"authentication_failed\", kind: AgentSignalsCore.TurnFailure.Kind.other))"
+  },
+  {
+   "event": "SessionEnd",
+   "file": "cron",
+   "kind": "sessionEnd(reason: Optional(\"other\"))",
+   "missing": [],
+   "signal": "sessionEnded(reason: Optional(\"other\"))"
+  },
+  {
+   "event": "SessionStart",
+   "file": "iso-main",
+   "kind": "sessionStart(AgentSignalsCore.SessionStartSource.startup)",
+   "missing": [],
+   "signal": "sessionStarted(AgentSignalsCore.SessionStartSource.startup)"
+  },
+  {
+   "event": "UserPromptSubmit",
+   "file": "iso-main",
+   "kind": "userPromptSubmit(markers: [])",
+   "missing": [],
+   "signal": "promptSubmitted(promptID: Optional(\"00000000-0000-4000-8000-000000000009\"), markers: [])"
+  },
+  {
+   "event": "StopFailure",
+   "file": "iso-main",
+   "kind": "stopFailure(AgentSignalsCore.TurnFailure(error: \"authentication_failed\", kind: AgentSignalsCore.TurnFailure.Kind.other))",
+   "missing": [],
+   "signal": "turnFailed(AgentSignalsCore.TurnFailure(error: \"authentication_failed\", kind: AgentSignalsCore.TurnFailure.Kind.other))"
+  },
+  {
+   "event": "Notification",
+   "file": "iso-main",
+   "kind": "notification(AgentSignalsCore.AgentNotice.idlePrompt)",
+   "missing": [],
+   "signal": "notice(AgentSignalsCore.AgentNotice.idlePrompt)"
+  },
+  {
+   "event": "SessionEnd",
+   "file": "iso-main",
+   "kind": "sessionEnd(reason: Optional(\"clear\"))",
+   "missing": [],
+   "signal": "sessionEnded(reason: Optional(\"clear\"))"
+  },
+  {
+   "event": "SessionStart",
+   "file": "iso-main",
+   "kind": "sessionStart(AgentSignalsCore.SessionStartSource.clear)",
+   "missing": [],
+   "signal": "sessionStarted(AgentSignalsCore.SessionStartSource.clear)"
+  },
+  {
+   "event": "SessionEnd",
+   "file": "iso-main",
+   "kind": "sessionEnd(reason: Optional(\"prompt_input_exit\"))",
+   "missing": [],
+   "signal": "sessionEnded(reason: Optional(\"prompt_input_exit\"))"
+  },
+  {
+   "event": "SessionStart",
+   "file": "live",
+   "kind": "sessionStart(AgentSignalsCore.SessionStartSource.startup)",
+   "missing": [],
+   "signal": "sessionStarted(AgentSignalsCore.SessionStartSource.startup)"
+  },
+  {
+   "event": "UserPromptSubmit",
+   "file": "live",
+   "kind": "userPromptSubmit(markers: [])",
+   "missing": [],
+   "signal": "promptSubmitted(promptID: Optional(\"00000000-0000-4000-8000-000000000002\"), markers: [])"
+  },
+  {
+   "event": "PreToolUse",
+   "file": "live",
+   "kind": "preToolUse(tool: Optional(\"ToolSearch\"))",
+   "missing": [],
+   "signal": "toolStarted(name: Optional(\"ToolSearch\"))"
+  },
+  {
+   "event": "PostToolUse",
+   "file": "live",
+   "kind": "postToolUse(tool: Optional(\"ToolSearch\"))",
+   "missing": [],
+   "signal": "toolFinished(name: Optional(\"ToolSearch\"))"
+  },
+  {
+   "event": "PreToolUse",
+   "file": "live",
+   "kind": "preToolUse(tool: Optional(\"mcp__v1probe__ping\"))",
+   "missing": [],
+   "signal": "toolStarted(name: Optional(\"mcp__v1probe__ping\"))"
+  },
+  {
+   "event": "PostToolUse",
+   "file": "live",
+   "kind": "postToolUse(tool: Optional(\"mcp__v1probe__ping\"))",
+   "missing": [],
+   "signal": "toolFinished(name: Optional(\"mcp__v1probe__ping\"))"
+  },
+  {
+   "event": "PreToolUse",
+   "file": "live",
+   "kind": "preToolUse(tool: Optional(\"Bash\"))",
+   "missing": [],
+   "signal": "toolStarted(name: Optional(\"Bash\"))"
+  },
+  {
+   "event": "PreToolUse",
+   "file": "live",
+   "kind": "preToolUse(tool: Optional(\"Bash\"))",
+   "missing": [],
+   "signal": "toolStarted(name: Optional(\"Bash\"))"
+  },
+  {
+   "event": "PostToolUse",
+   "file": "live",
+   "kind": "postToolUse(tool: Optional(\"Bash\"))",
+   "missing": [],
+   "signal": "toolFinished(name: Optional(\"Bash\"))"
+  },
+  {
+   "event": "PreToolUse",
+   "file": "live",
+   "kind": "preToolUse(tool: Optional(\"Bash\"))",
+   "missing": [],
+   "signal": "toolStarted(name: Optional(\"Bash\"))"
+  },
+  {
+   "event": "PostToolUse",
+   "file": "live",
+   "kind": "postToolUse(tool: Optional(\"Bash\"))",
+   "missing": [],
+   "signal": "toolFinished(name: Optional(\"Bash\"))"
+  },
+  {
+   "event": "PreToolUse",
+   "file": "live",
+   "kind": "preToolUse(tool: Optional(\"Bash\"))",
+   "missing": [],
+   "signal": "toolStarted(name: Optional(\"Bash\"))"
+  },
+  {
+   "event": "UserPromptSubmit",
+   "file": "live",
+   "kind": "userPromptSubmit(markers: [])",
+   "missing": [],
+   "signal": "promptSubmitted(promptID: Optional(\"00000000-0000-4000-8000-000000000002\"), markers: [])"
+  },
+  {
+   "event": "PostToolUse",
+   "file": "live",
+   "kind": "postToolUse(tool: Optional(\"Bash\"))",
+   "missing": [],
+   "signal": "toolFinished(name: Optional(\"Bash\"))"
+  },
+  {
+   "event": "UserPromptSubmit",
+   "file": "live",
+   "kind": "automaticPromptSubmit",
+   "missing": [],
+   "signal": "automaticPrompt(promptID: Optional(\"00000000-0000-4000-8000-000000000002\"))"
+  },
+  {
+   "event": "Stop",
+   "file": "live",
+   "kind": "stop(AgentSignalsCore.TurnEnd(promptID: Optional(\"00000000-0000-4000-8000-000000000002\"), turnID: nil, replyHead: Optional(\"owner-ok\"), replyLength: Optional(8)",
+   "missing": [],
+   "signal": "turnEnded(AgentSignalsCore.TurnEnd(promptID: Optional(\"00000000-0000-4000-8000-000000000002\"), turnID: nil, replyHead: Optional(\"owner-ok\"), replyLength: Option"
+  },
+  {
+   "event": "SubagentStop",
+   "file": "live",
+   "kind": "unknown(\"SubagentStop\")",
+   "missing": [],
+   "signal": "unrecognized(\"Claude sent a SubagentStop hook event for a sub-agent, which CommandOS does not expect.\")"
+  },
+  {
+   "event": "UserPromptSubmit",
+   "file": "live",
+   "kind": "automaticPromptSubmit",
+   "missing": [],
+   "signal": "automaticPrompt(promptID: Optional(\"00000000-0000-4000-8000-000000000003\"))"
+  },
+  {
+   "event": "PreCompact",
+   "file": "live",
+   "kind": "preCompact(trigger: Optional(\"manual\"))",
+   "missing": [],
+   "signal": "compactionStarted"
+  },
+  {
+   "event": "SubagentStop",
+   "file": "live",
+   "kind": "unknown(\"SubagentStop\")",
+   "missing": [],
+   "signal": "unrecognized(\"Claude sent a SubagentStop hook event for a sub-agent, which CommandOS does not expect.\")"
+  },
+  {
+   "event": "SessionStart",
+   "file": "live",
+   "kind": "sessionStart(AgentSignalsCore.SessionStartSource.compact)",
+   "missing": [],
+   "signal": "sessionStarted(AgentSignalsCore.SessionStartSource.compact)"
+  },
+  {
+   "event": "PostCompact",
+   "file": "live",
+   "kind": "postCompact(trigger: Optional(\"manual\"))",
+   "missing": [],
+   "signal": "compactionFinished(postTokens: nil)"
+  },
+  {
+   "event": "SessionEnd",
+   "file": "live",
+   "kind": "sessionEnd(reason: Optional(\"clear\"))",
+   "missing": [],
+   "signal": "sessionEnded(reason: Optional(\"clear\"))"
+  },
+  {
+   "event": "SessionStart",
+   "file": "live",
+   "kind": "sessionStart(AgentSignalsCore.SessionStartSource.clear)",
+   "missing": [],
+   "signal": "sessionStarted(AgentSignalsCore.SessionStartSource.clear)"
+  },
+  {
+   "event": "SessionEnd",
+   "file": "live",
+   "kind": "sessionEnd(reason: Optional(\"prompt_input_exit\"))",
+   "missing": [],
+   "signal": "sessionEnded(reason: Optional(\"prompt_input_exit\"))"
+  }
+ ],
+ "hook_lines_read": 112,
+ "hook_lines_with_missing_fields": 0,
+ "status_samples_read": 58,
+ "status_samples_with_missing_fields": 0,
+ "transcripts": [
+  {
+   "run": "live",
+   "signals": [
+    "promptRecorded(markers: [])",
+    "promptAbsorbed(isAutomatic: true, isStamped: true)",
+    "promptAbsorbed(isAutomatic: false, isStamped: true)",
+    "promptRecorded(markers: [])"
+   ],
+   "turns": [
+    {
+     "finalText": "owner-ok",
+     "prompt": "CommandOS probe: do these steps in order. 1) Call the mcp__v",
+     "promptID": "00000000-0000-4000-8000-000000000002",
+     "usage": "ClaudeUsage(inputTokens: 2, cacheCreationInputTokens: 576, cacheReadInputTokens: 68547, outputTokens: 320)"
+    }
+   ]
+  },
+  {
+   "run": "cron",
+   "signals": [
+    "automaticPromptRecorded(promptID: Optional(\"00000000-0000-4000-8000-000000000014\"))"
+   ],
+   "turns": [
+    {
+     "finalText": "",
+     "prompt": "CommandOS cron probe fire",
+     "promptID": "00000000-0000-4000-8000-000000000014",
+     "usage": "nil"
+    }
+   ]
+  },
+  {
+   "run": "iso-main",
+   "signals": [
+    "promptRecorded(markers: [])"
+   ],
+   "turns": [
+    {
+     "finalText": "",
+     "prompt": "CommandOS probe kickoff: say hi",
+     "promptID": "00000000-0000-4000-8000-000000000009",
+     "usage": "nil"
+    }
+   ]
+  }
+ ],
+ "pastes": [
+  {
+   "bodyBytesEqual": true,
+   "d2Record": "recorded(at: 1970-01-01 00:01:40 +0000)",
+   "d2UPS": "recorded(at: 1970-01-01 00:01:40 +0000)",
+   "lineBytesEqual": true,
+   "name": "oneline-W",
+   "recordSignals": [
+    "promptRecorded(markers: [\"a1b2c3d4e5f60718\", \"0f1e2d3c4b5a6978\"])"
+   ],
+   "upsSignals": [
+    "promptSubmitted(promptID: Optional(\"00000000-0000-4000-8000-000000000015\"), markers: [\"a1b2c3d4e5f60718\", \"0f1e2d3c4b5a6978\"])"
+   ]
+  },
+  {
+   "bodyBytesEqual": true,
+   "d2Record": "recorded(at: 1970-01-01 00:01:40 +0000)",
+   "d2UPS": "recorded(at: 1970-01-01 00:01:40 +0000)",
+   "lineBytesEqual": true,
+   "name": "oneline-C3",
+   "recordSignals": [
+    "promptRecorded(markers: [\"a1b2c3d4e5f60718\", \"0f1e2d3c4b5a6978\"])"
+   ],
+   "upsSignals": [
+    "promptSubmitted(promptID: Optional(\"00000000-0000-4000-8000-000000000016\"), markers: [\"a1b2c3d4e5f60718\", \"0f1e2d3c4b5a6978\"])"
+   ]
+  },
+  {
+   "bodyBytesEqual": true,
+   "d2Record": "recorded(at: 1970-01-01 00:01:40 +0000)",
+   "d2UPS": "recorded(at: 1970-01-01 00:01:40 +0000)",
+   "lineBytesEqual": true,
+   "name": "html-W",
+   "recordSignals": [
+    "promptRecorded(markers: [\"a1b2c3d4e5f60718\", \"0f1e2d3c4b5a6978\"])"
+   ],
+   "upsSignals": [
+    "promptSubmitted(promptID: Optional(\"00000000-0000-4000-8000-000000000017\"), markers: [\"a1b2c3d4e5f60718\", \"0f1e2d3c4b5a6978\"])"
+   ]
+  },
+  {
+   "bodyBytesEqual": true,
+   "d2Record": "recorded(at: 1970-01-01 00:01:40 +0000)",
+   "d2UPS": "recorded(at: 1970-01-01 00:01:40 +0000)",
+   "lineBytesEqual": true,
+   "name": "tab",
+   "recordSignals": [
+    "promptRecorded(markers: [\"a1b2c3d4e5f60718\", \"0f1e2d3c4b5a6978\"])"
+   ],
+   "upsSignals": [
+    "promptSubmitted(promptID: Optional(\"00000000-0000-4000-8000-000000000018\"), markers: [\"a1b2c3d4e5f60718\", \"0f1e2d3c4b5a6978\"])"
+   ]
+  },
+  {
+   "bodyBytesEqual": true,
+   "d2Record": "recorded(at: 1970-01-01 00:01:40 +0000)",
+   "d2UPS": "recorded(at: 1970-01-01 00:01:40 +0000)",
+   "lineBytesEqual": true,
+   "name": "pctag-W",
+   "recordSignals": [
+    "promptRecorded(markers: [\"a1b2c3d4e5f60718\", \"0f1e2d3c4b5a6978\"])"
+   ],
+   "upsSignals": [
+    "promptSubmitted(promptID: Optional(\"00000000-0000-4000-8000-000000000019\"), markers: [\"a1b2c3d4e5f60718\", \"0f1e2d3c4b5a6978\"])"
+   ]
+  },
+  {
+   "bodyBytesEqual": false,
+   "d2Record": "unconfirmed",
+   "d2UPS": "unconfirmed",
+   "lineBytesEqual": true,
+   "name": "pctag-raw",
+   "recordSignals": [
+    "promptRecorded(markers: [\"a1b2c3d4e5f60718\"])"
+   ],
+   "upsSignals": [
+    "promptSubmitted(promptID: Optional(\"00000000-0000-4000-8000-000000000020\"), markers: [\"a1b2c3d4e5f60718\"])"
+   ]
+  },
+  {
+   "name": "raw-lb2-r40",
+   "recordSignals": [
+    "promptRecorded(markers: [])"
+   ],
+   "upsSignals": [
+    "promptSubmitted(promptID: Optional(\"00000000-0000-4000-8000-000000000021\"), markers: [])"
+   ]
+  },
+  {
+   "name": "raw-lb2-r12",
+   "recordSignals": [
+    "promptRecorded(markers: [])"
+   ],
+   "upsSignals": [
+    "promptSubmitted(promptID: Optional(\"00000000-0000-4000-8000-000000000022\"), markers: [])"
+   ]
+  },
+  {
+   "name": "raw-lb2-r11",
+   "recordSignals": [
+    "promptRecorded(markers: [])"
+   ],
+   "upsSignals": [
+    "promptSubmitted(promptID: Optional(\"00000000-0000-4000-8000-000000000023\"), markers: [])"
+   ]
+  },
+  {
+   "name": "raw-lb3",
+   "recordSignals": [
+    "promptRecorded(markers: [])"
+   ],
+   "upsSignals": [
+    "promptSubmitted(promptID: Optional(\"00000000-0000-4000-8000-000000000024\"), markers: [])"
+   ]
+  },
+  {
+   "name": "raw-800",
+   "recordSignals": [
+    "promptRecorded(markers: [])"
+   ],
+   "upsSignals": [
+    "promptSubmitted(promptID: Optional(\"00000000-0000-4000-8000-000000000025\"), markers: [])"
+   ]
+  },
+  {
+   "name": "raw-801",
+   "recordSignals": [
+    "promptRecorded(markers: [])"
+   ],
+   "upsSignals": [
+    "promptSubmitted(promptID: Optional(\"00000000-0000-4000-8000-000000000026\"), markers: [])"
+   ]
+  },
+  {
+   "name": "raw-tab",
+   "recordSignals": [
+    "promptRecorded(markers: [])"
+   ],
+   "upsSignals": [
+    "promptSubmitted(promptID: Optional(\"00000000-0000-4000-8000-000000000027\"), markers: [])"
+   ]
+  },
+  {
+   "name": "raw-nfd",
+   "recordSignals": [
+    "promptRecorded(markers: [])"
+   ],
+   "upsSignals": [
+    "promptSubmitted(promptID: Optional(\"00000000-0000-4000-8000-000000000028\"), markers: [])"
+   ]
+  },
+  {
+   "name": "raw-pctag",
+   "recordSignals": [
+    "promptRecorded(markers: [])"
+   ],
+   "upsSignals": [
+    "promptSubmitted(promptID: Optional(\"00000000-0000-4000-8000-000000000029\"), markers: [])"
+   ]
+  },
+  {
+   "bodyBytesEqual": true,
+   "d2Record": "recorded(at: 1970-01-01 00:01:40 +0000)",
+   "d2UPS": "recorded(at: 1970-01-01 00:01:40 +0000)",
+   "lineBytesEqual": true,
+   "name": "oneline-unflagged",
+   "recordSignals": [
+    "promptRecorded(markers: [\"a1b2c3d4e5f60718\", \"0f1e2d3c4b5a6978\"])"
+   ],
+   "upsSignals": [
+    "promptSubmitted(promptID: Optional(\"00000000-0000-4000-8000-000000000030\"), markers: [\"a1b2c3d4e5f60718\", \"0f1e2d3c4b5a6978\"])"
+   ]
+  }
+ ],
+ "main_stream_echo": {
+  "k7-w58x40": {
+   "bodyShownAtWhole": true,
+   "bracketedPasteOn": true,
+   "lineShownAtLine": true,
+   "lineShownAtWhole": true,
+   "wholeTextTail": "──────────────────────────────────────────────────────probe-statusnotloggedin·run/loginpasteagaintoexpand◐medium·/effort"
+  },
+  "k7-w115x40": {
+   "bodyShownAtWhole": true,
+   "bracketedPasteOn": true,
+   "lineShownAtLine": true,
+   "lineShownAtWhole": true,
+   "wholeTextTail": "───probe-statusnotloggedin·run/login⏵⏵automodeon(shift+tabtocycle)◐medium·/effort[pastedtext#1+3lines]pasteagaintoexpand"
+  },
+  "k7fs-w58x40": {
+   "bodyShownAtWhole": false,
+   "bracketedPasteOn": true,
+   "lineShownAtLine": true,
+   "lineShownAtWhole": true,
+   "wholeTextTail": "gent'srequest.replywithcommandossnd_mesage;whdone,callack_messagea1b2c3d4e5f60718.[pstedtext#1+3lines]pasteagaintoexpand"
+  },
+  "k7fs-w115x40": {
+   "bodyShownAtWhole": true,
+   "bracketedPasteOn": true,
+   "lineShownAtLine": true,
+   "lineShownAtWhole": true,
+   "wholeTextTail": "srequest.replywithcommandossend_message;whendone,callack_messagea1b2c3d4e5f60718.[pastedtext#1+3lines]pasteagaintoexpand"
+  }
+ }
+}

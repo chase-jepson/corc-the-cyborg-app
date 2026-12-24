@@ -1,0 +1,340 @@
+# Codex 0.166.0's status row in a folder named `My Plan mode`, in a session with no thread name yet (CX8j, item 2). STAND-IN evidence: the real codex-cli 0.166.0 TUI (`--no-daemon`, a fresh scratch CODEX_HOME, a scratch HOME), zero turns, one session resized.
+# `default-*`: default mode: the folder's own name ends in the note's words, and its row ends wherever the folder does; at 78 columns that is the note's place. `plan-*`: after Shift-Tab: the note, two columns from the edge at every width; at 96 columns one column after the folder.
+===== default-58x24: 58 columns, 24 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/…/work/pf-1793892653/My Plan mode
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|› Ask Codex to do anything
+22|
+23|  GPT-6-Luna low · /private/tmp/corc-cx-echo/work/pf-1793…
+24|  ? for shortcuts
+cursor: row=21 col=3 hidden=False size=58x24
+===== default-70x24: 70 columns, 24 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-echo/work/pf-1793892653/My Plan mode
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|› Ask Codex to do anything
+22|
+23|  GPT-6-Luna low · /private/tmp/corc-cx-echo/work/pf-1793892653/My Pl…
+24|  ? for shortcuts
+cursor: row=21 col=3 hidden=False size=70x24
+===== default-76x24: 76 columns, 24 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-echo/work/pf-1793892653/My Plan mode
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|› Ask Codex to do anything
+22|
+23|  GPT-6-Luna low · /private/tmp/corc-cx-echo/work/pf-1793892653/My Plan mode
+24|  ? for shortcuts
+cursor: row=21 col=3 hidden=False size=76x24
+===== default-78x24: 78 columns, 24 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-echo/work/pf-1793892653/My Plan mode
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|› Ask Codex to do anything
+22|
+23|  GPT-6-Luna low · /private/tmp/corc-cx-echo/work/pf-1793892653/My Plan mode
+24|  ? for shortcuts
+cursor: row=21 col=3 hidden=False size=78x24
+===== default-82x24: 82 columns, 24 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-echo/work/pf-1793892653/My Plan mode
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|› Ask Codex to do anything
+22|
+23|  GPT-6-Luna low · /private/tmp/corc-cx-echo/work/pf-1793892653/My Plan mode
+24|  ? for shortcuts
+cursor: row=21 col=3 hidden=False size=82x24
+===== default-100x24: 100 columns, 24 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-echo/work/pf-1793892653/My Plan mode
+04|
+05|
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|› Ask Codex to do anything
+22|
+23|  GPT-6-Luna low · /private/tmp/corc-cx-echo/work/pf-1793892653/My Plan mode
+24|  ? for shortcuts
+cursor: row=21 col=3 hidden=False size=100x24
+===== plan-49x24: 49 columns, 24 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/…/pf-1793892653/My Plan mode
+04|
+05|• Model changed to gpt-6-luna medium for Plan
+06|mode.
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|› Ask Codex to do anything
+22|
+23|  GPT-6-Luna medium Fast · /private/… Plan mode
+24|  ? for shortcuts
+cursor: row=21 col=3 hidden=False size=49x24
+===== plan-72x24: 72 columns, 24 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-echo/work/pf-1793892653/My Plan mode
+04|
+05|• Model changed to gpt-6-luna medium for Plan mode.
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|› Ask Codex to do anything
+22|
+23|  GPT-6-Luna medium Fast · /private/tmp/corc-cx-echo/work/p… Plan mode
+24|  ? for shortcuts
+cursor: row=21 col=3 hidden=False size=72x24
+===== plan-95x24: 95 columns, 24 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-echo/work/pf-1793892653/My Plan mode
+04|
+05|• Model changed to gpt-6-luna medium for Plan mode.
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|› Ask Codex to do anything
+22|
+23|  GPT-6-Luna medium Fast · /private/tmp/corc-cx-echo/work/pf-1793892653/My Plan mo… Plan mode
+24|  ? for shortcuts
+cursor: row=21 col=3 hidden=False size=95x24
+===== plan-96x24: 96 columns, 24 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-echo/work/pf-1793892653/My Plan mode
+04|
+05|• Model changed to gpt-6-luna medium for Plan mode.
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|› Ask Codex to do anything
+22|
+23|  GPT-6-Luna medium Fast · /private/tmp/corc-cx-echo/work/pf-1793892653/My Plan mode Plan mode
+24|  ? for shortcuts
+cursor: row=21 col=3 hidden=False size=96x24
+===== plan-97x24: 97 columns, 24 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-echo/work/pf-1793892653/My Plan mode
+04|
+05|• Model changed to gpt-6-luna medium for Plan mode.
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|› Ask Codex to do anything
+22|
+23|  GPT-6-Luna medium Fast · /private/tmp/corc-cx-echo/work/pf-1793892653/My Plan mode  Plan mode
+24|  ? for shortcuts
+cursor: row=21 col=3 hidden=False size=97x24
+===== plan-103x24: 103 columns, 24 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-echo/work/pf-1793892653/My Plan mode
+04|
+05|• Model changed to gpt-6-luna medium for Plan mode.
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|› Ask Codex to do anything
+22|
+23|  GPT-6-Luna medium Fast · /private/tmp/corc-cx-echo/work/pf-1793892653/My Plan mode        Plan mode
+24|  ? for shortcuts
+cursor: row=21 col=3 hidden=False size=103x24
+===== plan-115x24: 115 columns, 24 rows
+01|
+02|  >_ OpenAI Codex (v0.166.0)
+03|     /private/tmp/corc-cx-echo/work/pf-1793892653/My Plan mode
+04|
+05|• Model changed to gpt-6-luna medium for Plan mode.
+06|
+07|
+08|
+09|
+10|
+11|
+12|
+13|
+14|
+15|
+16|
+17|
+18|
+19|
+20|
+21|› Ask Codex to do anything
+22|
+23|  GPT-6-Luna medium Fast · /private/tmp/corc-cx-echo/work/pf-1793892653/My Plan mode    Plan mode (⇧tab to cycle)
+24|  ? for shortcuts
+cursor: row=21 col=3 hidden=False size=115x24
