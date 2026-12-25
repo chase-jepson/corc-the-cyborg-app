@@ -427,7 +427,7 @@ public enum ProtectedOperationScan {
   public static func gitDirectory(of folder: String, git: String = "/usr/bin/git") -> URL? {
     let spec = BoundedProcessSpec(
       executableURL: URL(fileURLWithPath: git), arguments: ["-c", "core.fsmonitor=false", "rev-parse", "--absolute-git-dir"],
-      environment: ["PATH": "/usr/bin:/bin", "GIT_OPTIONAL_LOCKS": "0", "GIT_NO_LAZY_FETCH": "1"],
+      environment: ["PATH": "/usr/bin:/bin", "GIT_OPTIONAL_LOCKS": "0", "GIT_NO_LAZY_FETCH": "1", "GIT_ALLOW_PROTOCOL": "none"],
       workingDirectory: URL(fileURLWithPath: folder, isDirectory: true), standardInput: Data(), inputEnd: .afterInput,
       timeout: 5, killGrace: 0.5, stdoutLimit: 16 * 1024, stderrLimit: 4 * 1024)
     let result = BoundedProcess().runBlocking(spec, control: BoundedProcessControl(), hooks: BoundedProcessHooks())

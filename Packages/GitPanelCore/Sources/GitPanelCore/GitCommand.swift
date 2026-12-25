@@ -14,16 +14,22 @@ public enum GitCommand {
     [noOptionalLocks, "status", "--porcelain=v2", "--branch", "-z"]
   }
 
+  /// The separator ends option parsing, but git still interprets wildcards and exclusions.
+  /// Porcelain names are relative to the repository root even from a nested project.
+  private static func statusPath(_ path: String) -> String {
+    ":(top,literal)" + path
+  }
+
   public static func diff(path: String, staged: Bool) -> [String] {
-    staged ? ["diff", "--cached", "--", path] : ["diff", "--", path]
+    ["diff", "--no-relative"] + (staged ? ["--cached"] : []) + ["--", statusPath(path)]
   }
 
   public static func stage(_ paths: [String]) -> [String] {
-    ["add", "--"] + paths
+    ["add", "--"] + paths.map(statusPath)
   }
 
   public static func unstage(_ paths: [String]) -> [String] {
-    ["reset", "--"] + paths
+    ["reset", "--"] + paths.map(statusPath)
   }
 
   /// The message is NOT passed here — the caller pipes it via stdin (`-F -`) to avoid
@@ -117,7 +123,7 @@ public enum GitCommand {
   /// `restore` (not `checkout --`) — reverts the WORKTREE only, leaving the index untouched. This
   /// is the "discard changes to a file" the panel exposes; it never touches staged content.
   public static func discardChanges(_ paths: [String]) -> [String] {
-    ["restore", "--"] + paths
+    ["restore", "--"] + paths.map(statusPath)
   }
 
   // MARK: - Worktrees and ref inspection

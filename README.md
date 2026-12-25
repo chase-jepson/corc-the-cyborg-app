@@ -15,14 +15,16 @@ Corc was called CommandOS. The Swift modules, the Xcode target and the settings 
 - A file tree and a code editor, with tabs, find, quick open and project search.
 - Git: status, diff, stage, commit, push, branches, fetch, pull, history and stash.
 - Live Claude and Codex terminals in a grid. Each agent can have its own git worktree.
-- Session rotation: a session that is almost full hands its work to a fresh one.
-- Messages between agent sessions.
+- Session rotation: a session that is almost full hands its work to a fresh one. At first, this works with Claude only.
+- Messages between agent sessions. At first, these work with Claude only.
 - Usage readings and launch advice. Usage is off until you turn it on (see below).
 - Playbooks: saved, scheduled audits of a project. Codex playbooks are off in the code.
 - Themes, a Settings window and in-app Help.
 - Corc, a small animated toad cyborg that shows what needs you.
 
-Typing into Codex sessions is off by default. A setting turns it on.
+Corc rotates a session and delivers a message by typing into the terminal. Typing into Codex is off by default, so both
+work with Claude only until you turn on **Type into Codex sessions** in Settings ▸ Automation. A Codex session that is
+already running must be relaunched after that.
 
 ## The usage check
 
@@ -42,12 +44,13 @@ Scheduled playbooks and handoffs between accounts need it on.
 
 Corc reads a folder's Git state when you open it. For these reads it turns off the programs that the Git settings of the
 folder and its submodules can name: file monitors, diff tools, content filters, hooks, signature checkers, and the SSH
-command that fetches a missing object. If Corc can't look up those settings, or if a filter or hook has a name outside
-plain ASCII, the read fails with an error.
+command that fetches a missing object. If Corc can't look up those settings, if Git's answer is cut short, or if a filter
+or hook has a name outside plain ASCII, the read fails with an error.
 
 A folder can also be made so that its submodules lead back to each other. Git then starts itself again and again. Corc checks
-for this before it reads, stages, unstages, commits, stashes, switches, fetches, pulls or discards, and shows an error instead. The same
-goes for more than 20 levels of submodules. This check may not catch every case. In a terminal, and when an agent runs Git, nothing checks for it.
+for this before it reads, stages, unstages, commits, stashes, switches, fetches, pulls or discards, and shows an error
+instead. The same goes for more than 20 levels of submodules, and when the check itself fails halfway. This check may not
+catch every case. In a terminal, and when an agent runs Git, nothing checks for it.
 
 A pull in Corc does not stash your changes first, also when your Git settings say so (`merge.autoStash`). If it would overwrite
 a file that you changed, it stops and says so.
@@ -65,8 +68,9 @@ What this means for you:
 
 Limits:
 
-- This is tested with Git 2.54 and 2.55. An older Git can ignore the switch against fetching a missing object. A later Git
-  could add a kind of setting that Corc does not know.
+- This is tested with Git 2.54 and 2.55. Git older than 2.45 does not know the switch against fetching a missing object, so
+  Corc also blocks every way to connect. That was tested with a stand-in, not with an older Git. A later Git could add a
+  kind of setting that Corc does not know.
 - A folder can make a read hang, for example with a settings file that never ends. No program of the folder runs then.
 - If somebody changes the folder's settings while Corc reads it, that read is not protected against the change.
 - When you stage, unstage, commit, switch, stash, fetch, pull, push or discard, or Corc makes or removes a worktree, Git uses

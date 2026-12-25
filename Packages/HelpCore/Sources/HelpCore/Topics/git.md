@@ -14,7 +14,7 @@ The sidebar's **Git** tab shows the project's changes and lets you stage, commit
 What the ⋯ menu items do:
 
 - **Fetch** fetches from `origin`.
-- **Pull (Fast-Forward Only)** only fast-forwards. If your branch has moved apart from the upstream, it stops, and no merge commit is made.
+- **Pull (Fast-Forward Only)** only fast-forwards. If your branch has moved apart from the upstream, it stops, and no merge commit is made. It does not stash your changes first, also when your Git settings ask for that (`merge.autoStash`). If it would overwrite a file you changed, it stops and says so.
 - **Stash Changes** stashes changes to tracked files. Untracked files stay where they are, so with only untracked files it does nothing.
 - **Show Stashes…** lists your stashes. **Apply** applies one and keeps it; **Pop** applies it and removes it.
 
@@ -40,6 +40,14 @@ Your message draft stays with the folder while Corc runs. Quitting loses it.
 Git's error messages appear in red under **Commit** and **Push**.
 
 Git cannot ask for a password here. Use a credential helper or ssh-agent, as you would for any Mac git app.
+
+## Folders from someone else
+
+A folder's own Git settings can name programs for Git to start. When Corc reads a folder, it turns off the ones that the folder and its submodules name: file monitors, diff tools, content filters, hooks, signature checkers and aliases.
+
+- Files that need the folder's own filter can show as changed when they are not. Git LFS, set up in the usual way, still runs.
+- If Corc can't check those settings, or the submodules lead back to each other, the panel shows an error and Git does not run.
+- When you stage, commit, switch, stash, fetch, pull, push or discard, or make or remove an Own copy, Git uses the folder's hooks and filters, as in a terminal. Agents and terminals do too. So work only in folders you trust.
 
 ## History
 

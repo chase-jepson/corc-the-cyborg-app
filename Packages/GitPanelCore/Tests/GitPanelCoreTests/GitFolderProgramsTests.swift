@@ -361,12 +361,19 @@ final class GitFolderProgramsTests: GitMarkerTestCase {
   // MARK: Submodules that lead back
 
   /// Makes git count how deep it starts itself, and stop at 6. Without this, a fault here would fill the Mac with
-  /// processes. Returns the log: one line for each git that git started.
+  /// processes. Two more stops, in case git gets past the count: a limit on this account's processes, a little above
+  /// what runs now, and a time limit that ends every git of the call. Returns the log: one line for each git that git started.
   private func limitDepth() throws -> URL {
     let real = try XCTUnwrap(searchPath.split(separator: ":").map { "\($0)/git" }.first(where: FileManager.default.isExecutableFile))
     let log = root.appendingPathComponent("depth")
     let scripts = [
-      "front/git": "#!/bin/sh\nGIT_EXEC_PATH='\(root.path)/inside' exec '\(real)' \"$@\"\n",
+      "front/git": """
+        #!/bin/sh
+        ulimit -u $(($(ps -U "$(id -u)" -o pid= | wc -l) + 400)) || exit 97
+        export GIT_EXEC_PATH='\(root.path)/inside'
+        exec perl -e '$pid = fork; if (!$pid) { setpgrp(0, 0); exec @ARGV } $SIG{ALRM} = sub { kill "KILL", -$pid; exit 98 }; alarm 60; waitpid($pid, 0); exit($? & 127 ? 128 + ($? & 127) : $? >> 8)' '\(real)' "$@"
+
+        """,
       "inside/git": """
         #!/bin/sh
         CORC_DEPTH=$((${CORC_DEPTH:-0}+1)); export CORC_DEPTH; echo "$CORC_DEPTH" >> '\(log.path)'
@@ -729,9 +736,9 @@ final class GitFolderProgramsTests: GitMarkerTestCase {
     func entry(_ scope: String, _ key: String, _ value: String) -> String { "\(scope)\0\(key)\n\(value)\0" }
     let output = entry("local", "filter.lfs.clean", "git-lfs clean -- %f") + entry("local", "filter.lfs.process", "git-lfs filter-process")
       + entry("global", "filter.own.clean", "mine") + entry("local", "filter.own.clean", "theirs")
-      + entry("worktree", "filter.bad.process", "theirs")
+      + entry("worktree", "filter.bad.process", "theirs") + entry("command", "core.fsmonitor", "false")
     var settings = GitFolderSettings()
-    settings.add(Data(output.utf8))
+    try settings.add(Data(output.utf8))
     XCTAssertEqual(
       try settings.overrides(),
       [

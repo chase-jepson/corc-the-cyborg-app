@@ -23,7 +23,7 @@ revoke or rotate it with the owning provider before continuing the report.
   synchronize, or commit them.
 - The app signals only processes it started and recorded: session trees (TerminalCore), bounded
   children such as usage probes and audits (CommandOSShell `BoundedProcess`), the login-shell read,
-  git commands that time out, the Codex version probe, and Playbooks' sweeps of an audit's recorded
+  git commands that time out or are cancelled, the Codex version probe, and Playbooks' sweeps of an audit's recorded
   tree, including one left by an earlier run after a crash. There is no background engine yet; the
   2026-08 design's supervised engine is deferred to Phase 4.
 - Quit first asks about unsaved files. Then it ends every session's processes, a login shell still

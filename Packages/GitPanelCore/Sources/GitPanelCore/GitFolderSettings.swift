@@ -26,12 +26,17 @@ struct GitFolderSettings {
   /// Git LFS starts the programs that `lfs.extension.<name>.clean` names, so it must not start at all.
   private var folderHasLFSExtension = false
 
-  /// Adds one repository's settings: the output of `query`.
-  mutating func add(_ output: Data) {
+  /// Adds one repository's settings: the output of `query`, a scope and an entry in turn, each with a zero byte at
+  /// its end. Throws on anything else: a list that is cut short could leave out the one that matters. Git lists the
+  /// settings of the command line last, and Corc always gives one (`fileMonitorOff`): without it the list has no end.
+  mutating func add(_ output: Data) throws {
     let fields = output.split(separator: 0, omittingEmptySubsequences: false).map { Data($0) }
+    guard fields.last?.isEmpty == true, fields.count % 2 == 1, fields.dropLast(2).last == Data("command".utf8) else { throw GitFolderNotReadable.incompleteAnswer }
     for index in stride(from: 0, to: fields.count - 1, by: 2) {
       let entry = fields[index + 1].split(separator: UInt8(ascii: "\n"), maxSplits: 1, omittingEmptySubsequences: false)
-      guard let key = entry.first.map({ Data($0) }) else { continue }
+      guard !fields[index].isEmpty, let key = entry.first.map({ Data($0) }), !key.isEmpty else {
+        throw GitFolderNotReadable.incompleteAnswer
+      }
       add(key: key, value: entry.count > 1 ? Data(entry[1]) : Data(), isOwn: Self.ownScopes.contains(fields[index]))
     }
   }
@@ -100,6 +105,8 @@ public enum GitFolderNotReadable: Error, Equatable, Sendable, LocalizedError {
   case repeatedSubmodule(String)
   /// More levels of submodules than Corc follows.
   case submodulesTooDeep(String)
+  /// Git's list of settings or submodules was cut short, or not in the form that Corc knows.
+  case incompleteAnswer
 
   public var errorDescription: String? {
     switch self {
@@ -111,6 +118,8 @@ public enum GitFolderNotReadable: Error, Equatable, Sendable, LocalizedError {
       "Corc did not run Git in this folder: it has more than \(GitSubmoduleWalk.maximumDepth) levels of submodules, at \(path)."
     case .submodule(let path):
       "Corc did not read this folder's Git state: it can't open the submodule at \(path)."
+    case .incompleteAnswer:
+      "Corc did not run Git in this folder: Git's answer about the folder's settings or submodules was not complete. Try again."
     }
   }
 }

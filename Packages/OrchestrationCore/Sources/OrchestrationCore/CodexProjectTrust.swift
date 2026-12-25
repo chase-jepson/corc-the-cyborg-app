@@ -210,7 +210,7 @@ public enum CodexProjectTrust {
     let spec = BoundedProcessSpec(
       executableURL: URL(fileURLWithPath: git),
       arguments: ["-c", "core.fsmonitor=false", "rev-parse", "--path-format=absolute", "--git-dir", "--git-common-dir", "--show-toplevel"],
-      environment: ["PATH": "/usr/bin:/bin", "GIT_OPTIONAL_LOCKS": "0", "GIT_NO_LAZY_FETCH": "1"],
+      environment: ["PATH": "/usr/bin:/bin", "GIT_OPTIONAL_LOCKS": "0", "GIT_NO_LAZY_FETCH": "1", "GIT_ALLOW_PROTOCOL": "none"],
       workingDirectory: URL(fileURLWithPath: folder, isDirectory: true), standardInput: Data(), inputEnd: .afterInput,
       timeout: gitTimeout, killGrace: 0.5, stdoutLimit: 16 * 1024, stderrLimit: 4 * 1024)
     let result = BoundedProcess().runBlocking(spec, control: BoundedProcessControl(), hooks: BoundedProcessHooks())

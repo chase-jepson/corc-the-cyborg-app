@@ -7,19 +7,19 @@ final class GitCommandTests: XCTestCase {
   }
 
   func testDiffUnstaged() {
-    XCTAssertEqual(GitCommand.diff(path: "a.txt", staged: false), ["diff", "--", "a.txt"])
+    XCTAssertEqual(GitCommand.diff(path: "a.txt", staged: false), ["diff", "--no-relative", "--", ":(top,literal)a.txt"])
   }
 
   func testDiffStaged() {
-    XCTAssertEqual(GitCommand.diff(path: "a.txt", staged: true), ["diff", "--cached", "--", "a.txt"])
+    XCTAssertEqual(GitCommand.diff(path: "a.txt", staged: true), ["diff", "--no-relative", "--cached", "--", ":(top,literal)a.txt"])
   }
 
   func testStageMultiplePaths() {
-    XCTAssertEqual(GitCommand.stage(["a.txt", "b.txt"]), ["add", "--", "a.txt", "b.txt"])
+    XCTAssertEqual(GitCommand.stage(["a.txt", "b.txt"]), ["add", "--", ":(top,literal)a.txt", ":(top,literal)b.txt"])
   }
 
   func testUnstageMultiplePaths() {
-    XCTAssertEqual(GitCommand.unstage(["a.txt", "b.txt"]), ["reset", "--", "a.txt", "b.txt"])
+    XCTAssertEqual(GitCommand.unstage(["a.txt", "b.txt"]), ["reset", "--", ":(top,literal)a.txt", ":(top,literal)b.txt"])
   }
 
   func testCommitUsesStdinNotDashM() {
@@ -122,6 +122,6 @@ final class GitCommandTests: XCTestCase {
   // MARK: - Discard
 
   func testDiscardChangesRestoresWorktreeForPaths() {
-    XCTAssertEqual(GitCommand.discardChanges(["a.txt", "b.txt"]), ["restore", "--", "a.txt", "b.txt"])
+    XCTAssertEqual(GitCommand.discardChanges(["a.txt", "b.txt"]), ["restore", "--", ":(top,literal)a.txt", ":(top,literal)b.txt"])
   }
 }

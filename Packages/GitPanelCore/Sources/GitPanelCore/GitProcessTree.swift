@@ -81,14 +81,23 @@ final class GitRunCancellation: @unchecked Sendable {
 
   var isCancelled: Bool { lock.withLock { isCancelledValue } }
 
-  /// Records the started process. Returns false when the run was already cancelled — the caller
-  /// then terminates it itself.
-  /// A pid that arrives after the reap (git exited at once) is not kept.
-  func started(_ processID: pid_t) -> Bool {
+  /// Before each process of the run: the lookups come first, then the command. The one before it has been reaped.
+  func starting() {
     lock.withLock {
-      if !isReaped { pid = processID }
-      return !isCancelledValue
+      isReaped = false
+      pid = nil
     }
+  }
+
+  /// Records the started process, and stops it when the cancel came while it was starting.
+  /// A pid that arrives after the reap (git exited at once) is not kept, and not signalled.
+  func started(_ processID: pid_t) {
+    let mustStop = lock.withLock { () -> Bool in
+      guard !isReaped else { return false }
+      pid = processID
+      return isCancelledValue
+    }
+    if mustStop { stop(processID) }
   }
 
   /// Git has been reaped: its pid may be reused by an unrelated process from now on, so a late
@@ -106,7 +115,10 @@ final class GitRunCancellation: @unchecked Sendable {
       isCancelledValue = true
       return pid
     }
-    guard let running else { return }
+    if let running { stop(running) }
+  }
+
+  private func stop(_ running: pid_t) {
     GitProcessTree.terminate(root: running)
     DispatchQueue.global(qos: .utility).asyncAfter(deadline: .now() + killGrace) { [self] in
       let stillRunning = lock.withLock { pid == running }

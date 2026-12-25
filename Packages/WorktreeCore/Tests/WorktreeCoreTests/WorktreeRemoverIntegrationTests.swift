@@ -232,6 +232,30 @@ final class WorktreeRemoverIntegrationTests: XCTestCase {
     }
   }
 
+  /// A line break at the end of a folder's name is part of the name. A refused remove of such a copy, still
+  /// whole on disk, is a plain failure too.
+  func testRemoveRefusedForACopyWhoseNameEndsInALineBreakIsNotPartial() async throws {
+    let fixture = try await CleanupFixture.make()
+    let path = fixture.copy.path + "\n"
+    try fixture.shell("git worktree move '\(fixture.copy.path)' '\(path)'", in: fixture.repo)
+    let recorded = RecordedCopies.loaded([
+      RecordedCopy(
+        path: path, branch: fixture.copy.branch, baseCommit: fixture.copy.baseCommit,
+        baseBranch: fixture.copy.baseBranch, agentIDs: [fixture.agentID])
+    ])
+    let real = GitCommandRunner(launchEnvironment: CleanupFixture.environment)
+    let remover = WorktreeRemover(
+      runner: ScriptedRunner(real: real, failingRemove: {}), inspector: WorktreeInspector(runner: real))
+    let approved = try await fixture.inspector.inspect(
+      path: path, repositoryToplevel: fixture.copy.repositoryToplevel, recorded: recorded, liveAgentIDs: [])
+    do {
+      _ = try await remover.remove(WorktreeRemovalRequest(approved: approved), recorded: recorded, liveAgentIDs: [])
+      XCTFail("expected removeFailed")
+    } catch {
+      XCTAssertEqual(error as? WorktreeRemovalError, .removeFailed(standardError: "refused"))
+    }
+  }
+
   /// H1: "Also delete branch" is refused when the branch's history log keeps commits it would lose.
   func testDeletingABranchThatWouldLoseReflogCommitsIsRefused() async throws {
     let fixture = try await CleanupFixture.make()

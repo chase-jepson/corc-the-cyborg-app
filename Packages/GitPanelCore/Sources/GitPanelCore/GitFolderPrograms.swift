@@ -21,8 +21,10 @@ enum GitFolderPrograms {
   /// switches before it do not reach that one.
   private static let diffOff = ["--no-ext-diff", "--no-textconv", "--submodule=short"]
   /// In a partial clone a read can fetch a missing object, over the folder's own `core.sshCommand`.
-  /// An environment variable, not a switch: a git that does not know it ignores it.
-  static let noLazyFetch = ["GIT_NO_LAZY_FETCH": "1"]
+  /// Environment variables, not switches: a git that does not know one ignores it. `GIT_NO_LAZY_FETCH` came with
+  /// Git 2.45. `GIT_ALLOW_PROTOCOL` is much older and wins over the folder's `protocol.*` settings: with a name that
+  /// is no protocol, an older git refuses every transport.
+  static let noLazyFetch = ["GIT_NO_LAZY_FETCH": "1", "GIT_ALLOW_PROTOCOL": "none"]
 
   /// The commands the owner asks for. Everything else counts as a read, so a new command starts out protected.
   private static let ownerCommands: Set<String> = [
@@ -98,10 +100,10 @@ enum GitFolderPrograms {
     }
     guard parts.lookup != .none else { return [] }
     var settings = GitFolderSettings()
-    settings.add(try launch(parts.globals + GitFolderSettings.query, directory))
+    try settings.add(try launch(parts.globals + GitFolderSettings.query, directory))
     if parts.lookup == .repositoryAndSubmodules {
       var walk = GitSubmoduleWalk(launch: launch)
-      try walk.visit(directory, globals: parts.globals) { settings.add($0) }
+      try walk.visit(directory, globals: parts.globals) { try settings.add($0) }
     }
     return try settings.overrides()
   }

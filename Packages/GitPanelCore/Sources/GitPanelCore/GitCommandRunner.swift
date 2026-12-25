@@ -156,7 +156,8 @@ public struct GitCommandRunner: GitCommandRunning {
     var environment = environment
     if parts.isRead { environment.merge(GitFolderPrograms.noLazyFetch) { _, new in new } }
     let overrides = try folderOverrides(
-      for: parts, of: arguments, in: directory, environment: environment.merging(GitFolderPrograms.noLazyFetch) { _, new in new })
+      for: parts, of: arguments, in: directory, environment: environment.merging(GitFolderPrograms.noLazyFetch) { _, new in new },
+      cancellation: cancellation)
     environment.merge(GitFolderPrograms.environment(overrides)) { _, new in new }
     if cancellation?.isCancelled == true { throw CancellationError() }
     return try launch(
@@ -166,11 +167,12 @@ public struct GitCommandRunner: GitCommandRunning {
   /// `GitFolderPrograms.overrides`, with real git. A failed lookup is reported as a failure of the command itself,
   /// in git's own words.
   private static func folderOverrides(
-    for parts: GitFolderPrograms.Parts, of arguments: [String], in directory: URL, environment: [String: String]
+    for parts: GitFolderPrograms.Parts, of arguments: [String], in directory: URL, environment: [String: String],
+    cancellation: GitRunCancellation?
   ) throws -> [GitFolderSettings.Override] {
     do {
       return try GitFolderPrograms.overrides(for: parts, in: directory) { lookup, folder in
-        try launch(lookup, in: folder, environment: environment, standardInput: nil, cancellation: nil).standardOutput
+        try launch(lookup, in: folder, environment: environment, standardInput: nil, cancellation: cancellation).standardOutput
       }
     } catch let failure as GitProcessFailure {
       throw GitProcessFailure(
@@ -207,10 +209,10 @@ public struct GitCommandRunner: GitCommandRunning {
       cancellation?.exited()
       exit.signal()
     }
+    if cancellation?.isCancelled == true { throw CancellationError() }
+    cancellation?.starting()
     try process.run()
-    if let cancellation, !cancellation.started(process.processIdentifier) {
-      GitProcessTree.terminate(root: process.processIdentifier)
-    }
+    cancellation?.started(process.processIdentifier)
 
     let collected = try GitOutputCollector.collect(
       stdout: stdoutPipe.fileHandleForReading, stderr: stderrPipe.fileHandleForReading,
@@ -218,6 +220,10 @@ public struct GitCommandRunner: GitCommandRunning {
     exit.wait()
     if cancellation?.isCancelled == true { throw CancellationError() }
     let (stdoutData, stderrData) = (collected.stdout, collected.stderr)
+    if !collected.readAllOutput {
+      throw GitProcessFailure(
+        arguments: arguments, exitStatus: process.terminationStatus, standardError: "Corc could not read all of git's output.")
+    }
     if !collected.wroteAllInput {
       throw GitProcessFailure(
         arguments: arguments, exitStatus: process.terminationStatus,

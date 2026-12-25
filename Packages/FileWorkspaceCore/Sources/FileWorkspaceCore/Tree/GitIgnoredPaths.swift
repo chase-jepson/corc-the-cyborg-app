@@ -78,10 +78,10 @@ enum GitIgnoredPaths {
   }
 
   /// No file monitor and no fetch of a missing object: both could start a program that the folder's own Git
-  /// settings name.
+  /// settings name. A Git older than 2.45 doesn't know the first variable, so the second blocks every way to connect.
   private static func safeArguments(_ root: URL) -> [String] { ["-C", root.path, "-c", "core.fsmonitor=false"] }
-  private static var safeEnvironment: [String: String] {
-    ProcessInfo.processInfo.environment.merging(["GIT_NO_LAZY_FETCH": "1"]) { _, new in new }
+  static var safeEnvironment: [String: String] {
+    ProcessInfo.processInfo.environment.merging(["GIT_NO_LAZY_FETCH": "1", "GIT_ALLOW_PROTOCOL": "none"]) { _, new in new }
   }
 
   private static func isWorktree(_ root: URL) -> Bool {

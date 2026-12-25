@@ -84,7 +84,7 @@ enum ClaudeProjectSettings {
     let spec = BoundedProcessSpec(
       executableURL: URL(fileURLWithPath: git),
       arguments: ["-C", folder, "-c", "core.fsmonitor=false", "ls-files", "--error-unmatch", "--", ":(icase).claude/settings.local.json"],
-      environment: ["PATH": "/usr/bin:/bin", "LC_ALL": "C", "GIT_OPTIONAL_LOCKS": "0", "GIT_NO_LAZY_FETCH": "1"],
+      environment: ["PATH": "/usr/bin:/bin", "LC_ALL": "C", "GIT_OPTIONAL_LOCKS": "0", "GIT_NO_LAZY_FETCH": "1", "GIT_ALLOW_PROTOCOL": "none"],
       workingDirectory: URL(fileURLWithPath: folder, isDirectory: true), standardInput: Data(), inputEnd: .afterInput,
       timeout: timeout, killGrace: 0.5, stdoutLimit: 16 * 1024, stderrLimit: 4 * 1024)
     let result = BoundedProcess().runBlocking(spec, control: BoundedProcessControl(), hooks: BoundedProcessHooks())

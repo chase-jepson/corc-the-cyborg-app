@@ -19,6 +19,7 @@ public struct GitRepositoryIdentity: RepositoryIdentityReading {
     var cleaned = environment.filter { !$0.key.hasPrefix("GIT_") }
     cleaned["LC_ALL"] = "C"
     cleaned["GIT_NO_LAZY_FETCH"] = "1"
+    cleaned["GIT_ALLOW_PROTOCOL"] = "none"  // for a git too old for the line above
     self.environment = cleaned
   }
 

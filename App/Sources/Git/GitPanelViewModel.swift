@@ -3,10 +3,6 @@ import FileWorkspaceCore
 import GitPanelCore
 import WorktreeCore
 
-/// A file preview cap so a huge or binary untracked file can't hang the panel rendering a giant
-/// synthetic diff — 512 KB is generous for anything a "new file" diff view is actually useful for.
-private let untrackedPreviewByteLimit = 512 * 1024
-
 /// Drives the git panel for one folder — the project's, or an agent's copy of it (`directory`): fetches status, groups it into sections, loads a selected
 /// file's diff, and runs stage/unstage/commit/push — all through `GitCommandRunning`, off the main
 /// actor per call (the runner itself hops to `Task.detached`), with results published back here.
@@ -178,7 +174,11 @@ final class GitPanelViewModel {
         outcome = .failure(error)
       }
     case .untracked(let path):
-      outcome = .success(Self.loadUntrackedDiff(path: path, projectURL: directory))
+      do {
+        outcome = .success(try await UntrackedFileDiff.load(path: path, in: directory, runner: runner))
+      } catch {
+        outcome = .failure(error)
+      }
     }
     guard diffLoads.isLatest(ticket) else { return }
     switch outcome {
@@ -189,17 +189,6 @@ final class GitPanelViewModel {
       selectedDiff = nil
       errors.loadFailed(.diff, message: message(for: error))
     }
-  }
-
-  private static func loadUntrackedDiff(path: String, projectURL: URL) -> FileDiff {
-    let fileURL = projectURL.appendingPathComponent(path)
-    guard let data = try? Data(contentsOf: fileURL, options: [.mappedIfSafe]),
-          data.count <= untrackedPreviewByteLimit,
-          let text = String(data: data, encoding: .utf8)
-    else {
-      return FileDiff(oldPath: nil, newPath: path, changeType: .added, isBinary: true)
-    }
-    return UntrackedFileDiff.build(path: path, content: text)
   }
 
   func stage(_ paths: [String]) async {

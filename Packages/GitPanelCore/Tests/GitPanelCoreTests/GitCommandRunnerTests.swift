@@ -283,7 +283,7 @@ final class GitCommandRunnerTests: XCTestCase {
     defer { stranger.terminate() }
 
     let cancellation = GitRunCancellation()
-    XCTAssertTrue(cancellation.started(stranger.processIdentifier))
+    cancellation.started(stranger.processIdentifier)
     cancellation.exited()
     cancellation.cancel()
     Thread.sleep(forTimeInterval: 0.2)
@@ -301,10 +301,49 @@ final class GitCommandRunnerTests: XCTestCase {
 
     let cancellation = GitRunCancellation()
     cancellation.exited()
-    _ = cancellation.started(stranger.processIdentifier)
+    cancellation.started(stranger.processIdentifier)
     cancellation.cancel()
     Thread.sleep(forTimeInterval: 0.2)
     XCTAssertTrue(stranger.isRunning)
+  }
+
+  /// The same when the cancel came first, while git was starting.
+  func testACancelBeforeAReapedPidSignalsNothing() throws {
+    let stranger = Process()
+    stranger.executableURL = URL(fileURLWithPath: "/bin/sleep")
+    stranger.arguments = ["5"]
+    try stranger.run()
+    defer { stranger.terminate() }
+
+    let cancellation = GitRunCancellation()
+    cancellation.starting()
+    cancellation.cancel()
+    cancellation.exited()
+    cancellation.started(stranger.processIdentifier)
+    Thread.sleep(forTimeInterval: 0.2)
+    XCTAssertTrue(stranger.isRunning)
+  }
+
+  /// A cancel while git is starting still ends a process that ignores SIGTERM.
+  func testACancelDuringTheStartEscalatesToKill() throws {
+    let stubborn = Process()
+    stubborn.executableURL = URL(fileURLWithPath: "/bin/sh")
+    let ready = "/private/tmp/commandos-git-ready-\(UUID().uuidString)"
+    defer { try? FileManager.default.removeItem(atPath: ready) }
+    stubborn.arguments = ["-c", "trap '' TERM; : > '\(ready)'; exec sleep 15"]
+    try stubborn.run()
+    defer { if stubborn.isRunning { kill(stubborn.processIdentifier, SIGKILL) } }
+    let readyDeadline = Date().addingTimeInterval(10)
+    while !FileManager.default.fileExists(atPath: ready), Date() < readyDeadline { usleep(5_000) }
+    XCTAssertTrue(FileManager.default.fileExists(atPath: ready), "timed out waiting for the child to ignore SIGTERM")
+
+    let cancellation = GitRunCancellation(killGrace: 0.3)
+    cancellation.starting()
+    cancellation.cancel()
+    cancellation.started(stubborn.processIdentifier)
+    stubborn.waitUntilExit()
+    XCTAssertEqual(stubborn.terminationReason, .uncaughtSignal)
+    XCTAssertEqual(stubborn.terminationStatus, SIGKILL)
   }
 
   /// Final review L5: a process that ignores SIGTERM gets SIGKILL after the kill grace.
@@ -326,7 +365,7 @@ final class GitCommandRunnerTests: XCTestCase {
     XCTAssertTrue(FileManager.default.fileExists(atPath: ready), "timed out waiting for the child to ignore SIGTERM")
 
     let cancellation = GitRunCancellation(killGrace: 0.3)
-    XCTAssertTrue(cancellation.started(stubborn.processIdentifier))
+    cancellation.started(stubborn.processIdentifier)
     cancellation.cancel()
     Thread.sleep(forTimeInterval: 0.2)
     XCTAssertTrue(stubborn.isRunning, "SIGTERM is ignored")

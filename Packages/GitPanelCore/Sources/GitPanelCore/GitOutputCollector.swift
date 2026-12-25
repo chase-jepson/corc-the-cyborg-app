@@ -17,6 +17,8 @@ enum GitOutputCollector {
     let stderr: Data
     /// False when git exited (or closed its input) before reading all of it.
     let wroteAllInput: Bool
+    /// False when reading a pipe failed: the output may be cut short.
+    let readAllOutput: Bool
   }
 
   /// How long the pipes may stay open after git has exited.
@@ -52,7 +54,8 @@ enum GitOutputCollector {
     for index in pipes.indices where pipes[index].isOpen {
       pipes[index].sweep()
     }
-    return Output(stdout: pipes[0].data, stderr: pipes[1].data, wroteAllInput: input?.isComplete ?? true)
+    return Output(stdout: pipes[0].data, stderr: pipes[1].data, wroteAllInput: input?.isComplete ?? true,
+      readAllOutput: !pipes.contains(where: \.failed))
   }
 
   private static func pollOnce(_ pipes: inout [OutputPipe], _ input: inout InputPipe?) {
@@ -77,6 +80,7 @@ enum GitOutputCollector {
     let descriptor: Int32
     var data = Data()
     var isOpen = true
+    private(set) var failed = false
     /// Bytes still accepted once git has exited; nil while it runs.
     private var remainingAfterExit: Int?
 
@@ -94,7 +98,10 @@ enum GitOutputCollector {
       let count = read(descriptor, &buffer, buffer.count)
       if count > 0 {
         append(buffer[0..<count])
-      } else if count == 0 || (errno != EINTR && errno != EAGAIN) {
+      } else if count == 0 {
+        isOpen = false
+      } else if errno != EINTR, errno != EAGAIN {
+        failed = true
         isOpen = false
       }
     }
@@ -110,6 +117,7 @@ enum GitOutputCollector {
         } else if count < 0, errno == EINTR {
           continue
         } else {
+          if count < 0, errno != EAGAIN { failed = true }
           break
         }
       }
